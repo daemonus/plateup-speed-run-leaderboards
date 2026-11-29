@@ -4,7 +4,7 @@
   "names": [
     "Flip"
   ],
-  "runs": 47,
+  "runs": 48,
   "bestRank": 42,
   "worstRank": 406,
   "firstPlaces": 0,
@@ -58,7 +58,8 @@
     94,
     95,
     96,
-    97
+    97,
+    98
   ],
   "history": [
     {
@@ -389,6 +390,13 @@
       "rank": 77,
       "ms": 3007492,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 81,
+      "ms": 2631301,
+      "dish": "Burgers"
     }
   ]
 }

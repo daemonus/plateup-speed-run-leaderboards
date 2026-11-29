@@ -4,7 +4,7 @@
   "names": [
     "amatukiserika"
   ],
-  "runs": 9,
+  "runs": 10,
   "bestRank": 21,
   "worstRank": 120,
   "firstPlaces": 0,
@@ -20,7 +20,8 @@
     91,
     92,
     94,
-    96
+    96,
+    98
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 64,
       "ms": 2316892,
       "dish": "Pies"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 48,
+      "ms": 2297322,
+      "dish": "Burgers"
     }
   ]
 }

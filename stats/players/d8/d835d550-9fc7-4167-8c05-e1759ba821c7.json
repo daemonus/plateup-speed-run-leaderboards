@@ -4,7 +4,7 @@
   "names": [
     "Immortalrh"
   ],
-  "runs": 8,
+  "runs": 9,
   "bestRank": 129,
   "worstRank": 1194,
   "firstPlaces": 0,
@@ -19,7 +19,8 @@
     46,
     51,
     90,
-    94
+    94,
+    98
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 130,
       "ms": 2992111,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 198,
+      "ms": 4064347,
+      "dish": "Burgers"
     }
   ]
 }

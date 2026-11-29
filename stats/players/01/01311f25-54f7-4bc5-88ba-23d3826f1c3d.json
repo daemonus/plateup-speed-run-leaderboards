@@ -4,7 +4,7 @@
   "names": [
     "Robin"
   ],
-  "runs": 119,
+  "runs": 120,
   "bestRank": 4,
   "worstRank": 333,
   "firstPlaces": 0,
@@ -130,7 +130,8 @@
     91,
     92,
     93,
-    94
+    94,
+    98
   ],
   "history": [
     {
@@ -965,6 +966,13 @@
       "rank": 17,
       "ms": 1707959,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 33,
+      "ms": 2045302,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "AbbyJune"
   ],
-  "runs": 12,
+  "runs": 13,
   "bestRank": 61,
   "worstRank": 560,
   "firstPlaces": 0,
@@ -23,7 +23,8 @@
     67,
     73,
     86,
-    97
+    97,
+    98
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 120,
       "ms": 3404421,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 124,
+      "ms": 2963270,
+      "dish": "Burgers"
     }
   ]
 }

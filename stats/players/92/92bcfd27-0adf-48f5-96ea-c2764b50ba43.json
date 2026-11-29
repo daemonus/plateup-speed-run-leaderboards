@@ -4,16 +4,17 @@
   "names": [
     "plyman789"
   ],
-  "runs": 2,
-  "bestRank": 249,
+  "runs": 3,
+  "bestRank": 205,
   "worstRank": 334,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4653763,
+  "bestMs": 4120294,
   "weeksActive": [
     95,
-    97
+    97,
+    98
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 249,
       "ms": 11098272,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 205,
+      "ms": 4120294,
+      "dish": "Burgers"
     }
   ]
 }

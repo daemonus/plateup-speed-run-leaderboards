@@ -4,7 +4,7 @@
   "names": [
     "_J0_J0_"
   ],
-  "runs": 10,
+  "runs": 11,
   "bestRank": 34,
   "worstRank": 444,
   "firstPlaces": 0,
@@ -21,7 +21,8 @@
     75,
     79,
     80,
-    92
+    92,
+    98
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 112,
       "ms": 2546181,
       "dish": "Fish"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 116,
+      "ms": 2897315,
+      "dish": "Burgers"
     }
   ]
 }

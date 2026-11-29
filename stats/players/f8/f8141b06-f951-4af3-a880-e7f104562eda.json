@@ -4,7 +4,7 @@
   "names": [
     "RYFA1122"
   ],
-  "runs": 12,
+  "runs": 13,
   "bestRank": 111,
   "worstRank": 288,
   "firstPlaces": 0,
@@ -23,7 +23,8 @@
     94,
     95,
     96,
-    97
+    97,
+    98
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 137,
       "ms": 3626075,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 126,
+      "ms": 2971462,
+      "dish": "Burgers"
     }
   ]
 }

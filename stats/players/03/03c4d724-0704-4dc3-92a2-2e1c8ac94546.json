@@ -4,7 +4,7 @@
   "names": [
     "TroubledPhoenix"
   ],
-  "runs": 116,
+  "runs": 117,
   "bestRank": 86,
   "worstRank": 556,
   "firstPlaces": 0,
@@ -127,7 +127,8 @@
     86,
     87,
     88,
-    89
+    89,
+    98
   ],
   "history": [
     {
@@ -941,6 +942,13 @@
       "rank": 221,
       "ms": 3479672,
       "dish": "Pizza"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 225,
+      "ms": 4548715,
+      "dish": "Burgers"
     }
   ]
 }

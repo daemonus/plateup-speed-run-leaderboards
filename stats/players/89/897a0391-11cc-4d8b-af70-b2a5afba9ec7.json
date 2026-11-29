@@ -4,7 +4,7 @@
   "names": [
     "str1p3dp4nt5"
   ],
-  "runs": 3,
+  "runs": 4,
   "bestRank": 56,
   "worstRank": 106,
   "firstPlaces": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     8,
     14,
-    17
+    17,
+    98
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 56,
       "ms": 2428273,
       "dish": "Pizza"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 59,
+      "ms": 2415910,
+      "dish": "Burgers"
     }
   ]
 }

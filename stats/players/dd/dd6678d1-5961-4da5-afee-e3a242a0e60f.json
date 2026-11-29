@@ -4,7 +4,7 @@
   "names": [
     "petaketawww"
   ],
-  "runs": 13,
+  "runs": 14,
   "bestRank": 8,
   "worstRank": 373,
   "firstPlaces": 0,
@@ -24,7 +24,8 @@
     86,
     89,
     90,
-    95
+    95,
+    98
   ],
   "history": [
     {
@@ -117,6 +118,13 @@
       "rank": 8,
       "ms": 1549896,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 14,
+      "ms": 1583780,
+      "dish": "Burgers"
     }
   ]
 }

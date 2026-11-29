@@ -4,7 +4,7 @@
   "names": [
     "Cocobear"
   ],
-  "runs": 10,
+  "runs": 11,
   "bestRank": 22,
   "worstRank": 315,
   "firstPlaces": 0,
@@ -21,7 +21,8 @@
     94,
     95,
     96,
-    97
+    97,
+    98
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 61,
       "ms": 2781474,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 40,
+      "ms": 2204308,
+      "dish": "Burgers"
     }
   ]
 }

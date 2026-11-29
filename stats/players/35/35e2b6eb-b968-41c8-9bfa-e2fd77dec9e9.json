@@ -4,7 +4,7 @@
   "names": [
     "chickenbuttwhat"
   ],
-  "runs": 27,
+  "runs": 28,
   "bestRank": 210,
   "worstRank": 907,
   "firstPlaces": 0,
@@ -38,7 +38,8 @@
     82,
     83,
     84,
-    85
+    85,
+    98
   ],
   "history": [
     {
@@ -229,6 +230,13 @@
       "rank": 419,
       "ms": 5313834,
       "dish": "Fish"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 260,
+      "ms": 6143288,
+      "dish": "Burgers"
     }
   ]
 }

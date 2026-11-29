@@ -864,8 +864,8 @@
       "hypxr"
     ],
     "runs": 1,
-    "bestRank": 159,
-    "worstRank": 159,
+    "bestRank": 190,
+    "worstRank": 190,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -877,7 +877,7 @@
       {
         "week": 98,
         "start": "2026-11-23",
-        "rank": 159,
+        "rank": 190,
         "ms": 3892683,
         "dish": "Burgers"
       }
@@ -1036,32 +1036,6 @@
         "rank": 426,
         "ms": 4275455,
         "dish": "Stir Fry"
-      }
-    ]
-  },
-  {
-    "id": "2a3b9cfe-ce7c-4cc8-bc59-fcfef9bda8a5",
-    "persona": "FOX",
-    "names": [
-      "FOX"
-    ],
-    "runs": 1,
-    "bestRank": 241,
-    "worstRank": 241,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3715318,
-    "weeksActive": [
-      94
-    ],
-    "history": [
-      {
-        "week": 94,
-        "start": "2026-10-26",
-        "rank": 241,
-        "ms": 3715318,
-        "dish": "Fajitas"
       }
     ]
   },

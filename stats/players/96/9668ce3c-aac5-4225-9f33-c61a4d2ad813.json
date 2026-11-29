@@ -4,19 +4,20 @@
   "names": [
     "Yvonne\u8BFA\u6D6E"
   ],
-  "runs": 5,
-  "bestRank": 134,
+  "runs": 6,
+  "bestRank": 101,
   "worstRank": 308,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3017715,
+  "bestMs": 2766303,
   "weeksActive": [
     93,
     94,
     95,
     96,
-    97
+    97,
+    98
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 155,
       "ms": 3890344,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 101,
+      "ms": 2766303,
+      "dish": "Burgers"
     }
   ]
 }

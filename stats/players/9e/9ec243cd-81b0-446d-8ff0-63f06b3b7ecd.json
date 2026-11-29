@@ -4,7 +4,7 @@
   "names": [
     "Majestic Sea Flap Flap"
   ],
-  "runs": 112,
+  "runs": 113,
   "bestRank": 5,
   "worstRank": 221,
   "firstPlaces": 0,
@@ -123,7 +123,8 @@
     94,
     95,
     96,
-    97
+    97,
+    98
   ],
   "history": [
     {
@@ -909,6 +910,13 @@
       "rank": 29,
       "ms": 2206318,
       "dish": "Fajitas"
+    },
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 39,
+      "ms": 2186954,
+      "dish": "Burgers"
     }
   ]
 }
