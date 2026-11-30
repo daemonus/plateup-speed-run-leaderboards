@@ -4,18 +4,19 @@
   "names": [
     "AKI"
   ],
-  "runs": 4,
-  "bestRank": 231,
+  "runs": 5,
+  "bestRank": 29,
   "worstRank": 437,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3623323,
+  "bestMs": 2139148,
   "weeksActive": [
     -78,
     -47,
     -20,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 437,
       "ms": 4362540,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 29,
+      "ms": 2139148,
+      "dish": "Sundaes"
     }
   ]
 }

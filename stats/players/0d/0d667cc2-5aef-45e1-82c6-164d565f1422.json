@@ -4,13 +4,13 @@
   "names": [
     "Batman the Rock"
   ],
-  "runs": 29,
-  "bestRank": 8,
+  "runs": 30,
+  "bestRank": 7,
   "worstRank": 479,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 1,
-  "bestMs": 1252153,
+  "top10": 2,
+  "bestMs": 1060621,
   "weeksActive": [
     9,
     11,
@@ -40,7 +40,8 @@
     84,
     92,
     93,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -245,6 +246,13 @@
       "rank": 85,
       "ms": 2444706,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 7,
+      "ms": 1060621,
+      "dish": "Sundaes"
     }
   ]
 }

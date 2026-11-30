@@ -93,7 +93,7 @@
       "persona": "Selene_Russell",
       "ms": 810011,
       "week": 99,
-      "rank": 2,
+      "rank": 3,
       "dish": "Sundaes"
     },
     {
@@ -153,6 +153,14 @@
       "dish": "Sundaes"
     },
     {
+      "id": "3cf34319-02d5-422d-ab67-e1f6fba2278b",
+      "persona": ".Tamigotchi",
+      "ms": 843704,
+      "week": 99,
+      "rank": 4,
+      "dish": "Sundaes"
+    },
+    {
       "id": "bba7964c-ac90-4cde-be6b-11ce78164821",
       "persona": "Kulutues TTV",
       "ms": 846542,
@@ -190,14 +198,6 @@
       "ms": 865417,
       "week": 56,
       "rank": 3,
-      "dish": "Sundaes"
-    },
-    {
-      "id": "8d2f9470-eab1-4fd7-beec-76755d1b347b",
-      "persona": "Quadse",
-      "ms": 867957,
-      "week": 84,
-      "rank": 12,
       "dish": "Sundaes"
     }
   ],
@@ -370,23 +370,23 @@
       "count": 40
     },
     {
+      "id": "6d94d760-6bd3-4a7f-b9b9-69c5d8842817",
+      "persona": "Scotty2Hotty17",
+      "count": 38
+    },
+    {
       "id": "a599aa83-0787-4090-b21c-21a3c201c5cb",
       "persona": "jinx",
       "count": 38
     },
     {
-      "id": "6d94d760-6bd3-4a7f-b9b9-69c5d8842817",
-      "persona": "Scotty2Hotty17",
+      "id": "e5c02f61-4d29-4de0-8a8f-7668c4397d22",
+      "persona": "[rpx]candy",
       "count": 37
     },
     {
       "id": "bf6b1e04-2f44-4db1-b6f6-f40658452684",
       "persona": "Choidobby",
-      "count": 36
-    },
-    {
-      "id": "e5c02f61-4d29-4de0-8a8f-7668c4397d22",
-      "persona": "[rpx]candy",
       "count": 36
     },
     {
@@ -440,11 +440,6 @@
       "count": 23
     },
     {
-      "id": "4a70321e-2716-4a20-8522-419f8e1fc741",
-      "persona": "ducttapegirl369",
-      "count": 22
-    },
-    {
       "id": "69d68c40-d1d6-49b4-9cc5-8025d941ae25",
       "persona": "onom_nom",
       "count": 22
@@ -453,6 +448,11 @@
       "id": "7b119ad6-3737-4b5a-bc29-730fc8c959c8",
       "persona": "Fangz_88",
       "count": 22
+    },
+    {
+      "id": "01311f25-54f7-4bc5-88ba-23d3826f1c3d",
+      "persona": "Robin",
+      "count": 21
     }
   ],
   "mostAppearances": [
@@ -464,7 +464,7 @@
     {
       "id": "6d94d760-6bd3-4a7f-b9b9-69c5d8842817",
       "persona": "Scotty2Hotty17",
-      "count": 178
+      "count": 179
     },
     {
       "id": "49818613-a53f-45a2-91cc-8c4f0b140aa3",

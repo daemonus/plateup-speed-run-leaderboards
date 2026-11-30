@@ -1,0 +1,34 @@
+{
+  "id": "3cf34319-02d5-422d-ab67-e1f6fba2278b",
+  "persona": ".Tamigotchi",
+  "names": [
+    ".Tamigotchi"
+  ],
+  "runs": 2,
+  "bestRank": 3,
+  "worstRank": 4,
+  "firstPlaces": 0,
+  "top3": 1,
+  "top10": 2,
+  "bestMs": 843704,
+  "weeksActive": [
+    85,
+    99
+  ],
+  "history": [
+    {
+      "week": 85,
+      "start": "2026-08-24",
+      "rank": 3,
+      "ms": 951936,
+      "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 4,
+      "ms": 843704,
+      "dish": "Sundaes"
+    }
+  ]
+}

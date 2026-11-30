@@ -4,13 +4,13 @@
   "names": [
     "x_Sc00byD00_x"
   ],
-  "runs": 23,
+  "runs": 24,
   "bestRank": 4,
   "worstRank": 100,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 4,
-  "bestMs": 1362648,
+  "bestMs": 1318134,
   "weeksActive": [
     23,
     24,
@@ -34,7 +34,8 @@
     92,
     93,
     94,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -197,6 +198,13 @@
       "rank": 37,
       "ms": 2006160,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 11,
+      "ms": 1318134,
+      "dish": "Sundaes"
     }
   ]
 }

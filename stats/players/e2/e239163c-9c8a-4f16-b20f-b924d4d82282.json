@@ -4,13 +4,13 @@
   "names": [
     "cawalters2"
   ],
-  "runs": 8,
-  "bestRank": 320,
+  "runs": 9,
+  "bestRank": 35,
   "worstRank": 829,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3053983,
+  "bestMs": 2396118,
   "weeksActive": [
     -77,
     -76,
@@ -19,7 +19,8 @@
     83,
     86,
     88,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 621,
       "ms": 16462068,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 35,
+      "ms": 2396118,
+      "dish": "Sundaes"
     }
   ]
 }

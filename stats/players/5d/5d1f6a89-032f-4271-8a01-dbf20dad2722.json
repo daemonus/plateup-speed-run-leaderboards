@@ -4,8 +4,8 @@
   "names": [
     "brimoo"
   ],
-  "runs": 2,
-  "bestRank": 70,
+  "runs": 3,
+  "bestRank": 22,
   "worstRank": 106,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1371253,
   "weeksActive": [
     56,
-    57
+    57,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 106,
       "ms": 2712078,
       "dish": "Salad"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 22,
+      "ms": 1783400,
+      "dish": "Sundaes"
     }
   ]
 }

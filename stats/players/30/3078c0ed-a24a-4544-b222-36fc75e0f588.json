@@ -1,0 +1,34 @@
+{
+  "id": "3078c0ed-a24a-4544-b222-36fc75e0f588",
+  "persona": "\u6709\u8BDD\u597D\u8BF4\u522B\u7AEF\u7740\u9505",
+  "names": [
+    "\u6709\u8BDD\u597D\u8BF4\u522B\u7AEF\u7740\u9505"
+  ],
+  "runs": 2,
+  "bestRank": 30,
+  "worstRank": 679,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2253611,
+  "weeksActive": [
+    92,
+    99
+  ],
+  "history": [
+    {
+      "week": 92,
+      "start": "2026-10-12",
+      "rank": 679,
+      "ms": 4401221,
+      "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 30,
+      "ms": 2253611,
+      "dish": "Sundaes"
+    }
+  ]
+}

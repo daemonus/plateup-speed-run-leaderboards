@@ -4,8 +4,8 @@
   "names": [
     "BryanL64"
   ],
-  "runs": 85,
-  "bestRank": 81,
+  "runs": 86,
+  "bestRank": 45,
   "worstRank": 1142,
   "firstPlaces": 0,
   "top3": 0,
@@ -96,7 +96,8 @@
     94,
     95,
     96,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -693,6 +694,13 @@
       "rank": 170,
       "ms": 4096812,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 45,
+      "ms": 2890846,
+      "dish": "Sundaes"
     }
   ]
 }
