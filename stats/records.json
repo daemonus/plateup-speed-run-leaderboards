@@ -89,6 +89,14 @@
       "dish": "Sundaes"
     },
     {
+      "id": "4dbc6697-ab64-4e78-910c-81b74abcaf8f",
+      "persona": "Selene_Russell",
+      "ms": 810011,
+      "week": 99,
+      "rank": 2,
+      "dish": "Sundaes"
+    },
+    {
       "id": "75d78ad3-da0d-4b4b-a569-4e24f19a6266",
       "persona": "hipposnavos",
       "ms": 816679,
@@ -191,14 +199,6 @@
       "week": 84,
       "rank": 12,
       "dish": "Sundaes"
-    },
-    {
-      "id": "17d95185-d896-4ad0-96a6-1e7f2fe3c714",
-      "persona": "bananaweewoo",
-      "ms": 871640,
-      "week": 84,
-      "rank": 13,
-      "dish": "Sundaes"
     }
   ],
   "mostFirstPlaces": [
@@ -293,6 +293,11 @@
       "count": 4
     },
     {
+      "id": "3438b848-d113-4352-8a3b-01bc4ffa76a3",
+      "persona": "spuff",
+      "count": 2
+    },
+    {
       "id": "726f087a-88a2-439c-8de2-7934aa186a4f",
       "persona": "HydraBurrito",
       "count": 2
@@ -320,11 +325,6 @@
     {
       "id": "14df162c-e080-403d-b4d7-93b9ac94cafb",
       "persona": "Alex",
-      "count": 1
-    },
-    {
-      "id": "3438b848-d113-4352-8a3b-01bc4ffa76a3",
-      "persona": "spuff",
       "count": 1
     }
   ],
@@ -400,6 +400,11 @@
       "count": 31
     },
     {
+      "id": "4dbc6697-ab64-4e78-910c-81b74abcaf8f",
+      "persona": "Selene_Russell",
+      "count": 30
+    },
+    {
       "id": "638a336f-25a2-4f42-87c4-6b7026e535f4",
       "persona": "Moncoft",
       "count": 30
@@ -410,11 +415,6 @@
       "count": 30
     },
     {
-      "id": "4dbc6697-ab64-4e78-910c-81b74abcaf8f",
-      "persona": "Selene_Russell",
-      "count": 29
-    },
-    {
       "id": "b05879f0-eb9a-4854-bebf-d9d6edc3fac4",
       "persona": "christinee",
       "count": 28
@@ -422,7 +422,7 @@
     {
       "id": "3438b848-d113-4352-8a3b-01bc4ffa76a3",
       "persona": "spuff",
-      "count": 26
+      "count": 27
     },
     {
       "id": "5d651655-a1dd-47c9-a7ac-403ddae32230",
@@ -440,6 +440,11 @@
       "count": 23
     },
     {
+      "id": "4a70321e-2716-4a20-8522-419f8e1fc741",
+      "persona": "ducttapegirl369",
+      "count": 22
+    },
+    {
       "id": "69d68c40-d1d6-49b4-9cc5-8025d941ae25",
       "persona": "onom_nom",
       "count": 22
@@ -448,18 +453,13 @@
       "id": "7b119ad6-3737-4b5a-bc29-730fc8c959c8",
       "persona": "Fangz_88",
       "count": 22
-    },
-    {
-      "id": "01311f25-54f7-4bc5-88ba-23d3826f1c3d",
-      "persona": "Robin",
-      "count": 21
     }
   ],
   "mostAppearances": [
     {
       "id": "e9125af9-3730-49c7-9924-3dc447c3fa23",
       "persona": "Jimbos Monkey",
-      "count": 189
+      "count": 190
     },
     {
       "id": "6d94d760-6bd3-4a7f-b9b9-69c5d8842817",

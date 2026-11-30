@@ -4,13 +4,13 @@
   "names": [
     "Killer_Squirrel"
   ],
-  "runs": 23,
-  "bestRank": 124,
+  "runs": 24,
+  "bestRank": 8,
   "worstRank": 432,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
-  "bestMs": 2091463,
+  "top10": 1,
+  "bestMs": 1746072,
   "weeksActive": [
     -70,
     -69,
@@ -34,7 +34,8 @@
     94,
     95,
     96,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -197,6 +198,13 @@
       "rank": 135,
       "ms": 3030757,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 8,
+      "ms": 1746072,
+      "dish": "Sundaes"
     }
   ]
 }

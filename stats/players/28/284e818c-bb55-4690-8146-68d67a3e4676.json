@@ -4,16 +4,17 @@
   "names": [
     "les"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 19,
-  "worstRank": 19,
+  "worstRank": 23,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
   "bestMs": 1718567,
   "weeksActive": [
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 19,
       "ms": 1718567,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 23,
+      "ms": 3601213,
+      "dish": "Sundaes"
     }
   ]
 }

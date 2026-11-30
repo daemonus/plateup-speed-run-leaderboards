@@ -4,8 +4,8 @@
   "names": [
     "Malsyndrome"
   ],
-  "runs": 41,
-  "bestRank": 40,
+  "runs": 42,
+  "bestRank": 16,
   "worstRank": 432,
   "firstPlaces": 0,
   "top3": 0,
@@ -52,7 +52,8 @@
     75,
     77,
     90,
-    92
+    92,
+    99
   ],
   "history": [
     {
@@ -341,6 +342,13 @@
       "rank": 179,
       "ms": 2934508,
       "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 16,
+      "ms": 2666373,
+      "dish": "Sundaes"
     }
   ]
 }

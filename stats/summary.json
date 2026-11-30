@@ -1,11 +1,11 @@
 {
-  "boards": 194,
-  "players": 47036,
-  "entries": 103981,
+  "boards": 195,
+  "players": 47041,
+  "entries": 104005,
   "firstWeek": -95,
-  "lastWeek": 98,
+  "lastWeek": 99,
   "firstStart": "2023-03-13",
-  "lastStart": "2026-11-23",
+  "lastStart": "2026-11-30",
   "boardFiles": [
     "archive/2023_11.json",
     "archive/2023_12.json",
@@ -200,6 +200,7 @@
     "weeks/0000_95.json",
     "weeks/0000_96.json",
     "weeks/0000_97.json",
-    "weeks/0000_98.json"
+    "weeks/0000_98.json",
+    "weeks/0000_99.json"
   ]
 }
