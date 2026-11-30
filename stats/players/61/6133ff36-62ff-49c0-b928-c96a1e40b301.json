@@ -4,18 +4,19 @@
   "names": [
     "l4dyface"
   ],
-  "runs": 4,
-  "bestRank": 397,
+  "runs": 5,
+  "bestRank": 118,
   "worstRank": 861,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4251523,
+  "bestMs": 3468451,
   "weeksActive": [
     -2,
     56,
     57,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 568,
       "ms": 5309084,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 118,
+      "ms": 3468451,
+      "dish": "Sundaes"
     }
   ]
 }

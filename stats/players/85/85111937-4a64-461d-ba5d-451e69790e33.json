@@ -4,8 +4,8 @@
   "names": [
     "Chillian"
   ],
-  "runs": 16,
-  "bestRank": 144,
+  "runs": 17,
+  "bestRank": 58,
   "worstRank": 457,
   "firstPlaces": 0,
   "top3": 0,
@@ -27,7 +27,8 @@
     60,
     62,
     64,
-    78
+    78,
+    99
   ],
   "history": [
     {
@@ -141,6 +142,13 @@
       "rank": 154,
       "ms": 2896782,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 58,
+      "ms": 2196648,
+      "dish": "Sundaes"
     }
   ]
 }

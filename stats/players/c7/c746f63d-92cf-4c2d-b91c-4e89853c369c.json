@@ -4,8 +4,8 @@
   "names": [
     "ernestkwyip"
   ],
-  "runs": 17,
-  "bestRank": 36,
+  "runs": 18,
+  "bestRank": 26,
   "worstRank": 163,
   "firstPlaces": 0,
   "top3": 0,
@@ -28,7 +28,8 @@
     95,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -149,6 +150,13 @@
       "rank": 96,
       "ms": 2727436,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 26,
+      "ms": 1582164,
+      "dish": "Sundaes"
     }
   ]
 }

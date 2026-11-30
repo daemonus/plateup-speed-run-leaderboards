@@ -4,8 +4,8 @@
   "names": [
     "ROA"
   ],
-  "runs": 17,
-  "bestRank": 46,
+  "runs": 18,
+  "bestRank": 43,
   "worstRank": 230,
   "firstPlaces": 0,
   "top3": 0,
@@ -28,7 +28,8 @@
     70,
     72,
     95,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -149,6 +150,13 @@
       "rank": 138,
       "ms": 3631038,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 43,
+      "ms": 1877934,
+      "dish": "Sundaes"
     }
   ]
 }

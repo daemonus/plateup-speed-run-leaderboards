@@ -4,13 +4,13 @@
   "names": [
     "SHEL\u0130A"
   ],
-  "runs": 9,
-  "bestRank": 113,
+  "runs": 10,
+  "bestRank": 36,
   "worstRank": 437,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2128376,
+  "bestMs": 1727654,
   "weeksActive": [
     41,
     44,
@@ -20,7 +20,8 @@
     75,
     82,
     83,
-    95
+    95,
+    99
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 113,
       "ms": 2987167,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 36,
+      "ms": 1727654,
+      "dish": "Sundaes"
     }
   ]
 }

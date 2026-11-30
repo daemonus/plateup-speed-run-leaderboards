@@ -182,32 +182,6 @@
     ]
   },
   {
-    "id": "940ce913-c9f5-4239-a6b0-3cdef248abb4",
-    "persona": "\u306F\u3093\u307E\u30FC",
-    "names": [
-      "\u306F\u3093\u307E\u30FC"
-    ],
-    "runs": 1,
-    "bestRank": 47,
-    "worstRank": 47,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 2275428,
-    "weeksActive": [
-      98
-    ],
-    "history": [
-      {
-        "week": 98,
-        "start": "2026-11-23",
-        "rank": 47,
-        "ms": 2275428,
-        "dish": "Burgers"
-      }
-    ]
-  },
-  {
     "id": "940f3359-058f-46fb-9f8c-456457d23f60",
     "persona": "MeGl",
     "names": [
@@ -552,8 +526,8 @@
       "inkdragon21"
     ],
     "runs": 1,
-    "bestRank": 55,
-    "worstRank": 55,
+    "bestRank": 123,
+    "worstRank": 123,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -565,7 +539,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 55,
+        "rank": 123,
         "ms": 3594963,
         "dish": "Sundaes"
       }

@@ -5,12 +5,12 @@
     "3mmber"
   ],
   "runs": 42,
-  "bestRank": 7,
+  "bestRank": 3,
   "worstRank": 295,
   "firstPlaces": 0,
-  "top3": 0,
+  "top3": 1,
   "top10": 7,
-  "bestMs": 892621,
+  "bestMs": 775742,
   "weeksActive": [
     -64,
     -63,
@@ -346,8 +346,8 @@
     {
       "week": 99,
       "start": "2026-11-30",
-      "rank": 10,
-      "ms": 1214698,
+      "rank": 3,
+      "ms": 775742,
       "dish": "Sundaes"
     }
   ]

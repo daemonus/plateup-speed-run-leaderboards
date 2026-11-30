@@ -4,13 +4,13 @@
   "names": [
     "yadushige"
   ],
-  "runs": 55,
-  "bestRank": 88,
+  "runs": 56,
+  "bestRank": 57,
   "worstRank": 707,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2314487,
+  "bestMs": 2184072,
   "weeksActive": [
     33,
     34,
@@ -66,7 +66,8 @@
     95,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -453,6 +454,13 @@
       "rank": 107,
       "ms": 2828991,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 57,
+      "ms": 2184072,
+      "dish": "Sundaes"
     }
   ]
 }

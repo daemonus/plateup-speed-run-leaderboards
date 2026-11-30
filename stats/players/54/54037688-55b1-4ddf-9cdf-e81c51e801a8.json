@@ -4,16 +4,17 @@
   "names": [
     "cris"
   ],
-  "runs": 2,
-  "bestRank": 102,
+  "runs": 3,
+  "bestRank": 44,
   "worstRank": 165,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2490944,
+  "bestMs": 1882726,
   "weeksActive": [
     -8,
-    -3
+    -3,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 165,
       "ms": 2490944,
       "dish": "Turkey"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 44,
+      "ms": 1882726,
+      "dish": "Sundaes"
     }
   ]
 }

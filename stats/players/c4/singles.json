@@ -936,6 +936,32 @@
     ]
   },
   {
+    "id": "c43f0250-b559-4d14-a001-722ec32ee47a",
+    "persona": "yaroslavkotsar",
+    "names": [
+      "yaroslavkotsar"
+    ],
+    "runs": 1,
+    "bestRank": 62,
+    "worstRank": 62,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2250513,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 62,
+        "ms": 2250513,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "c4413034-487f-4b09-b0ca-356c59a514ca",
     "persona": "Arlourde",
     "names": [
@@ -3100,8 +3126,8 @@
       "JalapenValentin"
     ],
     "runs": 1,
-    "bestRank": 63,
-    "worstRank": 63,
+    "bestRank": 144,
+    "worstRank": 144,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3113,7 +3139,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 63,
+        "rank": 144,
         "ms": 4637831,
         "dish": "Sundaes"
       }

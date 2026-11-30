@@ -1,0 +1,34 @@
+{
+  "id": "fd7e976f-5142-4a59-ae88-6177674e97fa",
+  "persona": "shion",
+  "names": [
+    "shion"
+  ],
+  "runs": 2,
+  "bestRank": 142,
+  "worstRank": 229,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 4499222,
+  "weeksActive": [
+    91,
+    99
+  ],
+  "history": [
+    {
+      "week": 91,
+      "start": "2026-10-05",
+      "rank": 229,
+      "ms": 5145365,
+      "dish": "Hot Dogs"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 142,
+      "ms": 4499222,
+      "dish": "Sundaes"
+    }
+  ]
+}

@@ -4,13 +4,13 @@
   "names": [
     "EvanDude0511"
   ],
-  "runs": 14,
+  "runs": 15,
   "bestRank": 3,
   "worstRank": 969,
   "firstPlaces": 0,
   "top3": 1,
-  "top10": 6,
-  "bestMs": 977012,
+  "top10": 7,
+  "bestMs": 904586,
   "weeksActive": [
     -94,
     -93,
@@ -25,7 +25,8 @@
     92,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -125,6 +126,13 @@
       "rank": 6,
       "ms": 1107716,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 6,
+      "ms": 904586,
+      "dish": "Sundaes"
     }
   ]
 }

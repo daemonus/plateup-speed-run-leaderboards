@@ -4,16 +4,17 @@
   "names": [
     "GUOZI"
   ],
-  "runs": 2,
-  "bestRank": 151,
+  "runs": 3,
+  "bestRank": 84,
   "worstRank": 188,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3188015,
+  "bestMs": 2652747,
   "weeksActive": [
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 151,
       "ms": 3188015,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 84,
+      "ms": 2652747,
+      "dish": "Sundaes"
     }
   ]
 }

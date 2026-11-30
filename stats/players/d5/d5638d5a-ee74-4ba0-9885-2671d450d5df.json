@@ -1,0 +1,34 @@
+{
+  "id": "d5638d5a-ee74-4ba0-9885-2671d450d5df",
+  "persona": "Coisa",
+  "names": [
+    "Coisa"
+  ],
+  "runs": 2,
+  "bestRank": 28,
+  "worstRank": 86,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 1641601,
+  "weeksActive": [
+    96,
+    99
+  ],
+  "history": [
+    {
+      "week": 96,
+      "start": "2026-11-09",
+      "rank": 86,
+      "ms": 2445532,
+      "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 28,
+      "ms": 1641601,
+      "dish": "Sundaes"
+    }
+  ]
+}

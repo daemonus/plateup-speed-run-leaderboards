@@ -1,0 +1,34 @@
+{
+  "id": "111a296b-7901-4fc3-9b15-31c393b26cfd",
+  "persona": "\u5C81\u51A2",
+  "names": [
+    "\u5C81\u51A2"
+  ],
+  "runs": 2,
+  "bestRank": 115,
+  "worstRank": 244,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3340895,
+  "weeksActive": [
+    98,
+    99
+  ],
+  "history": [
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 244,
+      "ms": 5150274,
+      "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 115,
+      "ms": 3340895,
+      "dish": "Sundaes"
+    }
+  ]
+}

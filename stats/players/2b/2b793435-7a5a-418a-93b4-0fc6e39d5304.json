@@ -4,18 +4,19 @@
   "names": [
     "Larive"
   ],
-  "runs": 4,
-  "bestRank": 210,
+  "runs": 5,
+  "bestRank": 131,
   "worstRank": 615,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4237119,
+  "bestMs": 3835174,
   "weeksActive": [
     92,
     95,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 251,
       "ms": 5399214,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 131,
+      "ms": 3835174,
+      "dish": "Sundaes"
     }
   ]
 }

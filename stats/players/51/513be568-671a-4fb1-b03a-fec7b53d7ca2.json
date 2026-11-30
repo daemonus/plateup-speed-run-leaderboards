@@ -1,0 +1,34 @@
+{
+  "id": "513be568-671a-4fb1-b03a-fec7b53d7ca2",
+  "persona": "casey",
+  "names": [
+    "casey"
+  ],
+  "runs": 2,
+  "bestRank": 125,
+  "worstRank": 821,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3613135,
+  "weeksActive": [
+    92,
+    99
+  ],
+  "history": [
+    {
+      "week": 92,
+      "start": "2026-10-12",
+      "rank": 821,
+      "ms": 4765656,
+      "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 125,
+      "ms": 3613135,
+      "dish": "Sundaes"
+    }
+  ]
+}

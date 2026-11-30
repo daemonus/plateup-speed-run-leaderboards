@@ -1,0 +1,34 @@
+{
+  "id": "59da95d1-1026-4064-82ef-d0e09b997406",
+  "persona": "segageno",
+  "names": [
+    "segageno"
+  ],
+  "runs": 2,
+  "bestRank": 97,
+  "worstRank": 227,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2885641,
+  "weeksActive": [
+    98,
+    99
+  ],
+  "history": [
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 227,
+      "ms": 4660292,
+      "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 97,
+      "ms": 2885641,
+      "dish": "Sundaes"
+    }
+  ]
+}

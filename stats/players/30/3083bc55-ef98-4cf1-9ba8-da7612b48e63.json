@@ -4,13 +4,13 @@
   "names": [
     "Kelt"
   ],
-  "runs": 8,
-  "bestRank": 154,
+  "runs": 9,
+  "bestRank": 38,
   "worstRank": 1063,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2975766,
+  "bestMs": 1739526,
   "weeksActive": [
     91,
     92,
@@ -19,7 +19,8 @@
     95,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 164,
       "ms": 3415014,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 38,
+      "ms": 1739526,
+      "dish": "Sundaes"
     }
   ]
 }
