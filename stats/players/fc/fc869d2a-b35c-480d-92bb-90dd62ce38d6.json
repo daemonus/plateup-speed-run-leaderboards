@@ -4,7 +4,7 @@
   "names": [
     "Adman"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 144,
   "worstRank": 220,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3068880,
   "weeksActive": [
     94,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 220,
       "ms": 4345312,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 187,
+      "ms": 3354964,
+      "dish": "Sundaes"
     }
   ]
 }

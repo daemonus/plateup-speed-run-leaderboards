@@ -58,8 +58,8 @@
       "lost_emily_prime"
     ],
     "runs": 1,
-    "bestRank": 158,
-    "worstRank": 158,
+    "bestRank": 199,
+    "worstRank": 199,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -71,7 +71,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 158,
+        "rank": 199,
         "ms": 3571739,
         "dish": "Sundaes"
       }
@@ -2830,6 +2830,32 @@
         "rank": 209,
         "ms": 3912640,
         "dish": "Burgers"
+      }
+    ]
+  },
+  {
+    "id": "51cfbba5-d7e6-4122-8ce3-3d81e4ccf648",
+    "persona": "\u5824\u5824\u00F3\u01D2\u00F2",
+    "names": [
+      "\u5824\u5824\u00F3\u01D2\u00F2"
+    ],
+    "runs": 1,
+    "bestRank": 208,
+    "worstRank": 208,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3780416,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 208,
+        "ms": 3780416,
+        "dish": "Sundaes"
       }
     ]
   },

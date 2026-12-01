@@ -494,32 +494,6 @@
     ]
   },
   {
-    "id": "68208e2e-d964-4643-a5f0-df8354de26ef",
-    "persona": "Deefu Singh",
-    "names": [
-      "Deefu Singh"
-    ],
-    "runs": 1,
-    "bestRank": 143,
-    "worstRank": 143,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 2773516,
-    "weeksActive": [
-      92
-    ],
-    "history": [
-      {
-        "week": 92,
-        "start": "2026-10-12",
-        "rank": 143,
-        "ms": 2773516,
-        "dish": "Fish"
-      }
-    ]
-  },
-  {
     "id": "6820fedd-edde-4601-a793-c492de7a834d",
     "persona": "jonny honung",
     "names": [
@@ -3011,6 +2985,58 @@
         "start": "2026-02-02",
         "rank": 767,
         "ms": 3682180,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
+    "id": "68f8be67-fa64-44d4-b3f0-bcc5e87f4fb1",
+    "persona": "eiren",
+    "names": [
+      "eiren"
+    ],
+    "runs": 1,
+    "bestRank": 141,
+    "worstRank": 141,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2701462,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 141,
+        "ms": 2701462,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
+    "id": "68f963fc-21f2-4fc3-9e92-d641c97f558b",
+    "persona": "\u8089\u560E\u560E\u4FDD\u62A4\u534F\u4F1A",
+    "names": [
+      "\u8089\u560E\u560E\u4FDD\u62A4\u534F\u4F1A"
+    ],
+    "runs": 1,
+    "bestRank": 176,
+    "worstRank": 176,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3190099,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 176,
+        "ms": 3190099,
         "dish": "Sundaes"
       }
     ]

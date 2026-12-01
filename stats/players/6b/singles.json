@@ -2944,8 +2944,8 @@
       "Orenji7"
     ],
     "runs": 1,
-    "bestRank": 124,
-    "worstRank": 124,
+    "bestRank": 150,
+    "worstRank": 150,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2957,7 +2957,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 124,
+        "rank": 150,
         "ms": 2875444,
         "dish": "Sundaes"
       }
@@ -3220,6 +3220,32 @@
         "rank": 210,
         "ms": 3042650,
         "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
+    "id": "6be061f5-2c13-481f-b327-4ca90d885d1f",
+    "persona": "Wendi",
+    "names": [
+      "Wendi"
+    ],
+    "runs": 1,
+    "bestRank": 178,
+    "worstRank": 178,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3190964,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 178,
+        "ms": 3190964,
+        "dish": "Sundaes"
       }
     ]
   },

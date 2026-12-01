@@ -4,16 +4,17 @@
   "names": [
     "Fifi"
   ],
-  "runs": 2,
-  "bestRank": 419,
+  "runs": 3,
+  "bestRank": 91,
   "worstRank": 514,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4829024,
+  "bestMs": 2205124,
   "weeksActive": [
     95,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 514,
       "ms": 4829024,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 91,
+      "ms": 2205124,
+      "dish": "Sundaes"
     }
   ]
 }

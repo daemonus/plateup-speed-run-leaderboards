@@ -858,6 +858,32 @@
     ]
   },
   {
+    "id": "0e31dde2-a8a4-4d0b-926e-a7e66210af2a",
+    "persona": "Cakes killer",
+    "names": [
+      "Cakes killer"
+    ],
+    "runs": 1,
+    "bestRank": 122,
+    "worstRank": 122,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2494359,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 122,
+        "ms": 2494359,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "0e329031-565e-43a7-a859-6119bfd4d3d4",
     "persona": "\u8611\u83C7\u5C9B\u76D7\u53F7\u738B\uFF1A\u6EDA\u6EDA\u738B",
     "names": [
@@ -1150,8 +1176,8 @@
       "\u0423\u043C\u043F\u0430\u041B\u0443\u043C\u043F\u0430"
     ],
     "runs": 1,
-    "bestRank": 143,
-    "worstRank": 143,
+    "bestRank": 179,
+    "worstRank": 179,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1163,7 +1189,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 143,
+        "rank": 179,
         "ms": 3239464,
         "dish": "Sundaes"
       }

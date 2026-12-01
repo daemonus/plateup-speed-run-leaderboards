@@ -130,6 +130,32 @@
     ]
   },
   {
+    "id": "ef068aab-9c18-4fe6-a9a2-7bcc1341cdd7",
+    "persona": "\u5976\u9F99\u6700\u53EF\u7231",
+    "names": [
+      "\u5976\u9F99\u6700\u53EF\u7231"
+    ],
+    "runs": 1,
+    "bestRank": 163,
+    "worstRank": 163,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2992346,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 163,
+        "ms": 2992346,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "ef079680-bbd8-4dc2-8fb5-9739ecb0af0b",
     "persona": "P_Trident",
     "names": [
@@ -3074,8 +3100,8 @@
       "zephyr"
     ],
     "runs": 1,
-    "bestRank": 165,
-    "worstRank": 165,
+    "bestRank": 206,
+    "worstRank": 206,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3087,7 +3113,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 165,
+        "rank": 206,
         "ms": 3728580,
         "dish": "Sundaes"
       }
