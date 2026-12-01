@@ -4,16 +4,17 @@
   "names": [
     "BubbleBooBo"
   ],
-  "runs": 2,
-  "bestRank": 450,
+  "runs": 3,
+  "bestRank": 118,
   "worstRank": 614,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 6620714,
+  "bestMs": 2704271,
   "weeksActive": [
     95,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 614,
       "ms": 7175986,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 118,
+      "ms": 2704271,
+      "dish": "Sundaes"
     }
   ]
 }

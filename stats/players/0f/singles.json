@@ -130,6 +130,32 @@
     ]
   },
   {
+    "id": "0f0e6a71-8a75-4012-bca3-fa6a732bed1c",
+    "persona": "hera",
+    "names": [
+      "hera"
+    ],
+    "runs": 1,
+    "bestRank": 196,
+    "worstRank": 196,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 7856364,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 196,
+        "ms": 7856364,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "0f12137d-544d-47ba-91ec-3c4de7ba9012",
     "persona": "Like a Fox",
     "names": [
@@ -1072,8 +1098,8 @@
       "MarioNet"
     ],
     "runs": 1,
-    "bestRank": 145,
-    "worstRank": 145,
+    "bestRank": 189,
+    "worstRank": 189,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1085,7 +1111,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 145,
+        "rank": 189,
         "ms": 4670042,
         "dish": "Sundaes"
       }

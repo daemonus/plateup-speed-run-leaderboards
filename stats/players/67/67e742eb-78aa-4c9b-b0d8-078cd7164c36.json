@@ -4,16 +4,17 @@
   "names": [
     "jplda23"
   ],
-  "runs": 2,
-  "bestRank": 243,
+  "runs": 3,
+  "bestRank": 183,
   "worstRank": 574,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 5374142,
+  "bestMs": 4304355,
   "weeksActive": [
     96,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 243,
       "ms": 6599385,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 183,
+      "ms": 4304355,
+      "dish": "Sundaes"
     }
   ]
 }

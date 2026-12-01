@@ -4,16 +4,17 @@
   "names": [
     "elkanreyes"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 20,
-  "worstRank": 49,
+  "worstRank": 72,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2202970,
+  "bestMs": 2145897,
   "weeksActive": [
     87,
-    88
+    88,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 49,
       "ms": 2202970,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 72,
+      "ms": 2145897,
+      "dish": "Sundaes"
     }
   ]
 }

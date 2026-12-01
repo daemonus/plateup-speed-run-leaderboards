@@ -572,6 +572,32 @@
     ]
   },
   {
+    "id": "163c6752-f148-4a4f-a206-eb0ac3164a25",
+    "persona": "KV//3-7",
+    "names": [
+      "KV//3-7"
+    ],
+    "runs": 1,
+    "bestRank": 89,
+    "worstRank": 89,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2307616,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 89,
+        "ms": 2307616,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "163cce44-c9b5-440c-ad87-2d67c27cffa6",
     "persona": "zch.rys",
     "names": [
@@ -1566,8 +1592,8 @@
       "Morker"
     ],
     "runs": 1,
-    "bestRank": 80,
-    "worstRank": 80,
+    "bestRank": 102,
+    "worstRank": 102,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1579,7 +1605,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 80,
+        "rank": 102,
         "ms": 2513704,
         "dish": "Sundaes"
       }

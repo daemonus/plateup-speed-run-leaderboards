@@ -4,7 +4,7 @@
   "names": [
     "koumori144"
   ],
-  "runs": 35,
+  "runs": 36,
   "bestRank": 59,
   "worstRank": 339,
   "firstPlaces": 0,
@@ -46,7 +46,8 @@
     94,
     95,
     96,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -293,6 +294,13 @@
       "rank": 152,
       "ms": 3194086,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 105,
+      "ms": 2532812,
+      "dish": "Sundaes"
     }
   ]
 }

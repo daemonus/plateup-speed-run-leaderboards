@@ -4,19 +4,20 @@
   "names": [
     "photonem"
   ],
-  "runs": 5,
-  "bestRank": 77,
+  "runs": 6,
+  "bestRank": 33,
   "worstRank": 593,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2411002,
+  "bestMs": 1561743,
   "weeksActive": [
     92,
     93,
     94,
     96,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 138,
       "ms": 3052618,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 33,
+      "ms": 1561743,
+      "dish": "Sundaes"
     }
   ]
 }

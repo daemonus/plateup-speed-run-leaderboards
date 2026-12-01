@@ -4,7 +4,7 @@
   "names": [
     "jaytails"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 117,
   "worstRank": 190,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 2910597,
   "weeksActive": [
     88,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 117,
       "ms": 2910597,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 150,
+      "ms": 3389184,
+      "dish": "Sundaes"
     }
   ]
 }

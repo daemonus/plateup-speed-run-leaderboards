@@ -1436,8 +1436,8 @@
       "BeyEfendi"
     ],
     "runs": 1,
-    "bestRank": 116,
-    "worstRank": 116,
+    "bestRank": 149,
+    "worstRank": 149,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1449,7 +1449,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 116,
+        "rank": 149,
         "ms": 3357898,
         "dish": "Sundaes"
       }
@@ -2362,6 +2362,32 @@
         "rank": 473,
         "ms": 3151980,
         "dish": "Turkey"
+      }
+    ]
+  },
+  {
+    "id": "a5c65358-7319-4bd5-aaae-8098b4fd61e4",
+    "persona": "Ambulance",
+    "names": [
+      "Ambulance"
+    ],
+    "runs": 1,
+    "bestRank": 54,
+    "worstRank": 54,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 1901271,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 54,
+        "ms": 1901271,
+        "dish": "Sundaes"
       }
     ]
   },

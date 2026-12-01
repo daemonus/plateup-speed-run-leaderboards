@@ -4,13 +4,13 @@
   "names": [
     "Lil_Kinky_Pinata"
   ],
-  "runs": 12,
-  "bestRank": 65,
+  "runs": 13,
+  "bestRank": 63,
   "worstRank": 364,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2493576,
+  "bestMs": 2023733,
   "weeksActive": [
     -64,
     72,
@@ -23,7 +23,8 @@
     93,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 203,
       "ms": 4110699,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 63,
+      "ms": 2023733,
+      "dish": "Sundaes"
     }
   ]
 }

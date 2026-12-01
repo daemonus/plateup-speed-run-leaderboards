@@ -4,13 +4,13 @@
   "names": [
     "DilloTheBillo"
   ],
-  "runs": 38,
+  "runs": 39,
   "bestRank": 1,
   "worstRank": 283,
   "firstPlaces": 1,
-  "top3": 5,
-  "top10": 17,
-  "bestMs": 1013498,
+  "top3": 6,
+  "top10": 18,
+  "bestMs": 624129,
   "weeksActive": [
     -52,
     -51,
@@ -49,7 +49,8 @@
     62,
     83,
     90,
-    92
+    92,
+    99
   ],
   "history": [
     {
@@ -317,6 +318,13 @@
       "rank": 13,
       "ms": 1461261,
       "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 2,
+      "ms": 624129,
+      "dish": "Sundaes"
     }
   ]
 }

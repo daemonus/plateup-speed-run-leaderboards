@@ -4,13 +4,13 @@
   "names": [
     "eletsia"
   ],
-  "runs": 8,
-  "bestRank": 253,
+  "runs": 9,
+  "bestRank": 130,
   "worstRank": 881,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3206811,
+  "bestMs": 2901498,
   "weeksActive": [
     56,
     58,
@@ -19,7 +19,8 @@
     86,
     92,
     93,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 525,
       "ms": 4896830,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 130,
+      "ms": 2901498,
+      "dish": "Sundaes"
     }
   ]
 }
