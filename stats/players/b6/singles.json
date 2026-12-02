@@ -3872,5 +3872,31 @@
         "dish": "Breakfast"
       }
     ]
+  },
+  {
+    "id": "b6feeca6-baf4-470a-85ea-b757753b2d5e",
+    "persona": "Catastrophic.exe",
+    "names": [
+      "Catastrophic.exe"
+    ],
+    "runs": 1,
+    "bestRank": 267,
+    "worstRank": 267,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4444544,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 267,
+        "ms": 4444544,
+        "dish": "Sundaes"
+      }
+    ]
   }
 ]

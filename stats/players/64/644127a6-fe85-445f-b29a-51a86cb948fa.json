@@ -4,13 +4,13 @@
   "names": [
     "chrysannek"
   ],
-  "runs": 8,
-  "bestRank": 48,
+  "runs": 9,
+  "bestRank": 38,
   "worstRank": 213,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 1691472,
+  "bestMs": 1428009,
   "weeksActive": [
     31,
     35,
@@ -19,7 +19,8 @@
     60,
     80,
     81,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 82,
       "ms": 2423717,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 38,
+      "ms": 1428009,
+      "dish": "Sundaes"
     }
   ]
 }

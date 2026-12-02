@@ -4,7 +4,7 @@
   "names": [
     "immortlraven"
   ],
-  "runs": 52,
+  "runs": 53,
   "bestRank": 10,
   "worstRank": 216,
   "firstPlaces": 0,
@@ -63,7 +63,8 @@
     93,
     94,
     95,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -429,6 +430,13 @@
       "rank": 54,
       "ms": 2659579,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 51,
+      "ms": 1633479,
+      "dish": "Sundaes"
     }
   ]
 }

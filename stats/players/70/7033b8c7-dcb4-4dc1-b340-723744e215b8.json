@@ -4,7 +4,7 @@
   "names": [
     "Pushur59"
   ],
-  "runs": 14,
+  "runs": 15,
   "bestRank": 177,
   "worstRank": 772,
   "firstPlaces": 0,
@@ -25,7 +25,8 @@
     89,
     91,
     92,
-    93
+    93,
+    99
   ],
   "history": [
     {
@@ -125,6 +126,13 @@
       "rank": 385,
       "ms": 4778435,
       "dish": "Salad"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 261,
+      "ms": 4239134,
+      "dish": "Sundaes"
     }
   ]
 }

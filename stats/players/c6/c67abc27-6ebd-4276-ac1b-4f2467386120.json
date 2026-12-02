@@ -4,13 +4,13 @@
   "names": [
     "DarkAngel ~(^0^)~"
   ],
-  "runs": 20,
-  "bestRank": 155,
+  "runs": 21,
+  "bestRank": 150,
   "worstRank": 753,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2571776,
+  "bestMs": 2542455,
   "weeksActive": [
     -50,
     -45,
@@ -31,7 +31,8 @@
     64,
     78,
     83,
-    90
+    90,
+    99
   ],
   "history": [
     {
@@ -172,6 +173,13 @@
       "start": "2026-09-28",
       "rank": 170,
       "ms": 2760969,
+      "dish": "Sundaes"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 150,
+      "ms": 2542455,
       "dish": "Sundaes"
     }
   ]

@@ -1670,8 +1670,8 @@
       "GenoXci"
     ],
     "runs": 1,
-    "bestRank": 222,
-    "worstRank": 222,
+    "bestRank": 257,
+    "worstRank": 257,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1683,7 +1683,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 222,
+        "rank": 257,
         "ms": 4044181,
         "dish": "Sundaes"
       }
@@ -2960,6 +2960,32 @@
         "rank": 144,
         "ms": 4432750,
         "dish": "Breakfast"
+      }
+    ]
+  },
+  {
+    "id": "31e30185-8e1b-4e5f-80bc-da5f25923f51",
+    "persona": "clover",
+    "names": [
+      "clover"
+    ],
+    "runs": 1,
+    "bestRank": 276,
+    "worstRank": 276,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4749237,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 276,
+        "ms": 4749237,
+        "dish": "Sundaes"
       }
     ]
   },

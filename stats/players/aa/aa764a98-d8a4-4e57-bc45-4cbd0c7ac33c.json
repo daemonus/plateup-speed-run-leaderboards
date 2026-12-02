@@ -4,9 +4,9 @@
   "names": [
     "Bathrobe Hero"
   ],
-  "runs": 12,
+  "runs": 13,
   "bestRank": 33,
-  "worstRank": 147,
+  "worstRank": 167,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
@@ -23,7 +23,8 @@
     76,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 52,
       "ms": 2363697,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 167,
+      "ms": 2709599,
+      "dish": "Sundaes"
     }
   ]
 }

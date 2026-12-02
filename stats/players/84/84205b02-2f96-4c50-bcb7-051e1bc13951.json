@@ -4,16 +4,17 @@
   "names": [
     "Crazywoman5775"
   ],
-  "runs": 2,
-  "bestRank": 139,
+  "runs": 3,
+  "bestRank": 79,
   "worstRank": 245,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2819690,
+  "bestMs": 1973784,
   "weeksActive": [
     90,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 139,
       "ms": 2819690,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 79,
+      "ms": 1973784,
+      "dish": "Sundaes"
     }
   ]
 }

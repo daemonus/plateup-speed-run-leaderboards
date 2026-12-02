@@ -4,13 +4,13 @@
   "names": [
     "amatukiserika"
   ],
-  "runs": 10,
-  "bestRank": 21,
+  "runs": 11,
+  "bestRank": 20,
   "worstRank": 120,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2017502,
+  "bestMs": 1093814,
   "weeksActive": [
     4,
     5,
@@ -21,7 +21,8 @@
     92,
     94,
     96,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 48,
       "ms": 2297322,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 20,
+      "ms": 1093814,
+      "dish": "Sundaes"
     }
   ]
 }

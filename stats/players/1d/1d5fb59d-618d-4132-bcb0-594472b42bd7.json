@@ -4,7 +4,7 @@
   "names": [
     "Sail#miya0807"
   ],
-  "runs": 33,
+  "runs": 34,
   "bestRank": 5,
   "worstRank": 350,
   "firstPlaces": 0,
@@ -44,7 +44,8 @@
     81,
     82,
     83,
-    84
+    84,
+    99
   ],
   "history": [
     {
@@ -276,6 +277,13 @@
       "start": "2026-08-17",
       "rank": 66,
       "ms": 1356963,
+      "dish": "Sundaes"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 33,
+      "ms": 1388855,
       "dish": "Sundaes"
     }
   ]

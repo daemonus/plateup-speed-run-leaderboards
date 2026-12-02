@@ -676,6 +676,32 @@
     ]
   },
   {
+    "id": "834be3bf-d1c6-407f-8b6b-a8e6ebf68929",
+    "persona": "error404",
+    "names": [
+      "error404"
+    ],
+    "runs": 1,
+    "bestRank": 120,
+    "worstRank": 120,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2312895,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 120,
+        "ms": 2312895,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "834c66bb-574f-4ca8-89ff-178df658cefa",
     "persona": "\u5495\u5495\u5B50",
     "names": [
@@ -1894,6 +1920,32 @@
         "rank": 661,
         "ms": 9296985,
         "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
+    "id": "83b5f966-19a0-4f21-babc-8be0d6857f2f",
+    "persona": "GigaBussy",
+    "names": [
+      "GigaBussy"
+    ],
+    "runs": 1,
+    "bestRank": 101,
+    "worstRank": 101,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2171001,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 101,
+        "ms": 2171001,
+        "dish": "Sundaes"
       }
     ]
   },

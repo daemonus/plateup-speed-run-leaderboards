@@ -4,7 +4,7 @@
   "names": [
     "d5shen"
   ],
-  "runs": 47,
+  "runs": 48,
   "bestRank": 4,
   "worstRank": 405,
   "firstPlaces": 0,
@@ -58,7 +58,8 @@
     94,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -389,6 +390,13 @@
       "rank": 20,
       "ms": 1739352,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 25,
+      "ms": 1174789,
+      "dish": "Sundaes"
     }
   ]
 }

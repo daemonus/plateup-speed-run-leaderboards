@@ -2814,8 +2814,8 @@
       "qwo"
     ],
     "runs": 1,
-    "bestRank": 164,
-    "worstRank": 164,
+    "bestRank": 193,
+    "worstRank": 193,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2827,7 +2827,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 164,
+        "rank": 193,
         "ms": 2993858,
         "dish": "Sundaes"
       }
@@ -3272,6 +3272,32 @@
         "rank": 159,
         "ms": 3500492,
         "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
+    "id": "7eda2835-0644-4f91-800f-36685b8fb19f",
+    "persona": "Glaucus",
+    "names": [
+      "Glaucus"
+    ],
+    "runs": 1,
+    "bestRank": 138,
+    "worstRank": 138,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2475954,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 138,
+        "ms": 2475954,
+        "dish": "Sundaes"
       }
     ]
   },

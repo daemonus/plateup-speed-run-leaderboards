@@ -136,8 +136,8 @@
       "hera"
     ],
     "runs": 1,
-    "bestRank": 244,
-    "worstRank": 244,
+    "bestRank": 283,
+    "worstRank": 283,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -149,7 +149,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 244,
+        "rank": 283,
         "ms": 7856364,
         "dish": "Sundaes"
       }
@@ -1098,8 +1098,8 @@
       "MarioNet"
     ],
     "runs": 1,
-    "bestRank": 234,
-    "worstRank": 234,
+    "bestRank": 274,
+    "worstRank": 274,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1111,7 +1111,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 234,
+        "rank": 274,
         "ms": 4670042,
         "dish": "Sundaes"
       }
@@ -1712,32 +1712,6 @@
         "rank": 389,
         "ms": 4454773,
         "dish": "Pizza"
-      }
-    ]
-  },
-  {
-    "id": "0f87164f-1fc3-4b3a-85bc-2b81385bf6ae",
-    "persona": "ZenMaster",
-    "names": [
-      "ZenMaster"
-    ],
-    "runs": 1,
-    "bestRank": 505,
-    "worstRank": 505,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 4743951,
-    "weeksActive": [
-      96
-    ],
-    "history": [
-      {
-        "week": 96,
-        "start": "2026-11-09",
-        "rank": 505,
-        "ms": 4743951,
-        "dish": "Pies"
       }
     ]
   },

@@ -864,8 +864,8 @@
       "timothyassad"
     ],
     "runs": 1,
-    "bestRank": 94,
-    "worstRank": 94,
+    "bestRank": 108,
+    "worstRank": 108,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -877,7 +877,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 94,
+        "rank": 108,
         "ms": 2240351,
         "dish": "Sundaes"
       }
@@ -1842,6 +1842,32 @@
         "rank": 101,
         "ms": 2364852,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "809234de-3138-4444-946b-c9d832287b8f",
+    "persona": "\u9648\u5C0F\u75AF",
+    "names": [
+      "\u9648\u5C0F\u75AF"
+    ],
+    "runs": 1,
+    "bestRank": 242,
+    "worstRank": 242,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3754417,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 242,
+        "ms": 3754417,
+        "dish": "Sundaes"
       }
     ]
   },

@@ -312,6 +312,32 @@
     ]
   },
   {
+    "id": "2318b8c9-b371-429f-9d21-c60afa414edc",
+    "persona": "buzz92708",
+    "names": [
+      "buzz92708"
+    ],
+    "runs": 1,
+    "bestRank": 265,
+    "worstRank": 265,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4304133,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 265,
+        "ms": 4304133,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "231912ee-48d0-423e-98cd-cbe59ea64bfa",
     "persona": "Trithan",
     "names": [
@@ -2736,8 +2762,8 @@
       "\u5187\u65E0"
     ],
     "runs": 1,
-    "bestRank": 182,
-    "worstRank": 182,
+    "bestRank": 214,
+    "worstRank": 214,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2749,7 +2775,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 182,
+        "rank": 214,
         "ms": 3271281,
         "dish": "Sundaes"
       }

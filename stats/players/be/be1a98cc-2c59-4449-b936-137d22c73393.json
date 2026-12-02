@@ -4,16 +4,17 @@
   "names": [
     "Jacquie"
   ],
-  "runs": 2,
-  "bestRank": 593,
+  "runs": 3,
+  "bestRank": 269,
   "worstRank": 1170,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 5876965,
+  "bestMs": 4478028,
   "weeksActive": [
     92,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 593,
       "ms": 5876965,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 269,
+      "ms": 4478028,
+      "dish": "Sundaes"
     }
   ]
 }

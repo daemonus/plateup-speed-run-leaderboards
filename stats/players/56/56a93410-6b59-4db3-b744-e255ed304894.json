@@ -4,7 +4,7 @@
   "names": [
     "selotlikar15"
   ],
-  "runs": 19,
+  "runs": 20,
   "bestRank": 100,
   "worstRank": 580,
   "firstPlaces": 0,
@@ -30,7 +30,8 @@
     81,
     82,
     83,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -165,6 +166,13 @@
       "rank": 187,
       "ms": 3766886,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 127,
+      "ms": 2405598,
+      "dish": "Sundaes"
     }
   ]
 }
