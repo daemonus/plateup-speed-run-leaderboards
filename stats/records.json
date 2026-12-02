@@ -43,7 +43,7 @@
     {
       "id": "e0dc8e83-6d0b-4bcd-89f8-e873531934de",
       "persona": "DilloTheBillo",
-      "ms": 624129,
+      "ms": 609961,
       "week": 99,
       "rank": 2,
       "dish": "Sundaes"
@@ -65,19 +65,27 @@
       "dish": "Sundaes"
     },
     {
+      "id": "ea3bbfa4-c490-4990-b294-4836c5af47e2",
+      "persona": "Hocktor",
+      "ms": 708486,
+      "week": 99,
+      "rank": 3,
+      "dish": "Sundaes"
+    },
+    {
       "id": "b801e1b5-945b-46a3-8069-d5ef26fdfd63",
       "persona": "peachify",
       "ms": 740173,
       "week": 99,
-      "rank": 4,
+      "rank": 5,
       "dish": "Sundaes"
     },
     {
       "id": "89b9b10d-6440-4eec-a285-c3da523767df",
       "persona": "3mmber",
-      "ms": 775742,
+      "ms": 744874,
       "week": 99,
-      "rank": 5,
+      "rank": 6,
       "dish": "Sundaes"
     },
     {
@@ -109,7 +117,7 @@
       "persona": "\u5C11",
       "ms": 808104,
       "week": 99,
-      "rank": 6,
+      "rank": 7,
       "dish": "Sundaes"
     },
     {
@@ -125,7 +133,7 @@
       "persona": "Selene_Russell",
       "ms": 810011,
       "week": 99,
-      "rank": 7,
+      "rank": 8,
       "dish": "Sundaes"
     },
     {
@@ -169,14 +177,6 @@
       "dish": "Sundaes"
     },
     {
-      "id": "ea3bbfa4-c490-4990-b294-4836c5af47e2",
-      "persona": "Hocktor",
-      "ms": 843068,
-      "week": 98,
-      "rank": 1,
-      "dish": "Burgers"
-    },
-    {
       "id": "dab9c81a-5d32-4880-996d-46a9fd7311ef",
       "persona": "flipped bits",
       "ms": 843176,
@@ -189,7 +189,7 @@
       "persona": ".Tamigotchi",
       "ms": 843704,
       "week": 99,
-      "rank": 8,
+      "rank": 9,
       "dish": "Sundaes"
     },
     {
@@ -440,11 +440,6 @@
       "count": 23
     },
     {
-      "id": "4a70321e-2716-4a20-8522-419f8e1fc741",
-      "persona": "ducttapegirl369",
-      "count": 22
-    },
-    {
       "id": "69d68c40-d1d6-49b4-9cc5-8025d941ae25",
       "persona": "onom_nom",
       "count": 22
@@ -453,6 +448,11 @@
       "id": "7b119ad6-3737-4b5a-bc29-730fc8c959c8",
       "persona": "Fangz_88",
       "count": 22
+    },
+    {
+      "id": "01311f25-54f7-4bc5-88ba-23d3826f1c3d",
+      "persona": "Robin",
+      "count": 21
     }
   ],
   "mostAppearances": [
@@ -554,7 +554,7 @@
     {
       "id": "03c4d724-0704-4dc3-92a2-2e1c8ac94546",
       "persona": "TroubledPhoenix",
-      "count": 117
+      "count": 118
     },
     {
       "id": "a599aa83-0787-4090-b21c-21a3c201c5cb",

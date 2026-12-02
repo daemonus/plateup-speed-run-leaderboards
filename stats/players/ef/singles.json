@@ -136,8 +136,8 @@
       "\u5976\u9F99\u6700\u53EF\u7231"
     ],
     "runs": 1,
-    "bestRank": 192,
-    "worstRank": 192,
+    "bestRank": 220,
+    "worstRank": 220,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -149,7 +149,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 192,
+        "rank": 220,
         "ms": 2992346,
         "dish": "Sundaes"
       }
@@ -880,6 +880,32 @@
         "rank": 552,
         "ms": 3080690,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "ef424dfc-00cf-4372-8bc3-cd1bd9f3b6f1",
+    "persona": "\u8424\u8424\u5927\u738B",
+    "names": [
+      "\u8424\u8424\u5927\u738B"
+    ],
+    "runs": 1,
+    "bestRank": 265,
+    "worstRank": 265,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3496959,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 265,
+        "ms": 3496959,
+        "dish": "Sundaes"
       }
     ]
   },
@@ -3100,8 +3126,8 @@
       "zephyr"
     ],
     "runs": 1,
-    "bestRank": 240,
-    "worstRank": 240,
+    "bestRank": 279,
+    "worstRank": 279,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3113,7 +3139,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 240,
+        "rank": 279,
         "ms": 3728580,
         "dish": "Sundaes"
       }

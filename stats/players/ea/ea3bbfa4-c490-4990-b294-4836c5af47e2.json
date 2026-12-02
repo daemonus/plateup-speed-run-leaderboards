@@ -4,13 +4,13 @@
   "names": [
     "Hocktor"
   ],
-  "runs": 9,
+  "runs": 10,
   "bestRank": 1,
   "worstRank": 4,
   "firstPlaces": 2,
-  "top3": 8,
-  "top10": 9,
-  "bestMs": 843068,
+  "top3": 9,
+  "top10": 10,
+  "bestMs": 708486,
   "weeksActive": [
     89,
     91,
@@ -20,7 +20,8 @@
     95,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 1,
       "ms": 843068,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 3,
+      "ms": 708486,
+      "dish": "Sundaes"
     }
   ]
 }

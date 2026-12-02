@@ -1976,6 +1976,32 @@
     ]
   },
   {
+    "id": "5f7a118b-bf75-4171-91db-7a13b8358eec",
+    "persona": "GhostFaceKiller",
+    "names": [
+      "GhostFaceKiller"
+    ],
+    "runs": 1,
+    "bestRank": 312,
+    "worstRank": 312,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4631482,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 312,
+        "ms": 4631482,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "5f7adbc7-9b21-41e5-a042-442883a32e92",
     "persona": "raw",
     "names": [
@@ -3438,8 +3464,8 @@
       "smezxcv"
     ],
     "runs": 1,
-    "bestRank": 106,
-    "worstRank": 106,
+    "bestRank": 121,
+    "worstRank": 121,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3451,7 +3477,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 106,
+        "rank": 121,
         "ms": 2221525,
         "dish": "Sundaes"
       }

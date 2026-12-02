@@ -1742,6 +1742,32 @@
     ]
   },
   {
+    "id": "629fbdb8-cc25-4a22-9795-fe8fda9eaa55",
+    "persona": "\u963F\u6613",
+    "names": [
+      "\u963F\u6613"
+    ],
+    "runs": 1,
+    "bestRank": 245,
+    "worstRank": 245,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3258785,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 245,
+        "ms": 3258785,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "62aa0563-916b-4f35-ad3f-4dacbc914ce9",
     "persona": "cqystudylater",
     "names": [
@@ -1904,8 +1930,8 @@
       "claire.stone49"
     ],
     "runs": 1,
-    "bestRank": 272,
-    "worstRank": 272,
+    "bestRank": 311,
+    "worstRank": 311,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1917,7 +1943,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 272,
+        "rank": 311,
         "ms": 4525491,
         "dish": "Sundaes"
       }

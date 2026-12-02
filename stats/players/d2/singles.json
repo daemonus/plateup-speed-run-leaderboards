@@ -910,6 +910,32 @@
     ]
   },
   {
+    "id": "d234a6d8-6395-4eb6-92db-ec9b024621dc",
+    "persona": "genteure",
+    "names": [
+      "genteure"
+    ],
+    "runs": 1,
+    "bestRank": 152,
+    "worstRank": 152,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2450179,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 152,
+        "ms": 2450179,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "d234d1b5-bc5b-49f5-a8ce-a60b0e119adf",
     "persona": "\u30BB\u30F3\u30C1\u307B\u3061\u3043",
     "names": [
@@ -3464,8 +3490,8 @@
       "viskass"
     ],
     "runs": 1,
-    "bestRank": 277,
-    "worstRank": 277,
+    "bestRank": 317,
+    "worstRank": 317,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3477,7 +3503,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 277,
+        "rank": 317,
         "ms": 4846706,
         "dish": "Sundaes"
       }

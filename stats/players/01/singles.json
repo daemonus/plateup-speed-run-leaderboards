@@ -58,8 +58,8 @@
       "CRZYGuac"
     ],
     "runs": 1,
-    "bestRank": 168,
-    "worstRank": 168,
+    "bestRank": 189,
+    "worstRank": 189,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -71,7 +71,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 168,
+        "rank": 189,
         "ms": 2729114,
         "dish": "Sundaes"
       }
@@ -344,8 +344,8 @@
       "Azula"
     ],
     "runs": 1,
-    "bestRank": 130,
-    "worstRank": 130,
+    "bestRank": 147,
+    "worstRank": 147,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -357,7 +357,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 130,
+        "rank": 147,
         "ms": 2425725,
         "dish": "Sundaes"
       }
@@ -386,6 +386,32 @@
         "rank": 293,
         "ms": 3949423,
         "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
+    "id": "01231bf7-f61f-4c7c-a8c1-8d204d79755c",
+    "persona": "308837637",
+    "names": [
+      "308837637"
+    ],
+    "runs": 1,
+    "bestRank": 218,
+    "worstRank": 218,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2987832,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 218,
+        "ms": 2987832,
+        "dish": "Sundaes"
       }
     ]
   },

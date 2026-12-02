@@ -864,8 +864,8 @@
       "timothyassad"
     ],
     "runs": 1,
-    "bestRank": 108,
-    "worstRank": 108,
+    "bestRank": 123,
+    "worstRank": 123,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -877,7 +877,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 108,
+        "rank": 123,
         "ms": 2240351,
         "dish": "Sundaes"
       }
@@ -1852,8 +1852,8 @@
       "\u9648\u5C0F\u75AF"
     ],
     "runs": 1,
-    "bestRank": 242,
-    "worstRank": 242,
+    "bestRank": 281,
+    "worstRank": 281,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1865,7 +1865,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 242,
+        "rank": 281,
         "ms": 3754417,
         "dish": "Sundaes"
       }
@@ -2908,6 +2908,32 @@
         "rank": 364,
         "ms": 3800173,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "80cc05cb-ffae-42a7-b736-9255042121fc",
+    "persona": "ErRonWeasly",
+    "names": [
+      "ErRonWeasly"
+    ],
+    "runs": 1,
+    "bestRank": 196,
+    "worstRank": 196,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2875267,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 196,
+        "ms": 2875267,
+        "dish": "Sundaes"
       }
     ]
   },

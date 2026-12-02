@@ -572,6 +572,32 @@
     ]
   },
   {
+    "id": "853ba337-f09a-4d09-8830-4802f64ca28b",
+    "persona": "miya0909_2007",
+    "names": [
+      "miya0909_2007"
+    ],
+    "runs": 1,
+    "bestRank": 223,
+    "worstRank": 223,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3031047,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 223,
+        "ms": 3031047,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "853c51af-3efc-4348-8572-f2a67c9a2ba0",
     "persona": "Ruloid",
     "names": [
@@ -1504,32 +1530,6 @@
         "rank": 134,
         "ms": 2793656,
         "dish": "Pizza"
-      }
-    ]
-  },
-  {
-    "id": "857da330-09ad-45c5-8af2-92ee44ef4bb8",
-    "persona": "anastaskleo",
-    "names": [
-      "anastaskleo"
-    ],
-    "runs": 1,
-    "bestRank": 510,
-    "worstRank": 510,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 4797641,
-    "weeksActive": [
-      96
-    ],
-    "history": [
-      {
-        "week": 96,
-        "start": "2026-11-09",
-        "rank": 510,
-        "ms": 4797641,
-        "dish": "Pies"
       }
     ]
   },

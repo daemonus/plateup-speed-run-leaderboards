@@ -1618,8 +1618,8 @@
       "H1t"
     ],
     "runs": 1,
-    "bestRank": 202,
-    "worstRank": 202,
+    "bestRank": 232,
+    "worstRank": 232,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1631,7 +1631,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 202,
+        "rank": 232,
         "ms": 3087520,
         "dish": "Sundaes"
       }
@@ -3142,6 +3142,32 @@
         "rank": 287,
         "ms": 5550036,
         "dish": "Salad"
+      }
+    ]
+  },
+  {
+    "id": "58da76a0-9284-46bd-9e17-8781bd1e5829",
+    "persona": "bennyclare",
+    "names": [
+      "bennyclare"
+    ],
+    "runs": 1,
+    "bestRank": 226,
+    "worstRank": 226,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3034498,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 226,
+        "ms": 3034498,
+        "dish": "Sundaes"
       }
     ]
   },

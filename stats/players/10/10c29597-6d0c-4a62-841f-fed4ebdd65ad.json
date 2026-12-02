@@ -4,16 +4,17 @@
   "names": [
     "jas"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 172,
   "worstRank": 425,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4131866,
+  "bestMs": 3586037,
   "weeksActive": [
     96,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 172,
       "ms": 4131866,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 270,
+      "ms": 3586037,
+      "dish": "Sundaes"
     }
   ]
 }

@@ -4,18 +4,19 @@
   "names": [
     "Vanka"
   ],
-  "runs": 4,
-  "bestRank": 184,
+  "runs": 5,
+  "bestRank": 84,
   "worstRank": 405,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3252217,
+  "bestMs": 1892264,
   "weeksActive": [
     -62,
     3,
     4,
-    89
+    89,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 184,
       "ms": 3252217,
       "dish": "Pizza"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 84,
+      "ms": 1892264,
+      "dish": "Sundaes"
     }
   ]
 }

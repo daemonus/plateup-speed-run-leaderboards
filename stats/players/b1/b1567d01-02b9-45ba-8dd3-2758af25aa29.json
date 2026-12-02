@@ -4,16 +4,17 @@
   "names": [
     "BlueMoonCat"
   ],
-  "runs": 2,
-  "bestRank": 118,
+  "runs": 3,
+  "bestRank": 76,
   "worstRank": 200,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2915190,
+  "bestMs": 1779283,
   "weeksActive": [
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 118,
       "ms": 2915190,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 76,
+      "ms": 1779283,
+      "dish": "Sundaes"
     }
   ]
 }

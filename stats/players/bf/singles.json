@@ -292,8 +292,8 @@
       "yoyopyeah"
     ],
     "runs": 1,
-    "bestRank": 186,
-    "worstRank": 186,
+    "bestRank": 212,
+    "worstRank": 212,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -305,7 +305,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 186,
+        "rank": 212,
         "ms": 2957899,
         "dish": "Sundaes"
       }
@@ -2362,6 +2362,32 @@
         "rank": 382,
         "ms": 6161675,
         "dish": "Pizza"
+      }
+    ]
+  },
+  {
+    "id": "bfa19a52-6e35-49b5-8da9-80bc55bb3afa",
+    "persona": "negi_negi",
+    "names": [
+      "negi_negi"
+    ],
+    "runs": 1,
+    "bestRank": 192,
+    "worstRank": 192,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2794444,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 192,
+        "ms": 2794444,
+        "dish": "Sundaes"
       }
     ]
   },

@@ -4,13 +4,13 @@
   "names": [
     "alyaizzati01.ai35"
   ],
-  "runs": 10,
-  "bestRank": 277,
+  "runs": 11,
+  "bestRank": 198,
   "worstRank": 793,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2880273,
+  "bestMs": 2877680,
   "weeksActive": [
     64,
     65,
@@ -21,7 +21,8 @@
     89,
     90,
     92,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 364,
       "ms": 3946581,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 198,
+      "ms": 2877680,
+      "dish": "Sundaes"
     }
   ]
 }

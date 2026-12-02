@@ -318,8 +318,8 @@
       "buzz92708"
     ],
     "runs": 1,
-    "bestRank": 265,
-    "worstRank": 265,
+    "bestRank": 304,
+    "worstRank": 304,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -331,7 +331,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 265,
+        "rank": 304,
         "ms": 4304133,
         "dish": "Sundaes"
       }
@@ -1976,6 +1976,32 @@
     ]
   },
   {
+    "id": "239bfcf1-5953-46ad-b820-a83b66070501",
+    "persona": "\u66A6\u98A8\u6C34",
+    "names": [
+      "\u66A6\u98A8\u6C34"
+    ],
+    "runs": 1,
+    "bestRank": 60,
+    "worstRank": 60,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 1638563,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 60,
+        "ms": 1638563,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "239c22d8-f7e8-4f3f-95a7-6c6ea6bdd194",
     "persona": "\u5C0F\u5C0F\u5927\u58EB\u5175",
     "names": [
@@ -2762,8 +2788,8 @@
       "\u5187\u65E0"
     ],
     "runs": 1,
-    "bestRank": 214,
-    "worstRank": 214,
+    "bestRank": 248,
+    "worstRank": 248,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2775,7 +2801,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 214,
+        "rank": 248,
         "ms": 3271281,
         "dish": "Sundaes"
       }
