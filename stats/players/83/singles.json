@@ -682,8 +682,8 @@
       "error404"
     ],
     "runs": 1,
-    "bestRank": 142,
-    "worstRank": 142,
+    "bestRank": 154,
+    "worstRank": 154,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -695,7 +695,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 142,
+        "rank": 154,
         "ms": 2312895,
         "dish": "Sundaes"
       }
@@ -1664,6 +1664,32 @@
     ]
   },
   {
+    "id": "839e4443-0458-4490-9c1f-14ce47e7d2ed",
+    "persona": "\u9B54\u6CD5\u5C11\u7537\u8C22\u5E7F\u5764",
+    "names": [
+      "\u9B54\u6CD5\u5C11\u7537\u8C22\u5E7F\u5764"
+    ],
+    "runs": 1,
+    "bestRank": 252,
+    "worstRank": 252,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2971509,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 252,
+        "ms": 2971509,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "839fc5b5-de16-4cd8-925f-908373fa3ebb",
     "persona": "Zim",
     "names": [
@@ -1930,8 +1956,8 @@
       "GigaBussy"
     ],
     "runs": 1,
-    "bestRank": 121,
-    "worstRank": 121,
+    "bestRank": 130,
+    "worstRank": 130,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1943,7 +1969,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 121,
+        "rank": 130,
         "ms": 2171001,
         "dish": "Sundaes"
       }

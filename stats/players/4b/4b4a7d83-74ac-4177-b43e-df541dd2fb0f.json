@@ -4,7 +4,7 @@
   "names": [
     "jwdrake960"
   ],
-  "runs": 86,
+  "runs": 87,
   "bestRank": 17,
   "worstRank": 602,
   "firstPlaces": 0,
@@ -97,7 +97,8 @@
     88,
     90,
     91,
-    92
+    92,
+    99
   ],
   "history": [
     {
@@ -701,6 +702,13 @@
       "rank": 35,
       "ms": 1964997,
       "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 122,
+      "ms": 2126846,
+      "dish": "Sundaes"
     }
   ]
 }

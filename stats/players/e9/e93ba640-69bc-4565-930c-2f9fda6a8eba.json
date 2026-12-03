@@ -4,7 +4,7 @@
   "names": [
     "Samuel"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 240,
   "worstRank": 1431,
   "firstPlaces": 0,
@@ -15,7 +15,8 @@
     -93,
     -35,
     -25,
-    -15
+    -15,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 407,
       "ms": 3621558,
       "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 302,
+      "ms": 3335880,
+      "dish": "Sundaes"
     }
   ]
 }

@@ -58,8 +58,8 @@
       "lost_emily_prime"
     ],
     "runs": 1,
-    "bestRank": 287,
-    "worstRank": 287,
+    "bestRank": 323,
+    "worstRank": 323,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -71,8 +71,34 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 287,
+        "rank": 323,
         "ms": 3571739,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
+    "id": "510316a5-09f3-49e6-b971-28aa4c2a738c",
+    "persona": "dexiety",
+    "names": [
+      "dexiety"
+    ],
+    "runs": 1,
+    "bestRank": 380,
+    "worstRank": 380,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4545891,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 380,
+        "ms": 4545891,
         "dish": "Sundaes"
       }
     ]
@@ -2840,8 +2866,8 @@
       "\u5824\u5824\u00F3\u01D2\u00F2"
     ],
     "runs": 1,
-    "bestRank": 302,
-    "worstRank": 302,
+    "bestRank": 339,
+    "worstRank": 339,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2853,7 +2879,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 302,
+        "rank": 339,
         "ms": 3780416,
         "dish": "Sundaes"
       }

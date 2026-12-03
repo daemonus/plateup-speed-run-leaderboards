@@ -2132,6 +2132,32 @@
     ]
   },
   {
+    "id": "c6a2d491-1ab8-4f9f-85c2-787255e66ff8",
+    "persona": "Amy",
+    "names": [
+      "Amy"
+    ],
+    "runs": 1,
+    "bestRank": 288,
+    "worstRank": 288,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3226991,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 288,
+        "ms": 3226991,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "c6a2d7e2-d5c8-417f-bcae-edc833fc1e81",
     "persona": "Charlotte",
     "names": [
@@ -2164,8 +2190,8 @@
       "dead_dake"
     ],
     "runs": 1,
-    "bestRank": 157,
-    "worstRank": 157,
+    "bestRank": 172,
+    "worstRank": 172,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2177,7 +2203,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 157,
+        "rank": 172,
         "ms": 2443287,
         "dish": "Sundaes"
       }

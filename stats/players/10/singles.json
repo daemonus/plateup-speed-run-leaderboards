@@ -682,8 +682,8 @@
       "Sirus Break"
     ],
     "runs": 1,
-    "bestRank": 258,
-    "worstRank": 258,
+    "bestRank": 289,
+    "worstRank": 289,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -695,7 +695,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 258,
+        "rank": 289,
         "ms": 3236961,
         "dish": "Sundaes"
       }
@@ -1660,6 +1660,32 @@
         "rank": 528,
         "ms": 3042407,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "1074e9e4-0af0-4b1c-a479-e6a9f0707268",
+    "persona": "Chino",
+    "names": [
+      "Chino"
+    ],
+    "runs": 1,
+    "bestRank": 321,
+    "worstRank": 321,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3525760,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 321,
+        "ms": 3525760,
+        "dish": "Sundaes"
       }
     ]
   },

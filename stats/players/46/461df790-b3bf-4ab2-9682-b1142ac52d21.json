@@ -4,8 +4,8 @@
   "names": [
     "Confessor"
   ],
-  "runs": 2,
-  "bestRank": 425,
+  "runs": 3,
+  "bestRank": 364,
   "worstRank": 717,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 4105364,
   "weeksActive": [
     13,
-    62
+    62,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 425,
       "ms": 4105364,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 364,
+      "ms": 4165593,
+      "dish": "Sundaes"
     }
   ]
 }

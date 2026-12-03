@@ -4,16 +4,17 @@
   "names": [
     "Disappearing"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 153,
   "worstRank": 346,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3844101,
+  "bestMs": 2923800,
   "weeksActive": [
     96,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 153,
       "ms": 3867940,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 246,
+      "ms": 2923800,
+      "dish": "Sundaes"
     }
   ]
 }
