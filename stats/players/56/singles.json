@@ -598,6 +598,32 @@
     ]
   },
   {
+    "id": "562f0f67-6231-413c-ad68-60146ac65141",
+    "persona": "Pahudon",
+    "names": [
+      "Pahudon"
+    ],
+    "runs": 1,
+    "bestRank": 246,
+    "worstRank": 246,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3090161,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 246,
+        "ms": 3090161,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "5630583f-a171-4c36-b262-0454c924439d",
     "persona": "hank081083",
     "names": [
@@ -1774,8 +1800,8 @@
       "Priya\u0027s Hubby"
     ],
     "runs": 1,
-    "bestRank": 309,
-    "worstRank": 309,
+    "bestRank": 336,
+    "worstRank": 336,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1787,7 +1813,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 309,
+        "rank": 336,
         "ms": 4489665,
         "dish": "Sundaes"
       }

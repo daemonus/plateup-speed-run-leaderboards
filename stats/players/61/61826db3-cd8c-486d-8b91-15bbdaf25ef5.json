@@ -4,7 +4,7 @@
   "names": [
     "Krouton"
   ],
-  "runs": 13,
+  "runs": 14,
   "bestRank": 143,
   "worstRank": 405,
   "firstPlaces": 0,
@@ -24,7 +24,8 @@
     69,
     70,
     92,
-    94
+    94,
+    99
   ],
   "history": [
     {
@@ -117,6 +118,13 @@
       "rank": 172,
       "ms": 3295155,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 148,
+      "ms": 2375128,
+      "dish": "Sundaes"
     }
   ]
 }
