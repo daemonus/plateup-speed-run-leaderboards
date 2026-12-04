@@ -390,6 +390,32 @@
     ]
   },
   {
+    "id": "8a29863b-19a4-4f26-8f2e-052cf0cdfdb5",
+    "persona": "Coga08",
+    "names": [
+      "Coga08"
+    ],
+    "runs": 1,
+    "bestRank": 371,
+    "worstRank": 371,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3818447,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 371,
+        "ms": 3818447,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "8a2ad67a-590c-4721-b362-24d6bed29d22",
     "persona": "Remukira",
     "names": [
@@ -1098,8 +1124,8 @@
       "CL"
     ],
     "runs": 1,
-    "bestRank": 319,
-    "worstRank": 319,
+    "bestRank": 345,
+    "worstRank": 345,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1111,7 +1137,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 319,
+        "rank": 345,
         "ms": 3505881,
         "dish": "Sundaes"
       }

@@ -4,7 +4,7 @@
   "names": [
     "n.tk.lee"
   ],
-  "runs": 77,
+  "runs": 78,
   "bestRank": 10,
   "worstRank": 527,
   "firstPlaces": 0,
@@ -88,7 +88,8 @@
     84,
     88,
     95,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -629,6 +630,13 @@
       "rank": 49,
       "ms": 2563191,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 83,
+      "ms": 1749654,
+      "dish": "Sundaes"
     }
   ]
 }

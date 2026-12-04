@@ -4,13 +4,13 @@
   "names": [
     "Chrystophir"
   ],
-  "runs": 73,
+  "runs": 74,
   "bestRank": 7,
   "worstRank": 436,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 1,
-  "bestMs": 1450272,
+  "bestMs": 1398006,
   "weeksActive": [
     -17,
     -16,
@@ -84,7 +84,8 @@
     87,
     88,
     95,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -597,6 +598,13 @@
       "rank": 21,
       "ms": 1960815,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 47,
+      "ms": 1398006,
+      "dish": "Sundaes"
     }
   ]
 }

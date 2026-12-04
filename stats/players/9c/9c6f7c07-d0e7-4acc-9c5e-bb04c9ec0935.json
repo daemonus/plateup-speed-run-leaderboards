@@ -4,16 +4,17 @@
   "names": [
     "RoastedMouse"
   ],
-  "runs": 2,
-  "bestRank": 403,
+  "runs": 3,
+  "bestRank": 251,
   "worstRank": 518,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3650034,
+  "bestMs": 2868963,
   "weeksActive": [
     -4,
-    23
+    23,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 403,
       "ms": 3650034,
       "dish": "Turkey"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 251,
+      "ms": 2868963,
+      "dish": "Sundaes"
     }
   ]
 }

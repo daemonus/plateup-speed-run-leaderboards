@@ -4,13 +4,13 @@
   "names": [
     "Chey"
   ],
-  "runs": 11,
+  "runs": 12,
   "bestRank": 131,
   "worstRank": 344,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2923840,
+  "bestMs": 2257848,
   "weeksActive": [
     48,
     49,
@@ -22,7 +22,8 @@
     69,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 150,
       "ms": 3170062,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 155,
+      "ms": 2257848,
+      "dish": "Sundaes"
     }
   ]
 }

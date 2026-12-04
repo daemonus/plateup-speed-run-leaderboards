@@ -4,7 +4,7 @@
   "names": [
     "sftbllstorm13"
   ],
-  "runs": 49,
+  "runs": 50,
   "bestRank": 42,
   "worstRank": 463,
   "firstPlaces": 0,
@@ -60,7 +60,8 @@
     95,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -405,6 +406,13 @@
       "rank": 169,
       "ms": 3488433,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 93,
+      "ms": 1821326,
+      "dish": "Sundaes"
     }
   ]
 }

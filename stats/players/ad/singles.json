@@ -214,8 +214,8 @@
       "webmang"
     ],
     "runs": 1,
-    "bestRank": 233,
-    "worstRank": 233,
+    "bestRank": 255,
+    "worstRank": 255,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -227,7 +227,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 233,
+        "rank": 255,
         "ms": 2878903,
         "dish": "Sundaes"
       }
@@ -802,6 +802,32 @@
         "rank": 115,
         "ms": 2746483,
         "dish": "Salad"
+      }
+    ]
+  },
+  {
+    "id": "ad2f3a84-5285-4353-b472-0cfef875759e",
+    "persona": "\u3044\u305A\u307F",
+    "names": [
+      "\u3044\u305A\u307F"
+    ],
+    "runs": 1,
+    "bestRank": 211,
+    "worstRank": 211,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2578419,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 211,
+        "ms": 2578419,
+        "dish": "Sundaes"
       }
     ]
   },

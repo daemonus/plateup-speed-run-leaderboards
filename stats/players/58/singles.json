@@ -1618,8 +1618,8 @@
       "H1t"
     ],
     "runs": 1,
-    "bestRank": 272,
-    "worstRank": 272,
+    "bestRank": 296,
+    "worstRank": 296,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1631,7 +1631,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 272,
+        "rank": 296,
         "ms": 3087520,
         "dish": "Sundaes"
       }
@@ -2730,6 +2730,32 @@
     ]
   },
   {
+    "id": "58c852af-7af3-4b5f-997c-9792c5a5974b",
+    "persona": "Sollux",
+    "names": [
+      "Sollux"
+    ],
+    "runs": 1,
+    "bestRank": 363,
+    "worstRank": 363,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3727965,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 363,
+        "ms": 3727965,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "58c88898-9034-4286-9fb2-1d1180900e18",
     "persona": "TheOakTrees",
     "names": [
@@ -3152,8 +3178,8 @@
       "bennyclare"
     ],
     "runs": 1,
-    "bestRank": 265,
-    "worstRank": 265,
+    "bestRank": 288,
+    "worstRank": 288,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3165,7 +3191,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 265,
+        "rank": 288,
         "ms": 3034498,
         "dish": "Sundaes"
       }

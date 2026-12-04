@@ -4,13 +4,13 @@
   "names": [
     "emilia_fo_realia"
   ],
-  "runs": 11,
-  "bestRank": 145,
+  "runs": 12,
+  "bestRank": 85,
   "worstRank": 747,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2557420,
+  "bestMs": 1765802,
   "weeksActive": [
     -94,
     -87,
@@ -22,7 +22,8 @@
     -75,
     -17,
     -16,
-    9
+    9,
+    99
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 163,
       "ms": 2908997,
       "dish": "Breakfast"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 85,
+      "ms": 1765802,
+      "dish": "Sundaes"
     }
   ]
 }

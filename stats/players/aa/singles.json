@@ -1014,6 +1014,32 @@
     ]
   },
   {
+    "id": "aa4550b9-0c45-4cd1-b6a6-576c266e1dd4",
+    "persona": "dredog11",
+    "names": [
+      "dredog11"
+    ],
+    "runs": 1,
+    "bestRank": 176,
+    "worstRank": 176,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2388993,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 176,
+        "ms": 2388993,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "aa4b1f31-35e4-4738-ac0d-c9c5e26935c6",
     "persona": "cheylachey",
     "names": [
@@ -1540,8 +1566,8 @@
       "\u70B8\u70B8\u70B8\u70B8\u7206\u7C73\u82B1"
     ],
     "runs": 1,
-    "bestRank": 318,
-    "worstRank": 318,
+    "bestRank": 344,
+    "worstRank": 344,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1553,7 +1579,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 318,
+        "rank": 344,
         "ms": 3500873,
         "dish": "Sundaes"
       }
@@ -3090,6 +3116,32 @@
         "rank": 26,
         "ms": 2343713,
         "dish": "Salad"
+      }
+    ]
+  },
+  {
+    "id": "aade2c74-5815-4973-9642-1a35378eae04",
+    "persona": "Snoopy",
+    "names": [
+      "Snoopy"
+    ],
+    "runs": 1,
+    "bestRank": 404,
+    "worstRank": 404,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4335884,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 404,
+        "ms": 4335884,
+        "dish": "Sundaes"
       }
     ]
   },
