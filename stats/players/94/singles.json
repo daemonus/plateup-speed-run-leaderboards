@@ -500,8 +500,8 @@
       "inkdragon21"
     ],
     "runs": 1,
-    "bestRank": 353,
-    "worstRank": 353,
+    "bestRank": 435,
+    "worstRank": 435,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -513,7 +513,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 353,
+        "rank": 435,
         "ms": 3594963,
         "dish": "Sundaes"
       }
@@ -2258,6 +2258,32 @@
         "rank": 42,
         "ms": 1685974,
         "dish": "Turkey"
+      }
+    ]
+  },
+  {
+    "id": "94a1cd3a-1ef6-4715-b378-d6c7c6f265a6",
+    "persona": "Katterinchen",
+    "names": [
+      "Katterinchen"
+    ],
+    "runs": 1,
+    "bestRank": 481,
+    "worstRank": 481,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4053177,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 481,
+        "ms": 4053177,
+        "dish": "Sundaes"
       }
     ]
   },

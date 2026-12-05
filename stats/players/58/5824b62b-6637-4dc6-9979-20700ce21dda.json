@@ -4,7 +4,7 @@
   "names": [
     "cathyisvu"
   ],
-  "runs": 31,
+  "runs": 32,
   "bestRank": 37,
   "worstRank": 259,
   "firstPlaces": 0,
@@ -42,7 +42,8 @@
     88,
     92,
     93,
-    95
+    95,
+    99
   ],
   "history": [
     {
@@ -261,6 +262,13 @@
       "rank": 123,
       "ms": 3087184,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 68,
+      "ms": 1564245,
+      "dish": "Sundaes"
     }
   ]
 }

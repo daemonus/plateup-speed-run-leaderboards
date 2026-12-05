@@ -4,17 +4,18 @@
   "names": [
     "moshi.mochi.mochi"
   ],
-  "runs": 3,
-  "bestRank": 94,
+  "runs": 4,
+  "bestRank": 42,
   "worstRank": 195,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2521491,
+  "bestMs": 1239264,
   "weeksActive": [
     95,
     96,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 174,
       "ms": 4135897,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 42,
+      "ms": 1239264,
+      "dish": "Sundaes"
     }
   ]
 }

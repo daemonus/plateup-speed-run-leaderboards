@@ -234,6 +234,32 @@
     ]
   },
   {
+    "id": "7017ccfd-ef35-4707-a0bc-2dd172ef7933",
+    "persona": "Bella",
+    "names": [
+      "Bella"
+    ],
+    "runs": 1,
+    "bestRank": 439,
+    "worstRank": 439,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3619911,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 439,
+        "ms": 3619911,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "70196553-db0b-45bb-af00-4b53ecbf2009",
     "persona": "BBurner",
     "names": [
@@ -1774,8 +1800,8 @@
       "ponkan"
     ],
     "runs": 1,
-    "bestRank": 262,
-    "worstRank": 262,
+    "bestRank": 326,
+    "worstRank": 326,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1787,7 +1813,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 262,
+        "rank": 326,
         "ms": 2897445,
         "dish": "Sundaes"
       }

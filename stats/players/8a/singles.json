@@ -396,8 +396,8 @@
       "Coga08"
     ],
     "runs": 1,
-    "bestRank": 371,
-    "worstRank": 371,
+    "bestRank": 456,
+    "worstRank": 456,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -409,7 +409,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 371,
+        "rank": 456,
         "ms": 3818447,
         "dish": "Sundaes"
       }
@@ -1124,8 +1124,8 @@
       "CL"
     ],
     "runs": 1,
-    "bestRank": 345,
-    "worstRank": 345,
+    "bestRank": 427,
+    "worstRank": 427,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1137,7 +1137,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 345,
+        "rank": 427,
         "ms": 3505881,
         "dish": "Sundaes"
       }
@@ -2388,6 +2388,32 @@
         "rank": 233,
         "ms": 3525739,
         "dish": "Pizza"
+      }
+    ]
+  },
+  {
+    "id": "8aebfd32-208f-4221-818f-cb29c217e865",
+    "persona": "\u66FE2",
+    "names": [
+      "\u66FE2"
+    ],
+    "runs": 1,
+    "bestRank": 500,
+    "worstRank": 500,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4324966,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 500,
+        "ms": 4324966,
+        "dish": "Sundaes"
       }
     ]
   },

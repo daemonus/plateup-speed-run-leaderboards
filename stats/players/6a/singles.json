@@ -682,8 +682,8 @@
       "\u80FD\u91CF100%"
     ],
     "runs": 1,
-    "bestRank": 431,
-    "worstRank": 431,
+    "bestRank": 537,
+    "worstRank": 537,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -695,7 +695,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 431,
+        "rank": 537,
         "ms": 9114693,
         "dish": "Sundaes"
       }
@@ -2236,6 +2236,32 @@
     ]
   },
   {
+    "id": "6aa231da-34a4-4561-97b5-b5c4877ce765",
+    "persona": "\u30A2\u30A4\u30D1\u30AB",
+    "names": [
+      "\u30A2\u30A4\u30D1\u30AB"
+    ],
+    "runs": 1,
+    "bestRank": 341,
+    "worstRank": 341,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2978448,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 341,
+        "ms": 2978448,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "6aa2f9bc-20d8-4541-928f-cb888b2efa48",
     "persona": "JAE_Birdy_",
     "names": [
@@ -3324,6 +3350,32 @@
         "rank": 401,
         "ms": 6131912,
         "dish": "Pizza"
+      }
+    ]
+  },
+  {
+    "id": "6ae436e4-243d-403b-850c-47cbba93e6d0",
+    "persona": "Grzyb",
+    "names": [
+      "Grzyb"
+    ],
+    "runs": 1,
+    "bestRank": 416,
+    "worstRank": 416,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3407158,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 416,
+        "ms": 3407158,
+        "dish": "Sundaes"
       }
     ]
   },

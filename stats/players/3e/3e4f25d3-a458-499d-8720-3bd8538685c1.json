@@ -4,18 +4,19 @@
   "names": [
     "yanagi"
   ],
-  "runs": 4,
-  "bestRank": 213,
+  "runs": 5,
+  "bestRank": 187,
   "worstRank": 416,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3160667,
+  "bestMs": 2248337,
   "weeksActive": [
     90,
     93,
     95,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 416,
       "ms": 4251388,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 187,
+      "ms": 2248337,
+      "dish": "Sundaes"
     }
   ]
 }

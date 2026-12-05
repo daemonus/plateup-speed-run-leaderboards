@@ -676,6 +676,32 @@
     ]
   },
   {
+    "id": "ea3c9825-25e3-404c-94a8-5b9037c74658",
+    "persona": "Joanne84",
+    "names": [
+      "Joanne84"
+    ],
+    "runs": 1,
+    "bestRank": 513,
+    "worstRank": 513,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4572750,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 513,
+        "ms": 4572750,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "ea3dc5aa-a6ba-4cbd-99d0-362ad8d57d60",
     "persona": "Giganto2",
     "names": [
@@ -1384,8 +1410,8 @@
       "jfriendtw"
     ],
     "runs": 1,
-    "bestRank": 306,
-    "worstRank": 306,
+    "bestRank": 375,
+    "worstRank": 375,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1397,7 +1423,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 306,
+        "rank": 375,
         "ms": 3179548,
         "dish": "Sundaes"
       }

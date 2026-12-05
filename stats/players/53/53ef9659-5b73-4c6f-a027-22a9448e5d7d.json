@@ -4,16 +4,17 @@
   "names": [
     "shiecchan"
   ],
-  "runs": 2,
-  "bestRank": 228,
+  "runs": 3,
+  "bestRank": 152,
   "worstRank": 377,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3619489,
+  "bestMs": 2068767,
   "weeksActive": [
     94,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 377,
       "ms": 3998212,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 152,
+      "ms": 2068767,
+      "dish": "Sundaes"
     }
   ]
 }

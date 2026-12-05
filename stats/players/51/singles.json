@@ -58,8 +58,8 @@
       "lost_emily_prime"
     ],
     "runs": 1,
-    "bestRank": 349,
-    "worstRank": 349,
+    "bestRank": 431,
+    "worstRank": 431,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -71,7 +71,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 349,
+        "rank": 431,
         "ms": 3571739,
         "dish": "Sundaes"
       }
@@ -84,8 +84,8 @@
       "dexiety"
     ],
     "runs": 1,
-    "bestRank": 411,
-    "worstRank": 411,
+    "bestRank": 512,
+    "worstRank": 512,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -97,7 +97,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 411,
+        "rank": 512,
         "ms": 4545891,
         "dish": "Sundaes"
       }
@@ -334,6 +334,32 @@
         "rank": 742,
         "ms": 6831951,
         "dish": "Turkey"
+      }
+    ]
+  },
+  {
+    "id": "5119e3b3-bd53-4132-90c3-98f4140825b5",
+    "persona": "KotoDT",
+    "names": [
+      "KotoDT"
+    ],
+    "runs": 1,
+    "bestRank": 533,
+    "worstRank": 533,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 6987854,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 533,
+        "ms": 6987854,
+        "dish": "Sundaes"
       }
     ]
   },
@@ -2866,8 +2892,8 @@
       "\u5824\u5824\u00F3\u01D2\u00F2"
     ],
     "runs": 1,
-    "bestRank": 368,
-    "worstRank": 368,
+    "bestRank": 452,
+    "worstRank": 452,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2879,7 +2905,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 368,
+        "rank": 452,
         "ms": 3780416,
         "dish": "Sundaes"
       }

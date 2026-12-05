@@ -1,0 +1,34 @@
+{
+  "id": "15a2c055-265c-4b33-81a3-b6700804a60a",
+  "persona": "\u5955",
+  "names": [
+    "\u5955"
+  ],
+  "runs": 2,
+  "bestRank": 209,
+  "worstRank": 448,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2345723,
+  "weeksActive": [
+    93,
+    99
+  ],
+  "history": [
+    {
+      "week": 93,
+      "start": "2026-10-19",
+      "rank": 448,
+      "ms": 5224751,
+      "dish": "Salad"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 209,
+      "ms": 2345723,
+      "dish": "Sundaes"
+    }
+  ]
+}

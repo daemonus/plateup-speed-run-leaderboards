@@ -4,7 +4,7 @@
   "names": [
     "Jones"
   ],
-  "runs": 37,
+  "runs": 38,
   "bestRank": 27,
   "worstRank": 255,
   "firstPlaces": 0,
@@ -48,7 +48,8 @@
     95,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -309,6 +310,13 @@
       "rank": 111,
       "ms": 2863165,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 168,
+      "ms": 2161106,
+      "dish": "Sundaes"
     }
   ]
 }

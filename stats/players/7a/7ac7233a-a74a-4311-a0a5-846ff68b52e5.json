@@ -4,16 +4,17 @@
   "names": [
     "Vento"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 177,
-  "worstRank": 208,
+  "worstRank": 214,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4159571,
+  "bestMs": 2374616,
   "weeksActive": [
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 208,
       "ms": 4208506,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 214,
+      "ms": 2374616,
+      "dish": "Sundaes"
     }
   ]
 }

@@ -1436,8 +1436,8 @@
       "MNTL."
     ],
     "runs": 1,
-    "bestRank": 241,
-    "worstRank": 241,
+    "bestRank": 298,
+    "worstRank": 298,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1449,7 +1449,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 241,
+        "rank": 298,
         "ms": 2741837,
         "dish": "Sundaes"
       }
@@ -1764,6 +1764,32 @@
         "rank": 564,
         "ms": 4479290,
         "dish": "Turkey"
+      }
+    ]
+  },
+  {
+    "id": "e07f4f22-e406-4b0a-9050-5607745f4c0e",
+    "persona": "polarizz39",
+    "names": [
+      "polarizz39"
+    ],
+    "runs": 1,
+    "bestRank": 204,
+    "worstRank": 204,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2313561,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 204,
+        "ms": 2313561,
+        "dish": "Sundaes"
       }
     ]
   },

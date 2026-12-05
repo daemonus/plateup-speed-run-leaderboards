@@ -780,6 +780,32 @@
     ]
   },
   {
+    "id": "123bff42-f6e6-4541-a0a2-aacdb8e61be1",
+    "persona": "\u5927\u867E\u7C73",
+    "names": [
+      "\u5927\u867E\u7C73"
+    ],
+    "runs": 1,
+    "bestRank": 412,
+    "worstRank": 412,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3398995,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 412,
+        "ms": 3398995,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "123e921a-9a17-4274-9956-ff329e49822c",
     "persona": "HassanM",
     "names": [
@@ -1566,8 +1592,8 @@
       "FireLordEthan"
     ],
     "runs": 1,
-    "bestRank": 268,
-    "worstRank": 268,
+    "bestRank": 332,
+    "worstRank": 332,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1579,7 +1605,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 268,
+        "rank": 332,
         "ms": 2920260,
         "dish": "Sundaes"
       }

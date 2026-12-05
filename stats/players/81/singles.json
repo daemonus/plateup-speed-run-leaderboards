@@ -1176,8 +1176,8 @@
       "Mastertlf"
     ],
     "runs": 1,
-    "bestRank": 386,
-    "worstRank": 386,
+    "bestRank": 476,
+    "worstRank": 476,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1189,7 +1189,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 386,
+        "rank": 476,
         "ms": 3996513,
         "dish": "Sundaes"
       }
@@ -2492,32 +2492,6 @@
         "rank": 768,
         "ms": 3796054,
         "dish": "Pies"
-      }
-    ]
-  },
-  {
-    "id": "81d125ae-0e1a-464a-b1ff-12f557094df8",
-    "persona": "sonushibli",
-    "names": [
-      "sonushibli"
-    ],
-    "runs": 1,
-    "bestRank": 555,
-    "worstRank": 555,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3946367,
-    "weeksActive": [
-      3
-    ],
-    "history": [
-      {
-        "week": 3,
-        "start": "2025-01-27",
-        "rank": 555,
-        "ms": 3946367,
-        "dish": "Fish"
       }
     ]
   },

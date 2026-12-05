@@ -1,0 +1,34 @@
+{
+  "id": "19a66cde-a655-4cba-9731-820ab39b8ef5",
+  "persona": "EXM",
+  "names": [
+    "EXM"
+  ],
+  "runs": 2,
+  "bestRank": 219,
+  "worstRank": 230,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2439847,
+  "weeksActive": [
+    97,
+    99
+  ],
+  "history": [
+    {
+      "week": 97,
+      "start": "2026-11-16",
+      "rank": 219,
+      "ms": 5201027,
+      "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 230,
+      "ms": 2439847,
+      "dish": "Sundaes"
+    }
+  ]
+}

@@ -1254,8 +1254,8 @@
       "RedFoxKiller55"
     ],
     "runs": 1,
-    "bestRank": 381,
-    "worstRank": 381,
+    "bestRank": 471,
+    "worstRank": 471,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1267,7 +1267,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 381,
+        "rank": 471,
         "ms": 3937347,
         "dish": "Sundaes"
       }
@@ -1868,6 +1868,32 @@
         "rank": 523,
         "ms": 6041017,
         "dish": "Breakfast"
+      }
+    ]
+  },
+  {
+    "id": "0379cc10-ea6a-4c15-b9e7-7d40a4834493",
+    "persona": "deans973411",
+    "names": [
+      "deans973411"
+    ],
+    "runs": 1,
+    "bestRank": 385,
+    "worstRank": 385,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3229607,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 385,
+        "ms": 3229607,
+        "dish": "Sundaes"
       }
     ]
   },

@@ -936,6 +936,32 @@
     ]
   },
   {
+    "id": "5d400820-f76e-4ca7-8e5d-bb1bb6bbb6fa",
+    "persona": "M1k0to",
+    "names": [
+      "M1k0to"
+    ],
+    "runs": 1,
+    "bestRank": 391,
+    "worstRank": 391,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3252889,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 391,
+        "ms": 3252889,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "5d41e25e-a9e8-4a88-a5ab-dc5c6bbb71a2",
     "persona": "GreymoorByNight",
     "names": [
@@ -2164,8 +2190,8 @@
       "\u9B54\u6CD5\u6CBB\u4E86"
     ],
     "runs": 1,
-    "bestRank": 416,
-    "worstRank": 416,
+    "bestRank": 518,
+    "worstRank": 518,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2177,7 +2203,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 416,
+        "rank": 518,
         "ms": 4747729,
         "dish": "Sundaes"
       }
@@ -2632,8 +2658,8 @@
       "oranngepie"
     ],
     "runs": 1,
-    "bestRank": 62,
-    "worstRank": 62,
+    "bestRank": 69,
+    "worstRank": 69,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2645,7 +2671,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 62,
+        "rank": 69,
         "ms": 1572354,
         "dish": "Sundaes"
       }
@@ -2751,32 +2777,6 @@
         "start": "2023-03-27",
         "rank": 867,
         "ms": 2354460,
-        "dish": "Fish"
-      }
-    ]
-  },
-  {
-    "id": "5de2ac83-b43f-449c-81e3-0677a3348ce3",
-    "persona": "snsd515",
-    "names": [
-      "snsd515"
-    ],
-    "runs": 1,
-    "bestRank": 1064,
-    "worstRank": 1064,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 5600416,
-    "weeksActive": [
-      92
-    ],
-    "history": [
-      {
-        "week": 92,
-        "start": "2026-10-12",
-        "rank": 1064,
-        "ms": 5600416,
         "dish": "Fish"
       }
     ]

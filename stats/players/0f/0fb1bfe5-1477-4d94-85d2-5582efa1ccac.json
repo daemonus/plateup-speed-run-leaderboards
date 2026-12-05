@@ -4,18 +4,19 @@
   "names": [
     "zhang13613709441"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 168,
   "worstRank": 364,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2825312,
+  "bestMs": 2355096,
   "weeksActive": [
     51,
     59,
     66,
-    89
+    89,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 364,
       "ms": 5287859,
       "dish": "Pizza"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 211,
+      "ms": 2355096,
+      "dish": "Sundaes"
     }
   ]
 }

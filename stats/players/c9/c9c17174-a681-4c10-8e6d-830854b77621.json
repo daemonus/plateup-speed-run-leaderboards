@@ -4,13 +4,13 @@
   "names": [
     "SoavDannom"
   ],
-  "runs": 69,
+  "runs": 70,
   "bestRank": 18,
   "worstRank": 1232,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 1785611,
+  "bestMs": 1422239,
   "weeksActive": [
     -94,
     -93,
@@ -80,7 +80,8 @@
     94,
     95,
     96,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -565,6 +566,13 @@
       "rank": 131,
       "ms": 3016236,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 55,
+      "ms": 1422239,
+      "dish": "Sundaes"
     }
   ]
 }

@@ -838,8 +838,8 @@
       "philpoop"
     ],
     "runs": 1,
-    "bestRank": 398,
-    "worstRank": 398,
+    "bestRank": 493,
+    "worstRank": 493,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -851,7 +851,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 398,
+        "rank": 493,
         "ms": 4238053,
         "dish": "Sundaes"
       }
@@ -1530,6 +1530,32 @@
         "rank": 1484,
         "ms": 3772687,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "a3640b9e-d172-4918-b1b5-394d268efb81",
+    "persona": "\u3054\u3093\u304E\u3064\u306D",
+    "names": [
+      "\u3054\u3093\u304E\u3064\u306D"
+    ],
+    "runs": 1,
+    "bestRank": 75,
+    "worstRank": 75,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 1604242,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 75,
+        "ms": 1604242,
+        "dish": "Sundaes"
       }
     ]
   },

@@ -4,16 +4,17 @@
   "names": [
     "E.N.D.1592"
   ],
-  "runs": 2,
-  "bestRank": 392,
+  "runs": 3,
+  "bestRank": 141,
   "worstRank": 858,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4096194,
+  "bestMs": 2023610,
   "weeksActive": [
     92,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 392,
       "ms": 4096194,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 141,
+      "ms": 2023610,
+      "dish": "Sundaes"
     }
   ]
 }

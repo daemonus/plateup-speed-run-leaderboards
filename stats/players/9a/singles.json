@@ -1618,8 +1618,8 @@
       "Suzune Yuuki"
     ],
     "runs": 1,
-    "bestRank": 274,
-    "worstRank": 274,
+    "bestRank": 338,
+    "worstRank": 338,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1631,7 +1631,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 274,
+        "rank": 338,
         "ms": 2970932,
         "dish": "Sundaes"
       }
@@ -2596,6 +2596,32 @@
         "rank": 449,
         "ms": 4456362,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "9abdf17a-0e68-42f3-9f67-be668de8dc43",
+    "persona": "WiseKNG",
+    "names": [
+      "WiseKNG"
+    ],
+    "runs": 1,
+    "bestRank": 313,
+    "worstRank": 313,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2858698,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 313,
+        "ms": 2858698,
+        "dish": "Sundaes"
       }
     ]
   },

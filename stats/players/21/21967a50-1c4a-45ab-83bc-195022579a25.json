@@ -4,16 +4,17 @@
   "names": [
     "Yarblek"
   ],
-  "runs": 2,
-  "bestRank": 271,
+  "runs": 3,
+  "bestRank": 234,
   "worstRank": 279,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2660130,
+  "bestMs": 2456464,
   "weeksActive": [
     86,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 271,
       "ms": 3496111,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 234,
+      "ms": 2456464,
+      "dish": "Sundaes"
     }
   ]
 }

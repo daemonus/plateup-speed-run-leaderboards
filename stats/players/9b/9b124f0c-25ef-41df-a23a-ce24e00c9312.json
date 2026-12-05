@@ -4,7 +4,7 @@
   "names": [
     "bpeng0507"
   ],
-  "runs": 8,
+  "runs": 9,
   "bestRank": 101,
   "worstRank": 293,
   "firstPlaces": 0,
@@ -19,7 +19,8 @@
     -13,
     -12,
     -10,
-    78
+    78,
+    99
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 168,
       "ms": 2975640,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 253,
+      "ms": 2535900,
+      "dish": "Sundaes"
     }
   ]
 }

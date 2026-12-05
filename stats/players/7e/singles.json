@@ -1118,6 +1118,32 @@
     ]
   },
   {
+    "id": "7e502a81-f47e-410d-b586-7cb6d38155f1",
+    "persona": "oimo",
+    "names": [
+      "oimo"
+    ],
+    "runs": 1,
+    "bestRank": 400,
+    "worstRank": 400,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3298906,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 400,
+        "ms": 3298906,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "7e516511-4758-4751-9a98-ed8516eeeaf7",
     "persona": "ATHighlander",
     "names": [
@@ -2814,8 +2840,8 @@
       "qwo"
     ],
     "runs": 1,
-    "bestRank": 282,
-    "worstRank": 282,
+    "bestRank": 347,
+    "worstRank": 347,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2827,7 +2853,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 282,
+        "rank": 347,
         "ms": 2993858,
         "dish": "Sundaes"
       }
@@ -3282,8 +3308,8 @@
       "Glaucus"
     ],
     "runs": 1,
-    "bestRank": 191,
-    "worstRank": 191,
+    "bestRank": 238,
+    "worstRank": 238,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3295,7 +3321,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 191,
+        "rank": 238,
         "ms": 2475954,
         "dish": "Sundaes"
       }

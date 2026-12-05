@@ -4,16 +4,17 @@
   "names": [
     "ninjaduck"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 191,
   "worstRank": 354,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2941538,
+  "bestMs": 2855442,
   "weeksActive": [
     77,
-    85
+    85,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 191,
       "ms": 2941538,
       "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 312,
+      "ms": 2855442,
+      "dish": "Sundaes"
     }
   ]
 }

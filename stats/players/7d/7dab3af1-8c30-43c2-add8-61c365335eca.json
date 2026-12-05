@@ -4,13 +4,13 @@
   "names": [
     "DriestDear840"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 203,
   "worstRank": 669,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3507628,
+  "bestMs": 3185653,
   "weeksActive": [
     -63,
     -62,
@@ -18,7 +18,8 @@
     -60,
     -21,
     -15,
-    82
+    82,
+    99
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 307,
       "ms": 3507628,
       "dish": "Pizza"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 376,
+      "ms": 3185653,
+      "dish": "Sundaes"
     }
   ]
 }

@@ -4,16 +4,17 @@
   "names": [
     "12345"
   ],
-  "runs": 2,
-  "bestRank": 259,
+  "runs": 3,
+  "bestRank": 62,
   "worstRank": 777,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4645953,
+  "bestMs": 1481740,
   "weeksActive": [
     91,
-    92
+    92,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 777,
       "ms": 4645953,
       "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 62,
+      "ms": 1481740,
+      "dish": "Sundaes"
     }
   ]
 }

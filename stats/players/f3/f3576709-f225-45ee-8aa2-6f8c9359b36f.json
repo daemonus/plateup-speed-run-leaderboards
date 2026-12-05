@@ -1,0 +1,34 @@
+{
+  "id": "f3576709-f225-45ee-8aa2-6f8c9359b36f",
+  "persona": "manu",
+  "names": [
+    "manu"
+  ],
+  "runs": 2,
+  "bestRank": 529,
+  "worstRank": 587,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 4216488,
+  "weeksActive": [
+    52,
+    99
+  ],
+  "history": [
+    {
+      "week": 52,
+      "start": "2026-01-05",
+      "rank": 587,
+      "ms": 4216488,
+      "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 529,
+      "ms": 5252461,
+      "dish": "Sundaes"
+    }
+  ]
+}
