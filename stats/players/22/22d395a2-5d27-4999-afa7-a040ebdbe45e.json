@@ -4,7 +4,7 @@
   "names": [
     "Peridote"
   ],
-  "runs": 108,
+  "runs": 109,
   "bestRank": 37,
   "worstRank": 591,
   "firstPlaces": 0,
@@ -119,7 +119,8 @@
     95,
     96,
     97,
-    98
+    98,
+    99
   ],
   "history": [
     {
@@ -877,6 +878,13 @@
       "rank": 65,
       "ms": 2478032,
       "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 243,
+      "ms": 2289589,
+      "dish": "Sundaes"
     }
   ]
 }

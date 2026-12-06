@@ -162,8 +162,8 @@
       "JHOCPRO_Vanilla"
     ],
     "runs": 1,
-    "bestRank": 606,
-    "worstRank": 606,
+    "bestRank": 615,
+    "worstRank": 615,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -175,7 +175,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 606,
+        "rank": 615,
         "ms": 3983983,
         "dish": "Sundaes"
       }
@@ -2960,32 +2960,6 @@
         "rank": 303,
         "ms": 3992098,
         "dish": "Hot Dogs"
-      }
-    ]
-  },
-  {
-    "id": "59e70148-f56f-49c9-b977-0caae1e391cd",
-    "persona": "singcoi",
-    "names": [
-      "singcoi"
-    ],
-    "runs": 1,
-    "bestRank": 268,
-    "worstRank": 268,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 7761318,
-    "weeksActive": [
-      98
-    ],
-    "history": [
-      {
-        "week": 98,
-        "start": "2026-11-23",
-        "rank": 268,
-        "ms": 7761318,
-        "dish": "Burgers"
       }
     ]
   },

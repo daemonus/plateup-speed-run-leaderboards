@@ -4,13 +4,13 @@
   "names": [
     "BassThumper10"
   ],
-  "runs": 8,
+  "runs": 9,
   "bestRank": 104,
   "worstRank": 370,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2456355,
+  "bestMs": 2074604,
   "weeksActive": [
     -61,
     -10,
@@ -19,7 +19,8 @@
     7,
     20,
     68,
-    87
+    87,
+    99
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 104,
       "ms": 3392350,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 192,
+      "ms": 2074604,
+      "dish": "Sundaes"
     }
   ]
 }

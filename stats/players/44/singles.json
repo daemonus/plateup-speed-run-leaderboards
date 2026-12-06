@@ -1144,6 +1144,32 @@
     ]
   },
   {
+    "id": "444ab5af-5178-421f-b98f-2aab52f2a0b0",
+    "persona": "tomjin",
+    "names": [
+      "tomjin"
+    ],
+    "runs": 1,
+    "bestRank": 649,
+    "worstRank": 649,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4314476,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 649,
+        "ms": 4314476,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "444b8551-eaf6-41ba-b803-9d6c371362f5",
     "persona": "mcfuddy2",
     "names": [
@@ -1696,8 +1722,8 @@
       "\u7F57\u91CC\u5427\u55E6\u9B3C"
     ],
     "runs": 1,
-    "bestRank": 480,
-    "worstRank": 480,
+    "bestRank": 488,
+    "worstRank": 488,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1709,7 +1735,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 480,
+        "rank": 488,
         "ms": 3270890,
         "dish": "Sundaes"
       }

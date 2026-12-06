@@ -2346,8 +2346,8 @@
       "maka"
     ],
     "runs": 1,
-    "bestRank": 339,
-    "worstRank": 339,
+    "bestRank": 347,
+    "worstRank": 347,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2359,8 +2359,34 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 339,
+        "rank": 347,
         "ms": 2684408,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
+    "id": "2a92ed12-3ea5-49a0-b452-6815154c59ba",
+    "persona": "nomi san",
+    "names": [
+      "nomi san"
+    ],
+    "runs": 1,
+    "bestRank": 182,
+    "worstRank": 182,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2027378,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 182,
+        "ms": 2027378,
         "dish": "Sundaes"
       }
     ]
@@ -3412,8 +3438,8 @@
       "\u4E00\u53EA\u54B8\u9C7C"
     ],
     "runs": 1,
-    "bestRank": 331,
-    "worstRank": 331,
+    "bestRank": 339,
+    "worstRank": 339,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3425,7 +3451,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 331,
+        "rank": 339,
         "ms": 2666846,
         "dish": "Sundaes"
       }

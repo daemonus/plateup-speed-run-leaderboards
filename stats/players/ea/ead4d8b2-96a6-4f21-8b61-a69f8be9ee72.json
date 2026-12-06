@@ -4,7 +4,7 @@
   "names": [
     "Mish"
   ],
-  "runs": 12,
+  "runs": 13,
   "bestRank": 46,
   "worstRank": 299,
   "firstPlaces": 0,
@@ -23,7 +23,8 @@
     85,
     88,
     93,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 87,
       "ms": 2448747,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 154,
+      "ms": 1901412,
+      "dish": "Sundaes"
     }
   ]
 }

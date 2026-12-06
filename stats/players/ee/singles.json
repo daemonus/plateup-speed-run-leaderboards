@@ -188,8 +188,8 @@
       "h\u5C0F\u54E6"
     ],
     "runs": 1,
-    "bestRank": 683,
-    "worstRank": 683,
+    "bestRank": 694,
+    "worstRank": 694,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -201,7 +201,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 683,
+        "rank": 694,
         "ms": 5707348,
         "dish": "Sundaes"
       }
@@ -3074,8 +3074,8 @@
       "bodiedon"
     ],
     "runs": 1,
-    "bestRank": 684,
-    "worstRank": 684,
+    "bestRank": 695,
+    "worstRank": 695,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3087,7 +3087,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 684,
+        "rank": 695,
         "ms": 5956673,
         "dish": "Sundaes"
       }
@@ -3142,6 +3142,32 @@
         "rank": 536,
         "ms": 7370965,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "eee140fb-a76d-4f1e-a063-59c7422d9fa9",
+    "persona": "Shell_Beck",
+    "names": [
+      "Shell_Beck"
+    ],
+    "runs": 1,
+    "bestRank": 662,
+    "worstRank": 662,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4466326,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 662,
+        "ms": 4466326,
+        "dish": "Sundaes"
       }
     ]
   },
