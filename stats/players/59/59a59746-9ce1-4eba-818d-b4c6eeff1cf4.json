@@ -4,18 +4,19 @@
   "names": [
     "\u6B21\u4E16\u4EE3\u5C0F\u86CB\u7CD5"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 96,
   "worstRank": 426,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2526030,
+  "bestMs": 1868319,
   "weeksActive": [
     86,
     88,
     91,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 96,
       "ms": 2526030,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 143,
+      "ms": 1868319,
+      "dish": "Sundaes"
     }
   ]
 }

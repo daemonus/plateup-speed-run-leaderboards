@@ -4,9 +4,9 @@
   "names": [
     "MuleBin"
   ],
-  "runs": 3,
+  "runs": 4,
   "bestRank": 239,
-  "worstRank": 397,
+  "worstRank": 649,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     95,
     96,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 239,
       "ms": 6424682,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 649,
+      "ms": 4447329,
+      "dish": "Sundaes"
     }
   ]
 }

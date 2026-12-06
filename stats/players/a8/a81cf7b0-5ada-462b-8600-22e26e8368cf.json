@@ -1,0 +1,34 @@
+{
+  "id": "a81cf7b0-5ada-462b-8600-22e26e8368cf",
+  "persona": "iiDog",
+  "names": [
+    "iiDog"
+  ],
+  "runs": 2,
+  "bestRank": 218,
+  "worstRank": 536,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3513908,
+  "weeksActive": [
+    98,
+    99
+  ],
+  "history": [
+    {
+      "week": 98,
+      "start": "2026-11-23",
+      "rank": 218,
+      "ms": 4303180,
+      "dish": "Burgers"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 536,
+      "ms": 3513908,
+      "dish": "Sundaes"
+    }
+  ]
+}

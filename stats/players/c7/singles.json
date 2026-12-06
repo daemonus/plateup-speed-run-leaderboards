@@ -1820,6 +1820,32 @@
     ]
   },
   {
+    "id": "c76f06f0-0ef1-44b9-b930-38422c9738b6",
+    "persona": "cemellia",
+    "names": [
+      "cemellia"
+    ],
+    "runs": 1,
+    "bestRank": 146,
+    "worstRank": 146,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 1888145,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 146,
+        "ms": 1888145,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "c76f45bb-703a-4b39-b3d8-11b29b0561e0",
     "persona": "alanachloeturner",
     "names": [
@@ -2736,8 +2762,8 @@
       "Dr_Groobs"
     ],
     "runs": 1,
-    "bestRank": 490,
-    "worstRank": 490,
+    "bestRank": 629,
+    "worstRank": 629,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2749,7 +2775,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 490,
+        "rank": 629,
         "ms": 4224133,
         "dish": "Sundaes"
       }

@@ -4,7 +4,7 @@
   "names": [
     "0.0"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 220,
   "worstRank": 809,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     12,
     38,
     54,
-    94
+    94,
+    99
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 474,
       "ms": 11472088,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 693,
+      "ms": 12377799,
+      "dish": "Sundaes"
     }
   ]
 }

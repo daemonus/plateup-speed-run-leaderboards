@@ -1,0 +1,34 @@
+{
+  "id": "21efb4d3-b811-494f-9bde-17ed913cd3d3",
+  "persona": "stanley123",
+  "names": [
+    "stanley123"
+  ],
+  "runs": 2,
+  "bestRank": 203,
+  "worstRank": 219,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2152787,
+  "weeksActive": [
+    92,
+    99
+  ],
+  "history": [
+    {
+      "week": 92,
+      "start": "2026-10-12",
+      "rank": 219,
+      "ms": 3105890,
+      "dish": "Fish"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 203,
+      "ms": 2152787,
+      "dish": "Sundaes"
+    }
+  ]
+}

@@ -2002,6 +2002,32 @@
     ]
   },
   {
+    "id": "75a216df-c4f0-48ea-bd53-fc852a62e4f2",
+    "persona": "Dark",
+    "names": [
+      "Dark"
+    ],
+    "runs": 1,
+    "bestRank": 652,
+    "worstRank": 652,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4469479,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 652,
+        "ms": 4469479,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "75a529a9-ebe2-408c-8315-46d764006b1f",
     "persona": "ramidab.t",
     "names": [
@@ -2086,8 +2112,8 @@
       "nicostaehli05"
     ],
     "runs": 1,
-    "bestRank": 424,
-    "worstRank": 424,
+    "bestRank": 530,
+    "worstRank": 530,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2099,7 +2125,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 424,
+        "rank": 530,
         "ms": 3487290,
         "dish": "Sundaes"
       }

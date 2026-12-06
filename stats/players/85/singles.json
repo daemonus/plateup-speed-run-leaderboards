@@ -364,6 +364,32 @@
     ]
   },
   {
+    "id": "851fb44c-8906-4051-9371-9c3834ecd135",
+    "persona": "\u6A39",
+    "names": [
+      "\u6A39"
+    ],
+    "runs": 1,
+    "bestRank": 490,
+    "worstRank": 490,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3305789,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 490,
+        "ms": 3305789,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "8526a766-63c3-4f94-94bc-e88d1f468671",
     "persona": "takatomgoo",
     "names": [
@@ -578,8 +604,8 @@
       "miya0909_2007"
     ],
     "runs": 1,
-    "bestRank": 351,
-    "worstRank": 351,
+    "bestRank": 423,
+    "worstRank": 423,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -591,7 +617,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 351,
+        "rank": 423,
         "ms": 3031047,
         "dish": "Sundaes"
       }
@@ -1306,8 +1332,8 @@
       "Nananam"
     ],
     "runs": 1,
-    "bestRank": 367,
-    "worstRank": 367,
+    "bestRank": 443,
+    "worstRank": 443,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1319,7 +1345,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 367,
+        "rank": 443,
         "ms": 3110804,
         "dish": "Sundaes"
       }
@@ -1452,6 +1478,32 @@
         "rank": 495,
         "ms": 3475427,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "85762437-9008-4d44-81b9-1d5da1ae7e8f",
+    "persona": "\u9EA6\u65CB\u98CE\u5927\u738B",
+    "names": [
+      "\u9EA6\u65CB\u98CE\u5927\u738B"
+    ],
+    "runs": 1,
+    "bestRank": 685,
+    "worstRank": 685,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 5969431,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 685,
+        "ms": 5969431,
+        "dish": "Sundaes"
       }
     ]
   },

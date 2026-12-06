@@ -4,7 +4,7 @@
   "names": [
     "francoisedelorme"
   ],
-  "runs": 51,
+  "runs": 52,
   "bestRank": 75,
   "worstRank": 513,
   "firstPlaces": 0,
@@ -62,7 +62,8 @@
     88,
     89,
     92,
-    96
+    96,
+    99
   ],
   "history": [
     {
@@ -421,6 +422,13 @@
       "rank": 179,
       "ms": 3027943,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 379,
+      "ms": 2871212,
+      "dish": "Sundaes"
     }
   ]
 }

@@ -26,6 +26,32 @@
     ]
   },
   {
+    "id": "42005309-5e2e-4b31-9763-1155750328aa",
+    "persona": "silber.kaffee",
+    "names": [
+      "silber.kaffee"
+    ],
+    "runs": 1,
+    "bestRank": 462,
+    "worstRank": 462,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3210793,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 462,
+        "ms": 3210793,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "4200f273-1f10-4044-a7f5-24fb23d29d9c",
     "persona": "uma",
     "names": [
@@ -2778,32 +2804,6 @@
         "rank": 463,
         "ms": 3136168,
         "dish": "Turkey"
-      }
-    ]
-  },
-  {
-    "id": "42df1138-211f-4a14-90f5-bfe2cccb7993",
-    "persona": "best actor in VP",
-    "names": [
-      "best actor in VP"
-    ],
-    "runs": 1,
-    "bestRank": 337,
-    "worstRank": 337,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3705489,
-    "weeksActive": [
-      82
-    ],
-    "history": [
-      {
-        "week": 82,
-        "start": "2026-08-03",
-        "rank": 337,
-        "ms": 3705489,
-        "dish": "Pizza"
       }
     ]
   },

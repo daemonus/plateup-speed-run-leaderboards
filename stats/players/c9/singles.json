@@ -630,8 +630,8 @@
       "dadasmoking"
     ],
     "runs": 1,
-    "bestRank": 414,
-    "worstRank": 414,
+    "bestRank": 510,
+    "worstRank": 510,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -643,7 +643,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 414,
+        "rank": 510,
         "ms": 3403748,
         "dish": "Sundaes"
       }
@@ -1088,6 +1088,32 @@
         "rank": 197,
         "ms": 4533473,
         "dish": "Burgers"
+      }
+    ]
+  },
+  {
+    "id": "c9494979-9dc5-42b2-b254-f9f573202f98",
+    "persona": "Maeyco",
+    "names": [
+      "Maeyco"
+    ],
+    "runs": 1,
+    "bestRank": 678,
+    "worstRank": 678,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 5169438,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 678,
+        "ms": 5169438,
+        "dish": "Sundaes"
       }
     ]
   },
@@ -3776,8 +3802,8 @@
       "Tuk"
     ],
     "runs": 1,
-    "bestRank": 418,
-    "worstRank": 418,
+    "bestRank": 515,
+    "worstRank": 515,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3789,7 +3815,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 418,
+        "rank": 515,
         "ms": 3411726,
         "dish": "Sundaes"
       }

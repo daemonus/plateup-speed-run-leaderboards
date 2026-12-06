@@ -1800,8 +1800,8 @@
       "\u65B0\u4ED4"
     ],
     "runs": 1,
-    "bestRank": 478,
-    "worstRank": 478,
+    "bestRank": 611,
+    "worstRank": 611,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1813,7 +1813,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 478,
+        "rank": 611,
         "ms": 4006836,
         "dish": "Sundaes"
       }
@@ -2814,8 +2814,8 @@
       "I got two wolves in me"
     ],
     "runs": 1,
-    "bestRank": 329,
-    "worstRank": 329,
+    "bestRank": 394,
+    "worstRank": 394,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2827,7 +2827,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 329,
+        "rank": 394,
         "ms": 2905120,
         "dish": "Sundaes"
       }
@@ -2866,8 +2866,8 @@
       "Chrdak"
     ],
     "runs": 1,
-    "bestRank": 473,
-    "worstRank": 473,
+    "bestRank": 605,
+    "worstRank": 605,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2879,7 +2879,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 473,
+        "rank": 605,
         "ms": 3970397,
         "dish": "Sundaes"
       }
@@ -2964,6 +2964,32 @@
     ]
   },
   {
+    "id": "55eafe75-7242-454f-a319-c030c990ffa2",
+    "persona": "\u4ECE\u767E\u8349\u56ED\u6740\u5230\u4E09\u5473\u4E66\u5C4B",
+    "names": [
+      "\u4ECE\u767E\u8349\u56ED\u6740\u5230\u4E09\u5473\u4E66\u5C4B"
+    ],
+    "runs": 1,
+    "bestRank": 421,
+    "worstRank": 421,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3017513,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 421,
+        "ms": 3017513,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "55ec6467-4ff9-4c43-b6df-fb0722b9ed1c",
     "persona": "MK Night Nurse",
     "names": [
@@ -3012,6 +3038,32 @@
         "rank": 613,
         "ms": 3308441,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "55f2f6dd-b9da-450a-8b9c-5b844f9eff64",
+    "persona": "rcro",
+    "names": [
+      "rcro"
+    ],
+    "runs": 1,
+    "bestRank": 505,
+    "worstRank": 505,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3388317,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 505,
+        "ms": 3388317,
+        "dish": "Sundaes"
       }
     ]
   },

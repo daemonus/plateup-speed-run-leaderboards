@@ -4,7 +4,7 @@
   "names": [
     "EllaOFrail"
   ],
-  "runs": 134,
+  "runs": 135,
   "bestRank": 15,
   "worstRank": 1023,
   "firstPlaces": 0,
@@ -145,7 +145,8 @@
     94,
     95,
     96,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -1085,6 +1086,13 @@
       "rank": 27,
       "ms": 2116729,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 19,
+      "ms": 948981,
+      "dish": "Sundaes"
     }
   ]
 }

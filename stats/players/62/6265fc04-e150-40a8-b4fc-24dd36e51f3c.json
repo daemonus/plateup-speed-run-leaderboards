@@ -4,7 +4,7 @@
   "names": [
     "eskarabajo6.0"
   ],
-  "runs": 38,
+  "runs": 39,
   "bestRank": 99,
   "worstRank": 541,
   "firstPlaces": 0,
@@ -49,7 +49,8 @@
     92,
     93,
     94,
-    95
+    95,
+    99
   ],
   "history": [
     {
@@ -317,6 +318,13 @@
       "rank": 162,
       "ms": 3382849,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 212,
+      "ms": 2195151,
+      "dish": "Sundaes"
     }
   ]
 }

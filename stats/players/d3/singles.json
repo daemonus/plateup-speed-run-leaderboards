@@ -84,8 +84,8 @@
       "FatimahNoel"
     ],
     "runs": 1,
-    "bestRank": 491,
-    "worstRank": 491,
+    "bestRank": 630,
+    "worstRank": 630,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -97,7 +97,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 491,
+        "rank": 630,
         "ms": 4228377,
         "dish": "Sundaes"
       }
@@ -2336,6 +2336,32 @@
         "rank": 477,
         "ms": 4340706,
         "dish": "Pizza"
+      }
+    ]
+  },
+  {
+    "id": "d39b6da6-00a1-4fae-abdd-130c16404652",
+    "persona": "RoyalHug0",
+    "names": [
+      "RoyalHug0"
+    ],
+    "runs": 1,
+    "bestRank": 516,
+    "worstRank": 516,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3425465,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 516,
+        "ms": 3425465,
+        "dish": "Sundaes"
       }
     ]
   },

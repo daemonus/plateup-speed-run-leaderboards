@@ -4,7 +4,7 @@
   "names": [
     "nicodelion"
   ],
-  "runs": 26,
+  "runs": 27,
   "bestRank": 70,
   "worstRank": 425,
   "firstPlaces": 0,
@@ -37,7 +37,8 @@
     89,
     90,
     92,
-    97
+    97,
+    99
   ],
   "history": [
     {
@@ -221,6 +222,13 @@
       "rank": 110,
       "ms": 3326107,
       "dish": "Fajitas"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 393,
+      "ms": 2902237,
+      "dish": "Sundaes"
     }
   ]
 }

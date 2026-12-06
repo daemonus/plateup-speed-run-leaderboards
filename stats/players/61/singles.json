@@ -6,8 +6,8 @@
       "Leegon"
     ],
     "runs": 1,
-    "bestRank": 477,
-    "worstRank": 477,
+    "bestRank": 610,
+    "worstRank": 610,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -19,7 +19,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 477,
+        "rank": 610,
         "ms": 3998173,
         "dish": "Sundaes"
       }
@@ -1352,6 +1352,32 @@
     ]
   },
   {
+    "id": "61689985-5702-4a87-a8f3-84160cd394af",
+    "persona": "UitXsBoT",
+    "names": [
+      "UitXsBoT"
+    ],
+    "runs": 1,
+    "bestRank": 585,
+    "worstRank": 585,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3863979,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 585,
+        "ms": 3863979,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "616bc059-c3d1-45ee-a2e4-4467761ca646",
     "persona": "Mac",
     "names": [
@@ -2362,6 +2388,32 @@
         "rank": 122,
         "ms": 2408749,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "61b46881-a0ad-4dc1-b871-3a12aa1f3eb4",
+    "persona": "sarahlol",
+    "names": [
+      "sarahlol"
+    ],
+    "runs": 1,
+    "bestRank": 192,
+    "worstRank": 192,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2091425,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 192,
+        "ms": 2091425,
+        "dish": "Sundaes"
       }
     ]
   },

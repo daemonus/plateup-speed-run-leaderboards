@@ -1352,6 +1352,32 @@
     ]
   },
   {
+    "id": "f77a8477-36c7-449d-b290-3038b4b1951d",
+    "persona": "asian088",
+    "names": [
+      "asian088"
+    ],
+    "runs": 1,
+    "bestRank": 534,
+    "worstRank": 534,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3506209,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 534,
+        "ms": 3506209,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "f77c506c-6ac3-4f8b-a5c8-4a2dbbcebb40",
     "persona": "\u684C\u7ACB\u65B9",
     "names": [
@@ -2179,32 +2205,6 @@
         "start": "2025-10-13",
         "rank": 184,
         "ms": 3540927,
-        "dish": "Hot Dogs"
-      }
-    ]
-  },
-  {
-    "id": "f7c10831-28b2-4f4b-8998-d0e5a6b4dee4",
-    "persona": "JoxTheBox",
-    "names": [
-      "JoxTheBox"
-    ],
-    "runs": 1,
-    "bestRank": 82,
-    "worstRank": 82,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3035311,
-    "weeksActive": [
-      91
-    ],
-    "history": [
-      {
-        "week": 91,
-        "start": "2026-10-05",
-        "rank": 82,
-        "ms": 3035311,
         "dish": "Hot Dogs"
       }
     ]

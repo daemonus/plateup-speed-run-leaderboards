@@ -240,8 +240,8 @@
       "Ruru_"
     ],
     "runs": 1,
-    "bestRank": 461,
-    "worstRank": 461,
+    "bestRank": 586,
+    "worstRank": 586,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -253,7 +253,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 461,
+        "rank": 586,
         "ms": 3866402,
         "dish": "Sundaes"
       }
@@ -282,6 +282,32 @@
         "rank": 1353,
         "ms": 3497469,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "1f1619aa-4762-4a36-86cf-88f4fcc6e22d",
+    "persona": "\u6D77\u82D4",
+    "names": [
+      "\u6D77\u82D4"
+    ],
+    "runs": 1,
+    "bestRank": 656,
+    "worstRank": 656,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4500324,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 656,
+        "ms": 4500324,
+        "dish": "Sundaes"
       }
     ]
   },

@@ -1,0 +1,34 @@
+{
+  "id": "42df1138-211f-4a14-90f5-bfe2cccb7993",
+  "persona": "best actor in VP",
+  "names": [
+    "best actor in VP"
+  ],
+  "runs": 2,
+  "bestRank": 320,
+  "worstRank": 337,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2629612,
+  "weeksActive": [
+    82,
+    99
+  ],
+  "history": [
+    {
+      "week": 82,
+      "start": "2026-08-03",
+      "rank": 337,
+      "ms": 3705489,
+      "dish": "Pizza"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 320,
+      "ms": 2629612,
+      "dish": "Sundaes"
+    }
+  ]
+}

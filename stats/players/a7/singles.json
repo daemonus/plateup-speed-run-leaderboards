@@ -604,8 +604,8 @@
       "\u4F0A\u6708"
     ],
     "runs": 1,
-    "bestRank": 509,
-    "worstRank": 509,
+    "bestRank": 654,
+    "worstRank": 654,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -617,7 +617,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 509,
+        "rank": 654,
         "ms": 4486825,
         "dish": "Sundaes"
       }
@@ -672,6 +672,32 @@
         "rank": 254,
         "ms": 2959146,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "a73f8c64-8426-44e2-91c0-cd223b3e3a22",
+    "persona": "BlackSiranja",
+    "names": [
+      "BlackSiranja"
+    ],
+    "runs": 1,
+    "bestRank": 537,
+    "worstRank": 537,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3525346,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 537,
+        "ms": 3525346,
+        "dish": "Sundaes"
       }
     ]
   },

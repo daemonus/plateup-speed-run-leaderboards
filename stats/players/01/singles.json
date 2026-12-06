@@ -58,12 +58,12 @@
       "CRZYGuac"
     ],
     "runs": 1,
-    "bestRank": 294,
-    "worstRank": 294,
+    "bestRank": 79,
+    "worstRank": 79,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
-    "bestMs": 2729114,
+    "bestMs": 1472904,
     "weeksActive": [
       99
     ],
@@ -71,8 +71,8 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 294,
-        "ms": 2729114,
+        "rank": 79,
+        "ms": 1472904,
         "dish": "Sundaes"
       }
     ]
@@ -344,8 +344,8 @@
       "Azula"
     ],
     "runs": 1,
-    "bestRank": 226,
-    "worstRank": 226,
+    "bestRank": 268,
+    "worstRank": 268,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -357,7 +357,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 226,
+        "rank": 268,
         "ms": 2425725,
         "dish": "Sundaes"
       }
@@ -396,8 +396,8 @@
       "308837637"
     ],
     "runs": 1,
-    "bestRank": 344,
-    "worstRank": 344,
+    "bestRank": 411,
+    "worstRank": 411,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -409,7 +409,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 344,
+        "rank": 411,
         "ms": 2987832,
         "dish": "Sundaes"
       }
@@ -988,6 +988,32 @@
     ]
   },
   {
+    "id": "014a597b-2445-46d4-b3db-e7e85080ebdf",
+    "persona": "\u9C9C\u5976\u8D85\u597D\u559D",
+    "names": [
+      "\u9C9C\u5976\u8D85\u597D\u559D"
+    ],
+    "runs": 1,
+    "bestRank": 600,
+    "worstRank": 600,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3936758,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 600,
+        "ms": 3936758,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "014c6fc2-ff06-4d56-a11a-f11b5e9c1dcf",
     "persona": "Willoez",
     "names": [
@@ -1332,8 +1358,8 @@
       "\u5976\u6CB9\u5E03\u4E01"
     ],
     "runs": 1,
-    "bestRank": 295,
-    "worstRank": 295,
+    "bestRank": 353,
+    "worstRank": 353,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1345,7 +1371,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 295,
+        "rank": 353,
         "ms": 2729756,
         "dish": "Sundaes"
       }

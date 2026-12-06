@@ -4,9 +4,9 @@
   "names": [
     "\u9752\u7FCE"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 290,
-  "worstRank": 577,
+  "worstRank": 588,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
@@ -15,7 +15,8 @@
     -27,
     -24,
     43,
-    44
+    44,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 352,
       "ms": 3762021,
       "dish": "Breakfast"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 588,
+      "ms": 3879206,
+      "dish": "Sundaes"
     }
   ]
 }

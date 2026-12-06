@@ -1872,6 +1872,32 @@
     ]
   },
   {
+    "id": "e19e4756-d303-450d-bbf7-2c50ba71454e",
+    "persona": "Recursion",
+    "names": [
+      "Recursion"
+    ],
+    "runs": 1,
+    "bestRank": 617,
+    "worstRank": 617,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4098461,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 617,
+        "ms": 4098461,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "e1a1f81b-910d-4858-871c-4b48e18f5683",
     "persona": "Xarvak",
     "names": [
@@ -2892,8 +2918,8 @@
       "lollasweets"
     ],
     "runs": 1,
-    "bestRank": 498,
-    "worstRank": 498,
+    "bestRank": 637,
+    "worstRank": 637,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2905,7 +2931,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 498,
+        "rank": 637,
         "ms": 4282335,
         "dish": "Sundaes"
       }

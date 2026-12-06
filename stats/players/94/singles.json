@@ -500,8 +500,8 @@
       "inkdragon21"
     ],
     "runs": 1,
-    "bestRank": 435,
-    "worstRank": 435,
+    "bestRank": 545,
+    "worstRank": 545,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -513,7 +513,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 435,
+        "rank": 545,
         "ms": 3594963,
         "dish": "Sundaes"
       }
@@ -2268,8 +2268,8 @@
       "Katterinchen"
     ],
     "runs": 1,
-    "bestRank": 481,
-    "worstRank": 481,
+    "bestRank": 614,
+    "worstRank": 614,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2281,7 +2281,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 481,
+        "rank": 614,
         "ms": 4053177,
         "dish": "Sundaes"
       }
@@ -3246,6 +3246,32 @@
         "rank": 709,
         "ms": 4197429,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "94f022ca-b161-4987-bebd-1b9d9f5b7879",
+    "persona": "\u5012\u4E0B\u7761\u89C9",
+    "names": [
+      "\u5012\u4E0B\u7761\u89C9"
+    ],
+    "runs": 1,
+    "bestRank": 471,
+    "worstRank": 471,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3238785,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 471,
+        "ms": 3238785,
+        "dish": "Sundaes"
       }
     ]
   },

@@ -182,6 +182,32 @@
     ]
   },
   {
+    "id": "ee0a7ccc-f291-4ad3-8449-9360d2b463c8",
+    "persona": "h\u5C0F\u54E6",
+    "names": [
+      "h\u5C0F\u54E6"
+    ],
+    "runs": 1,
+    "bestRank": 683,
+    "worstRank": 683,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 5707348,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 683,
+        "ms": 5707348,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "ee1047ed-8637-43ee-a9ef-edc640816462",
     "persona": "TittiPi",
     "names": [
@@ -3048,8 +3074,8 @@
       "bodiedon"
     ],
     "runs": 1,
-    "bestRank": 532,
-    "worstRank": 532,
+    "bestRank": 684,
+    "worstRank": 684,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3061,7 +3087,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 532,
+        "rank": 684,
         "ms": 5956673,
         "dish": "Sundaes"
       }

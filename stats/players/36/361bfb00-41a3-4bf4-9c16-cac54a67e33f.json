@@ -4,18 +4,19 @@
   "names": [
     "\u3080\u3089\u306E\u3059\u3051"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 119,
   "worstRank": 358,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2679604,
+  "bestMs": 2479829,
   "weeksActive": [
     19,
     20,
     31,
-    45
+    45,
+    99
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 119,
       "ms": 3526870,
       "dish": "Salad"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 284,
+      "ms": 2479829,
+      "dish": "Sundaes"
     }
   ]
 }

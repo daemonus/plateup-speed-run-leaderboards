@@ -4,16 +4,17 @@
   "names": [
     "Megg"
   ],
-  "runs": 2,
-  "bestRank": 663,
+  "runs": 3,
+  "bestRank": 562,
   "worstRank": 715,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4357641,
+  "bestMs": 3700818,
   "weeksActive": [
     -92,
-    62
+    62,
+    99
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 663,
       "ms": 14707421,
       "dish": "Pies"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 562,
+      "ms": 3700818,
+      "dish": "Sundaes"
     }
   ]
 }

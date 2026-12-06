@@ -1176,8 +1176,8 @@
       "Mastertlf"
     ],
     "runs": 1,
-    "bestRank": 476,
-    "worstRank": 476,
+    "bestRank": 609,
+    "worstRank": 609,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1189,7 +1189,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 476,
+        "rank": 609,
         "ms": 3996513,
         "dish": "Sundaes"
       }
@@ -2544,6 +2544,32 @@
         "rank": 650,
         "ms": 7832407,
         "dish": "Pizza"
+      }
+    ]
+  },
+  {
+    "id": "81d6fa42-8ff3-4ed5-a4fc-ae84812d4f5f",
+    "persona": "gutemberg_ms",
+    "names": [
+      "gutemberg_ms"
+    ],
+    "runs": 1,
+    "bestRank": 512,
+    "worstRank": 512,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3404765,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 512,
+        "ms": 3404765,
+        "dish": "Sundaes"
       }
     ]
   },

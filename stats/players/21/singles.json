@@ -1223,13 +1223,13 @@
   },
   {
     "id": "21532f37-53f6-481c-8eb1-3dfcc35ae35d",
-    "persona": "miyoung",
+    "persona": "CERRY_",
     "names": [
-      "miyoung"
+      "CERRY_"
     ],
     "runs": 1,
-    "bestRank": 117,
-    "worstRank": 117,
+    "bestRank": 149,
+    "worstRank": 149,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1241,7 +1241,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 117,
+        "rank": 149,
         "ms": 1895427,
         "dish": "Sundaes"
       }
@@ -3584,32 +3584,6 @@
         "rank": 601,
         "ms": 3185131,
         "dish": "Pies"
-      }
-    ]
-  },
-  {
-    "id": "21efb4d3-b811-494f-9bde-17ed913cd3d3",
-    "persona": "stanley123",
-    "names": [
-      "stanley123"
-    ],
-    "runs": 1,
-    "bestRank": 219,
-    "worstRank": 219,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3105890,
-    "weeksActive": [
-      92
-    ],
-    "history": [
-      {
-        "week": 92,
-        "start": "2026-10-12",
-        "rank": 219,
-        "ms": 3105890,
-        "dish": "Fish"
       }
     ]
   },

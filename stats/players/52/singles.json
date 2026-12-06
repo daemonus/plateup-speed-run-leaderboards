@@ -1456,6 +1456,32 @@
     ]
   },
   {
+    "id": "526a29ab-1e54-4318-913c-d7798b612d81",
+    "persona": "Dagron",
+    "names": [
+      "Dagron"
+    ],
+    "runs": 1,
+    "bestRank": 608,
+    "worstRank": 608,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3993830,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 608,
+        "ms": 3993830,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "526aa460-2830-4567-8681-76b642362083",
     "persona": "Burt",
     "names": [
@@ -1696,8 +1722,8 @@
       "meuaena"
     ],
     "runs": 1,
-    "bestRank": 88,
-    "worstRank": 88,
+    "bestRank": 111,
+    "worstRank": 111,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1709,7 +1735,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 88,
+        "rank": 111,
         "ms": 1705753,
         "dish": "Sundaes"
       }

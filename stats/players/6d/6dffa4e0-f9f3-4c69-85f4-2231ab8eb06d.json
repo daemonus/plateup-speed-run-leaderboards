@@ -1,0 +1,34 @@
+{
+  "id": "6dffa4e0-f9f3-4c69-85f4-2231ab8eb06d",
+  "persona": "karacala",
+  "names": [
+    "karacala"
+  ],
+  "runs": 2,
+  "bestRank": 99,
+  "worstRank": 223,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2238780,
+  "weeksActive": [
+    26,
+    99
+  ],
+  "history": [
+    {
+      "week": 26,
+      "start": "2025-07-07",
+      "rank": 99,
+      "ms": 2741848,
+      "dish": "Pizza"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 223,
+      "ms": 2238780,
+      "dish": "Sundaes"
+    }
+  ]
+}

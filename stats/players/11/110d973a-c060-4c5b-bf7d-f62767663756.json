@@ -4,19 +4,20 @@
   "names": [
     "MsAnne"
   ],
-  "runs": 5,
+  "runs": 6,
   "bestRank": 308,
   "worstRank": 820,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4021756,
+  "bestMs": 2643480,
   "weeksActive": [
     -67,
     -30,
     -27,
     -20,
-    16
+    16,
+    99
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 398,
       "ms": 4983463,
       "dish": "Stir Fry"
+    },
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 322,
+      "ms": 2643480,
+      "dish": "Sundaes"
     }
   ]
 }

@@ -890,8 +890,8 @@
       "Pathetique"
     ],
     "runs": 1,
-    "bestRank": 281,
-    "worstRank": 281,
+    "bestRank": 338,
+    "worstRank": 338,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -903,7 +903,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 281,
+        "rank": 338,
         "ms": 2681701,
         "dish": "Sundaes"
       }
@@ -1400,6 +1400,32 @@
         "rank": 644,
         "ms": 4975852,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "2972845e-f02a-4475-9d1b-5d2140efaaa6",
+    "persona": "nerpyshka",
+    "names": [
+      "nerpyshka"
+    ],
+    "runs": 1,
+    "bestRank": 415,
+    "worstRank": 415,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2993480,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 415,
+        "ms": 2993480,
+        "dish": "Sundaes"
       }
     ]
   },

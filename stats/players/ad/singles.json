@@ -130,6 +130,32 @@
     ]
   },
   {
+    "id": "ad05bf94-5c77-40fa-9e35-b9448fd96a3f",
+    "persona": "thisthat",
+    "names": [
+      "thisthat"
+    ],
+    "runs": 1,
+    "bestRank": 335,
+    "worstRank": 335,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2676698,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 335,
+        "ms": 2676698,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
     "id": "ad06e752-5c79-4b62-a599-669304417438",
     "persona": "ED",
     "names": [
@@ -214,8 +240,8 @@
       "webmang"
     ],
     "runs": 1,
-    "bestRank": 319,
-    "worstRank": 319,
+    "bestRank": 383,
+    "worstRank": 383,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -227,8 +253,34 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 319,
+        "rank": 383,
         "ms": 2878903,
+        "dish": "Sundaes"
+      }
+    ]
+  },
+  {
+    "id": "ad0b6487-7036-472d-a098-a2caf9530e48",
+    "persona": "milky_ooooo TikTok",
+    "names": [
+      "milky_ooooo TikTok"
+    ],
+    "runs": 1,
+    "bestRank": 529,
+    "worstRank": 529,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3486267,
+    "weeksActive": [
+      99
+    ],
+    "history": [
+      {
+        "week": 99,
+        "start": "2026-11-30",
+        "rank": 529,
+        "ms": 3486267,
         "dish": "Sundaes"
       }
     ]
@@ -812,8 +864,8 @@
       "\u3044\u305A\u307F"
     ],
     "runs": 1,
-    "bestRank": 262,
-    "worstRank": 262,
+    "bestRank": 312,
+    "worstRank": 312,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -825,7 +877,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 262,
+        "rank": 312,
         "ms": 2578419,
         "dish": "Sundaes"
       }

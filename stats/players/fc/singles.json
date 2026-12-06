@@ -1150,8 +1150,8 @@
       "dargon"
     ],
     "runs": 1,
-    "bestRank": 259,
-    "worstRank": 259,
+    "bestRank": 308,
+    "worstRank": 308,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1163,7 +1163,7 @@
       {
         "week": 99,
         "start": "2026-11-30",
-        "rank": 259,
+        "rank": 308,
         "ms": 2560758,
         "dish": "Sundaes"
       }
@@ -1322,32 +1322,6 @@
         "rank": 1572,
         "ms": 4443922,
         "dish": "Stir Fry"
-      }
-    ]
-  },
-  {
-    "id": "fc6d51a3-2d8b-4f44-a7f1-81d5f58caf07",
-    "persona": "shell_tsukimi",
-    "names": [
-      "shell_tsukimi"
-    ],
-    "runs": 1,
-    "bestRank": 130,
-    "worstRank": 130,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3554097,
-    "weeksActive": [
-      97
-    ],
-    "history": [
-      {
-        "week": 97,
-        "start": "2026-11-16",
-        "rank": 130,
-        "ms": 3554097,
-        "dish": "Fajitas"
       }
     ]
   },
