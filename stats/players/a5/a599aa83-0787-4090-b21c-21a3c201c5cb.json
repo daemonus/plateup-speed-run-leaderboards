@@ -4,12 +4,12 @@
   "names": [
     "jinx"
   ],
-  "runs": 116,
+  "runs": 117,
   "bestRank": 1,
   "worstRank": 1190,
   "firstPlaces": 1,
   "top3": 11,
-  "top10": 39,
+  "top10": 40,
   "bestMs": 687293,
   "weeksActive": [
     -92,
@@ -127,7 +127,8 @@
     95,
     96,
     97,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -941,6 +942,13 @@
       "rank": 8,
       "ms": 785842,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 9,
+      "ms": 1765602,
+      "dish": "Burgers"
     }
   ]
 }

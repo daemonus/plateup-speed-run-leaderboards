@@ -4,12 +4,12 @@
   "names": [
     "suzuka"
   ],
-  "runs": 12,
-  "bestRank": 7,
+  "runs": 13,
+  "bestRank": 3,
   "worstRank": 276,
   "firstPlaces": 0,
-  "top3": 0,
-  "top10": 2,
+  "top3": 1,
+  "top10": 3,
   "bestMs": 1296597,
   "weeksActive": [
     19,
@@ -23,7 +23,8 @@
     93,
     94,
     95,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -108,6 +109,13 @@
       "start": "2026-11-23",
       "rank": 15,
       "ms": 1592002,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 3,
+      "ms": 1488678,
       "dish": "Burgers"
     }
   ]

@@ -4,8 +4,8 @@
   "names": [
     "OwlPrincess"
   ],
-  "runs": 38,
-  "bestRank": 147,
+  "runs": 39,
+  "bestRank": 64,
   "worstRank": 455,
   "firstPlaces": 0,
   "top3": 0,
@@ -49,7 +49,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -317,6 +318,13 @@
       "rank": 237,
       "ms": 2271862,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 64,
+      "ms": 4202030,
+      "dish": "Burgers"
     }
   ]
 }

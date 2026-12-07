@@ -4,8 +4,8 @@
   "names": [
     "TheGreenRoom212"
   ],
-  "runs": 88,
-  "bestRank": 32,
+  "runs": 89,
+  "bestRank": 29,
   "worstRank": 330,
   "firstPlaces": 0,
   "top3": 0,
@@ -99,7 +99,8 @@
     84,
     95,
     96,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -717,6 +718,13 @@
       "rank": 111,
       "ms": 1701667,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 29,
+      "ms": 2692509,
+      "dish": "Burgers"
     }
   ]
 }

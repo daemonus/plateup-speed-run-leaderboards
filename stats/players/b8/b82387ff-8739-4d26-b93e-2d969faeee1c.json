@@ -4,7 +4,7 @@
   "names": [
     "Musher97"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 16,
   "worstRank": 88,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 38,
       "ms": 1074165,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 20,
+      "ms": 2401829,
+      "dish": "Burgers"
     }
   ]
 }

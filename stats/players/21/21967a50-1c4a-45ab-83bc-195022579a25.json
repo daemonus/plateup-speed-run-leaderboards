@@ -4,8 +4,8 @@
   "names": [
     "Yarblek"
   ],
-  "runs": 3,
-  "bestRank": 271,
+  "runs": 4,
+  "bestRank": 38,
   "worstRank": 284,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     86,
     96,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 284,
       "ms": 2456464,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 38,
+      "ms": 3078748,
+      "dish": "Burgers"
     }
   ]
 }

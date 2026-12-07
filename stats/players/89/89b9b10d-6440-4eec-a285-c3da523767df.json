@@ -4,12 +4,12 @@
   "names": [
     "3mmber"
   ],
-  "runs": 42,
-  "bestRank": 7,
+  "runs": 43,
+  "bestRank": 5,
   "worstRank": 295,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 7,
+  "top10": 8,
   "bestMs": 744874,
   "weeksActive": [
     -64,
@@ -53,7 +53,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -349,6 +350,13 @@
       "rank": 7,
       "ms": 744874,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 5,
+      "ms": 1594466,
+      "dish": "Burgers"
     }
   ]
 }

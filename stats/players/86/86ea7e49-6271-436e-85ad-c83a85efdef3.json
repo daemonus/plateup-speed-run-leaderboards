@@ -4,8 +4,8 @@
   "names": [
     "Raagentreg"
   ],
-  "runs": 64,
-  "bestRank": 39,
+  "runs": 65,
+  "bestRank": 35,
   "worstRank": 508,
   "firstPlaces": 0,
   "top3": 0,
@@ -75,7 +75,8 @@
     94,
     96,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -525,6 +526,13 @@
       "rank": 205,
       "ms": 2145347,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 35,
+      "ms": 3070305,
+      "dish": "Burgers"
     }
   ]
 }

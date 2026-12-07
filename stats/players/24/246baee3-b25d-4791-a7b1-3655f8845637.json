@@ -4,8 +4,8 @@
   "names": [
     "Faptain_Curby"
   ],
-  "runs": 7,
-  "bestRank": 29,
+  "runs": 8,
+  "bestRank": 18,
   "worstRank": 321,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     91,
     92,
     93,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 29,
       "ms": 1014858,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 18,
+      "ms": 2389372,
+      "dish": "Burgers"
     }
   ]
 }

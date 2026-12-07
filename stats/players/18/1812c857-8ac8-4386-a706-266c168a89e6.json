@@ -4,8 +4,8 @@
   "names": [
     "syg14"
   ],
-  "runs": 24,
-  "bestRank": 71,
+  "runs": 25,
+  "bestRank": 28,
   "worstRank": 523,
   "firstPlaces": 0,
   "top3": 0,
@@ -35,7 +35,8 @@
     95,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -205,6 +206,13 @@
       "rank": 95,
       "ms": 1593680,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 28,
+      "ms": 2643218,
+      "dish": "Burgers"
     }
   ]
 }

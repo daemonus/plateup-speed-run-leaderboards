@@ -5,12 +5,12 @@
     "Nepovezlo",
     "Stefan"
   ],
-  "runs": 86,
+  "runs": 87,
   "bestRank": 1,
   "worstRank": 170,
   "firstPlaces": 5,
   "top3": 20,
-  "top10": 63,
+  "top10": 64,
   "bestMs": 794980,
   "weeksActive": [
     -94,
@@ -98,7 +98,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -702,6 +703,13 @@
       "rank": 17,
       "ms": 931705,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 4,
+      "ms": 1554470,
+      "dish": "Burgers"
     }
   ]
 }

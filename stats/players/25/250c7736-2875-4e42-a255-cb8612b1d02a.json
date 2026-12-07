@@ -4,7 +4,7 @@
   "names": [
     "Pandahimechan"
   ],
-  "runs": 37,
+  "runs": 38,
   "bestRank": 13,
   "worstRank": 892,
   "firstPlaces": 0,
@@ -48,7 +48,8 @@
     95,
     96,
     97,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -309,6 +310,13 @@
       "rank": 78,
       "ms": 1451190,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 21,
+      "ms": 2423352,
+      "dish": "Burgers"
     }
   ]
 }

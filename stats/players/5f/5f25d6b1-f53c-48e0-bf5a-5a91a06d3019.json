@@ -4,8 +4,8 @@
   "names": [
     "Beckatron"
   ],
-  "runs": 8,
-  "bestRank": 115,
+  "runs": 9,
+  "bestRank": 54,
   "worstRank": 412,
   "firstPlaces": 0,
   "top3": 0,
@@ -19,7 +19,8 @@
     -71,
     -70,
     -68,
-    -64
+    -64,
+    100
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 115,
       "ms": 2949935,
       "dish": "Salad"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 54,
+      "ms": 3675028,
+      "dish": "Burgers"
     }
   ]
 }
