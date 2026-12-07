@@ -4,8 +4,8 @@
   "names": [
     "\u6709\u7EC6\u83CC"
   ],
-  "runs": 5,
-  "bestRank": 134,
+  "runs": 6,
+  "bestRank": 19,
   "worstRank": 509,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     -65,
     83,
     93,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -52,6 +53,13 @@
       "start": "2026-11-23",
       "rank": 221,
       "ms": 4381425,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 19,
+      "ms": 3283127,
       "dish": "Burgers"
     }
   ]

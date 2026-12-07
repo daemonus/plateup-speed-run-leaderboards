@@ -4,12 +4,12 @@
   "names": [
     "Chezy"
   ],
-  "runs": 13,
-  "bestRank": 12,
+  "runs": 14,
+  "bestRank": 4,
   "worstRank": 264,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1035684,
   "weeksActive": [
     87,
@@ -24,7 +24,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -117,6 +118,13 @@
       "rank": 34,
       "ms": 1035684,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 4,
+      "ms": 1690796,
+      "dish": "Burgers"
     }
   ]
 }

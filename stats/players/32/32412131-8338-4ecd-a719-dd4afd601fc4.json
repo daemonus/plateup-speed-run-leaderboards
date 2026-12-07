@@ -4,12 +4,12 @@
   "names": [
     "Cocobear"
   ],
-  "runs": 11,
-  "bestRank": 22,
+  "runs": 12,
+  "bestRank": 6,
   "worstRank": 315,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1803600,
   "weeksActive": [
     88,
@@ -22,7 +22,8 @@
     95,
     96,
     97,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -100,6 +101,13 @@
       "start": "2026-11-23",
       "rank": 40,
       "ms": 2204308,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 6,
+      "ms": 1867939,
       "dish": "Burgers"
     }
   ]
