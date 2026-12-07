@@ -4,8 +4,8 @@
   "names": [
     "agricolazax"
   ],
-  "runs": 36,
-  "bestRank": 86,
+  "runs": 37,
+  "bestRank": 11,
   "worstRank": 535,
   "firstPlaces": 0,
   "top3": 0,
@@ -47,7 +47,8 @@
     75,
     77,
     78,
-    92
+    92,
+    100
   ],
   "history": [
     {
@@ -301,6 +302,13 @@
       "rank": 535,
       "ms": 4063012,
       "dish": "Fish"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 11,
+      "ms": 3117524,
+      "dish": "Burgers"
     }
   ]
 }

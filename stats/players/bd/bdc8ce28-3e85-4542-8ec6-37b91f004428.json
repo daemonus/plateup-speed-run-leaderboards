@@ -4,12 +4,12 @@
   "names": [
     "Danzose"
   ],
-  "runs": 12,
-  "bestRank": 16,
+  "runs": 13,
+  "bestRank": 10,
   "worstRank": 326,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1557605,
   "weeksActive": [
     -20,
@@ -23,7 +23,8 @@
     82,
     91,
     94,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 85,
       "ms": 1557605,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 10,
+      "ms": 2519980,
+      "dish": "Burgers"
     }
   ]
 }

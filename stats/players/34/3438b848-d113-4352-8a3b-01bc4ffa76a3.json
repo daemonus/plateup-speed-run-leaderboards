@@ -4,12 +4,12 @@
   "names": [
     "spuff"
   ],
-  "runs": 37,
+  "runs": 38,
   "bestRank": 1,
   "worstRank": 214,
-  "firstPlaces": 2,
-  "top3": 20,
-  "top10": 27,
+  "firstPlaces": 3,
+  "top3": 21,
+  "top10": 28,
   "bestMs": 471310,
   "weeksActive": [
     -94,
@@ -48,7 +48,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -309,6 +310,13 @@
       "rank": 1,
       "ms": 564843,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 1,
+      "ms": 1012327,
+      "dish": "Burgers"
     }
   ]
 }

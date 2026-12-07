@@ -4,12 +4,12 @@
   "names": [
     "I.T Guy"
   ],
-  "runs": 123,
-  "bestRank": 9,
+  "runs": 124,
+  "bestRank": 3,
   "worstRank": 771,
   "firstPlaces": 0,
-  "top3": 0,
-  "top10": 3,
+  "top3": 1,
+  "top10": 4,
   "bestMs": 988114,
   "weeksActive": [
     -91,
@@ -134,7 +134,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -997,6 +998,13 @@
       "rank": 26,
       "ms": 988114,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 3,
+      "ms": 1709039,
+      "dish": "Burgers"
     }
   ]
 }

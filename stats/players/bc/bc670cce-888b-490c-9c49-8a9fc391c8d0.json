@@ -4,8 +4,8 @@
   "names": [
     "hometemme"
   ],
-  "runs": 26,
-  "bestRank": 92,
+  "runs": 27,
+  "bestRank": 12,
   "worstRank": 573,
   "firstPlaces": 0,
   "top3": 0,
@@ -37,7 +37,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -221,6 +222,13 @@
       "rank": 289,
       "ms": 2470434,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 12,
+      "ms": 3254553,
+      "dish": "Burgers"
     }
   ]
 }

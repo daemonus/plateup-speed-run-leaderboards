@@ -4,12 +4,12 @@
   "names": [
     "stebe"
   ],
-  "runs": 18,
-  "bestRank": 33,
+  "runs": 19,
+  "bestRank": 9,
   "worstRank": 159,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1434728,
   "weeksActive": [
     68,
@@ -29,7 +29,8 @@
     94,
     95,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -157,6 +158,13 @@
       "rank": 75,
       "ms": 1434728,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 9,
+      "ms": 2506048,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "Saho"
   ],
-  "runs": 27,
-  "bestRank": 34,
+  "runs": 28,
+  "bestRank": 13,
   "worstRank": 495,
   "firstPlaces": 0,
   "top3": 0,
@@ -38,7 +38,8 @@
     94,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -229,6 +230,13 @@
       "rank": 422,
       "ms": 2989647,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 13,
+      "ms": 3473225,
+      "dish": "Burgers"
     }
   ]
 }

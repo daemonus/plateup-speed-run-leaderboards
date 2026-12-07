@@ -4,12 +4,12 @@
   "names": [
     "p.kaers"
   ],
-  "runs": 34,
-  "bestRank": 10,
+  "runs": 35,
+  "bestRank": 4,
   "worstRank": 299,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 1,
+  "top10": 2,
   "bestMs": 1062229,
   "weeksActive": [
     20,
@@ -45,7 +45,8 @@
     88,
     89,
     91,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -284,6 +285,13 @@
       "start": "2026-11-23",
       "rank": 34,
       "ms": 2052401,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 4,
+      "ms": 2041501,
       "dish": "Burgers"
     }
   ]

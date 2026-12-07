@@ -4,12 +4,12 @@
   "names": [
     "EllaOFrail"
   ],
-  "runs": 135,
-  "bestRank": 15,
+  "runs": 136,
+  "bestRank": 5,
   "worstRank": 1023,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 927838,
   "weeksActive": [
     -94,
@@ -146,7 +146,8 @@
     95,
     96,
     97,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -1093,6 +1094,13 @@
       "rank": 19,
       "ms": 948981,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 5,
+      "ms": 2047690,
+      "dish": "Burgers"
     }
   ]
 }
