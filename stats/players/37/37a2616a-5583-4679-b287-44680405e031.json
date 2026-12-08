@@ -4,7 +4,7 @@
   "names": [
     "zephyrchen"
   ],
-  "runs": 15,
+  "runs": 16,
   "bestRank": 53,
   "worstRank": 436,
   "firstPlaces": 0,
@@ -26,7 +26,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -133,6 +134,13 @@
       "rank": 108,
       "ms": 1679015,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 89,
+      "ms": 3700524,
+      "dish": "Burgers"
     }
   ]
 }

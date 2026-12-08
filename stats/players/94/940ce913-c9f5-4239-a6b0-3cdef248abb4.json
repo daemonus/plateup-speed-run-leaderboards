@@ -4,8 +4,8 @@
   "names": [
     "\u306F\u3093\u307E\u30FC"
   ],
-  "runs": 2,
-  "bestRank": 47,
+  "runs": 3,
+  "bestRank": 18,
   "worstRank": 62,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1333137,
   "weeksActive": [
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 62,
       "ms": 1333137,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 18,
+      "ms": 2261790,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "immortlraven"
   ],
-  "runs": 53,
+  "runs": 54,
   "bestRank": 10,
   "worstRank": 216,
   "firstPlaces": 0,
@@ -64,7 +64,8 @@
     94,
     95,
     97,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -437,6 +438,13 @@
       "rank": 101,
       "ms": 1633479,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 24,
+      "ms": 2367199,
+      "dish": "Burgers"
     }
   ]
 }

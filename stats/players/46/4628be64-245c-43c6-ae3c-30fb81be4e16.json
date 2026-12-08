@@ -4,7 +4,7 @@
   "names": [
     "lypater11"
   ],
-  "runs": 25,
+  "runs": 26,
   "bestRank": 47,
   "worstRank": 455,
   "firstPlaces": 0,
@@ -36,7 +36,8 @@
     93,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -213,6 +214,13 @@
       "rank": 344,
       "ms": 2678035,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 78,
+      "ms": 3547288,
+      "dish": "Burgers"
     }
   ]
 }
