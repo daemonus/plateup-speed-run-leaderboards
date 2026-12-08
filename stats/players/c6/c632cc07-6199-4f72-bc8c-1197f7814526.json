@@ -4,7 +4,7 @@
   "names": [
     "Petalcaster"
   ],
-  "runs": 165,
+  "runs": 166,
   "bestRank": 49,
   "worstRank": 1571,
   "firstPlaces": 0,
@@ -176,7 +176,8 @@
     95,
     96,
     97,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -1332,6 +1333,13 @@
       "start": "2026-11-23",
       "rank": 231,
       "ms": 4687166,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 76,
+      "ms": 3797052,
       "dish": "Burgers"
     }
   ]

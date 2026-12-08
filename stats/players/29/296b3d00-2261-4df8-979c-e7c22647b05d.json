@@ -4,8 +4,8 @@
   "names": [
     "areyouabot v0"
   ],
-  "runs": 2,
-  "bestRank": 332,
+  "runs": 3,
+  "bestRank": 61,
   "worstRank": 420,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3137771,
   "weeksActive": [
     52,
-    96
+    96,
+    100
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 420,
       "ms": 4260331,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 61,
+      "ms": 3366161,
+      "dish": "Burgers"
     }
   ]
 }

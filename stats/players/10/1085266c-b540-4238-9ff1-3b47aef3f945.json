@@ -4,8 +4,8 @@
   "names": [
     "\u30AD\u30EA\u30A8\u30EB"
   ],
-  "runs": 5,
-  "bestRank": 72,
+  "runs": 6,
+  "bestRank": 29,
   "worstRank": 155,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     -5,
     2,
     12,
-    30
+    30,
+    100
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 93,
       "ms": 2558218,
       "dish": "Breakfast"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 29,
+      "ms": 2562158,
+      "dish": "Burgers"
     }
   ]
 }

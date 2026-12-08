@@ -4,7 +4,7 @@
   "names": [
     "frizzkitty"
   ],
-  "runs": 167,
+  "runs": 168,
   "bestRank": 10,
   "worstRank": 933,
   "firstPlaces": 0,
@@ -178,7 +178,8 @@
     92,
     95,
     96,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -1348,6 +1349,13 @@
       "start": "2026-11-23",
       "rank": 49,
       "ms": 2310762,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 17,
+      "ms": 2321492,
       "dish": "Burgers"
     }
   ]

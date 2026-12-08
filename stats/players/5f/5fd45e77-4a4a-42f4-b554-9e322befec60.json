@@ -4,8 +4,8 @@
   "names": [
     "lfgsa"
   ],
-  "runs": 4,
-  "bestRank": 56,
+  "runs": 5,
+  "bestRank": 51,
   "worstRank": 537,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 56,
       "ms": 1243857,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 51,
+      "ms": 3083848,
+      "dish": "Burgers"
     }
   ]
 }

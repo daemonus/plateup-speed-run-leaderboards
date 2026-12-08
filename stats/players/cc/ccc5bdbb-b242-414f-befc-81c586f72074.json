@@ -4,8 +4,8 @@
   "names": [
     "chrsmv"
   ],
-  "runs": 36,
-  "bestRank": 56,
+  "runs": 37,
+  "bestRank": 40,
   "worstRank": 409,
   "firstPlaces": 0,
   "top3": 0,
@@ -47,7 +47,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -301,6 +302,13 @@
       "rank": 224,
       "ms": 2222482,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 40,
+      "ms": 2940404,
+      "dish": "Burgers"
     }
   ]
 }

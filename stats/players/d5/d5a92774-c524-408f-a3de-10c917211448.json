@@ -4,8 +4,8 @@
   "names": [
     "tekka"
   ],
-  "runs": 14,
-  "bestRank": 78,
+  "runs": 15,
+  "bestRank": 35,
   "worstRank": 196,
   "firstPlaces": 0,
   "top3": 0,
@@ -25,7 +25,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -125,6 +126,13 @@
       "rank": 177,
       "ms": 2013707,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 35,
+      "ms": 2645521,
+      "dish": "Burgers"
     }
   ]
 }

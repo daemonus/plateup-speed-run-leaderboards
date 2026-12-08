@@ -4,7 +4,7 @@
   "names": [
     "ducttapegirl369"
   ],
-  "runs": 101,
+  "runs": 102,
   "bestRank": 1,
   "worstRank": 768,
   "firstPlaces": 1,
@@ -112,7 +112,8 @@
     92,
     93,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -821,6 +822,13 @@
       "rank": 12,
       "ms": 871025,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 11,
+      "ms": 1877605,
+      "dish": "Burgers"
     }
   ]
 }

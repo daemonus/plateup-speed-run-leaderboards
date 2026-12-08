@@ -4,8 +4,8 @@
   "names": [
     "jennifer"
   ],
-  "runs": 29,
-  "bestRank": 118,
+  "runs": 30,
+  "bestRank": 73,
   "worstRank": 1237,
   "firstPlaces": 0,
   "top3": 0,
@@ -40,7 +40,8 @@
     92,
     93,
     94,
-    95
+    95,
+    100
   ],
   "history": [
     {
@@ -245,6 +246,13 @@
       "rank": 263,
       "ms": 4145848,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 73,
+      "ms": 3683011,
+      "dish": "Burgers"
     }
   ]
 }

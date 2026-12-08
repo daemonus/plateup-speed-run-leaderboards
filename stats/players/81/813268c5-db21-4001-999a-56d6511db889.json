@@ -4,8 +4,8 @@
   "names": [
     "Kittea"
   ],
-  "runs": 87,
-  "bestRank": 49,
+  "runs": 88,
+  "bestRank": 43,
   "worstRank": 366,
   "firstPlaces": 0,
   "top3": 0,
@@ -98,7 +98,8 @@
     92,
     94,
     96,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -709,6 +710,13 @@
       "rank": 234,
       "ms": 2251193,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 43,
+      "ms": 3031965,
+      "dish": "Burgers"
     }
   ]
 }
