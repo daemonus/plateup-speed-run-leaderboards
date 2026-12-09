@@ -4,7 +4,7 @@
   "names": [
     "MrsMcGeek"
   ],
-  "runs": 87,
+  "runs": 88,
   "bestRank": 58,
   "worstRank": 1469,
   "firstPlaces": 0,
@@ -98,7 +98,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -709,6 +710,13 @@
       "rank": 175,
       "ms": 2002154,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 110,
+      "ms": 3960110,
+      "dish": "Burgers"
     }
   ]
 }

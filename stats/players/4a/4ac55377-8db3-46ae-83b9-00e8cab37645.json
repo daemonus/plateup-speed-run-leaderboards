@@ -4,7 +4,7 @@
   "names": [
     "aderbs"
   ],
-  "runs": 51,
+  "runs": 52,
   "bestRank": 3,
   "worstRank": 247,
   "firstPlaces": 0,
@@ -62,7 +62,8 @@
     77,
     78,
     82,
-    83
+    83,
+    100
   ],
   "history": [
     {
@@ -421,6 +422,13 @@
       "rank": 40,
       "ms": 1284400,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 46,
+      "ms": 2766186,
+      "dish": "Burgers"
     }
   ]
 }

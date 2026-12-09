@@ -4,8 +4,8 @@
   "names": [
     "sticky"
   ],
-  "runs": 9,
-  "bestRank": 207,
+  "runs": 10,
+  "bestRank": 126,
   "worstRank": 610,
   "firstPlaces": 0,
   "top3": 0,
@@ -20,7 +20,8 @@
     91,
     92,
     96,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -84,6 +85,13 @@
       "start": "2026-11-23",
       "rank": 245,
       "ms": 5153819,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 126,
+      "ms": 4997082,
       "dish": "Burgers"
     }
   ]

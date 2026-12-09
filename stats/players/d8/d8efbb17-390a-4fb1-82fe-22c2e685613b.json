@@ -4,7 +4,7 @@
   "names": [
     "w0rdpainter"
   ],
-  "runs": 84,
+  "runs": 85,
   "bestRank": 22,
   "worstRank": 347,
   "firstPlaces": 0,
@@ -95,7 +95,8 @@
     91,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -685,6 +686,13 @@
       "rank": 187,
       "ms": 2058250,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 109,
+      "ms": 3845486,
+      "dish": "Burgers"
     }
   ]
 }

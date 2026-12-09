@@ -4,7 +4,7 @@
   "names": [
     "beth_web04"
   ],
-  "runs": 90,
+  "runs": 91,
   "bestRank": 38,
   "worstRank": 1170,
   "firstPlaces": 0,
@@ -101,7 +101,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -733,6 +734,13 @@
       "rank": 47,
       "ms": 1150193,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 69,
+      "ms": 3114906,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "Nana"
   ],
-  "runs": 4,
-  "bestRank": 121,
+  "runs": 5,
+  "bestRank": 96,
   "worstRank": 354,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     92,
     94,
     96,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -44,6 +45,13 @@
       "start": "2026-11-23",
       "rank": 121,
       "ms": 2936186,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 96,
+      "ms": 3637749,
       "dish": "Burgers"
     }
   ]

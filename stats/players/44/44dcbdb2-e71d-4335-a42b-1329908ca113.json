@@ -4,8 +4,8 @@
   "names": [
     "danae_agosto15"
   ],
-  "runs": 12,
-  "bestRank": 238,
+  "runs": 13,
+  "bestRank": 80,
   "worstRank": 561,
   "firstPlaces": 0,
   "top3": 0,
@@ -23,7 +23,8 @@
     92,
     93,
     96,
-    97
+    97,
+    100
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 238,
       "ms": 6345317,
       "dish": "Fajitas"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 80,
+      "ms": 3284935,
+      "dish": "Burgers"
     }
   ]
 }

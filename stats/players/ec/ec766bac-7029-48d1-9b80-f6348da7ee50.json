@@ -4,8 +4,8 @@
   "names": [
     "Rogue"
   ],
-  "runs": 4,
-  "bestRank": 74,
+  "runs": 5,
+  "bestRank": 58,
   "worstRank": 178,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     95,
     96,
     97,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -44,6 +45,13 @@
       "start": "2026-11-23",
       "rank": 160,
       "ms": 3307188,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 58,
+      "ms": 3041921,
       "dish": "Burgers"
     }
   ]

@@ -4,12 +4,12 @@
   "names": [
     "AFoolishHero"
   ],
-  "runs": 40,
-  "bestRank": 13,
+  "runs": 41,
+  "bestRank": 10,
   "worstRank": 727,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 930810,
   "weeksActive": [
     -94,
@@ -51,7 +51,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -333,6 +334,13 @@
       "rank": 40,
       "ms": 1088714,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 10,
+      "ms": 1760952,
+      "dish": "Burgers"
     }
   ]
 }
