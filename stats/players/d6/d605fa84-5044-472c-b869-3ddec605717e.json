@@ -4,8 +4,8 @@
   "names": [
     "saltbot"
   ],
-  "runs": 2,
-  "bestRank": 474,
+  "runs": 3,
+  "bestRank": 107,
   "worstRank": 561,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3217295,
   "weeksActive": [
     -5,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 474,
       "ms": 3217295,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 107,
+      "ms": 3504704,
+      "dish": "Burgers"
     }
   ]
 }

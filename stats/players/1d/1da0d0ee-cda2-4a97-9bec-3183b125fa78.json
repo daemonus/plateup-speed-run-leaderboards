@@ -1,0 +1,34 @@
+{
+  "id": "1da0d0ee-cda2-4a97-9bec-3183b125fa78",
+  "persona": "\uD835\uDD66\uD835\uDD68\uD835\uDD66\u21DD",
+  "names": [
+    "\uD835\uDD66\uD835\uDD68\uD835\uDD66\u21DD"
+  ],
+  "runs": 2,
+  "bestRank": 95,
+  "worstRank": 167,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3260834,
+  "weeksActive": [
+    94,
+    100
+  ],
+  "history": [
+    {
+      "week": 94,
+      "start": "2026-10-26",
+      "rank": 167,
+      "ms": 3260834,
+      "dish": "Fajitas"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 95,
+      "ms": 3282007,
+      "dish": "Burgers"
+    }
+  ]
+}

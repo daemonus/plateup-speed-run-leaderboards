@@ -4,7 +4,7 @@
   "names": [
     "tanaka23145"
   ],
-  "runs": 35,
+  "runs": 36,
   "bestRank": 84,
   "worstRank": 621,
   "firstPlaces": 0,
@@ -46,7 +46,8 @@
     82,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -293,6 +294,13 @@
       "rank": 434,
       "ms": 3031979,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 89,
+      "ms": 3212199,
+      "dish": "Burgers"
     }
   ]
 }

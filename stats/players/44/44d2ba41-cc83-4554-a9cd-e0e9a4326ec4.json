@@ -4,8 +4,8 @@
   "names": [
     "ariele.malugani"
   ],
-  "runs": 2,
-  "bestRank": 110,
+  "runs": 3,
+  "bestRank": 59,
   "worstRank": 282,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1690043,
   "weeksActive": [
     94,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 110,
       "ms": 1690043,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 59,
+      "ms": 2834914,
+      "dish": "Burgers"
     }
   ]
 }

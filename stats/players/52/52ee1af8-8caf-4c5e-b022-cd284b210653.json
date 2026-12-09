@@ -4,7 +4,7 @@
   "names": [
     "\u7EF5\u7EF5"
   ],
-  "runs": 19,
+  "runs": 20,
   "bestRank": 88,
   "worstRank": 531,
   "firstPlaces": 0,
@@ -30,7 +30,8 @@
     43,
     44,
     45,
-    50
+    50,
+    100
   ],
   "history": [
     {
@@ -165,6 +166,13 @@
       "rank": 195,
       "ms": 4551986,
       "dish": "Stir Fry"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 149,
+      "ms": 5376488,
+      "dish": "Burgers"
     }
   ]
 }

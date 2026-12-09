@@ -4,7 +4,7 @@
   "names": [
     "kurosatochi"
   ],
-  "runs": 20,
+  "runs": 21,
   "bestRank": 21,
   "worstRank": 103,
   "firstPlaces": 0,
@@ -31,7 +31,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -173,6 +174,13 @@
       "rank": 67,
       "ms": 1406708,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 84,
+      "ms": 3128023,
+      "dish": "Burgers"
     }
   ]
 }

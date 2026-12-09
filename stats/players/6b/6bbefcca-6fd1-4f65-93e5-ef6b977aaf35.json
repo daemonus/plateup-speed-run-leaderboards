@@ -4,8 +4,8 @@
   "names": [
     "Kaiyumari"
   ],
-  "runs": 4,
-  "bestRank": 189,
+  "runs": 5,
+  "bestRank": 113,
   "worstRank": 533,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     55,
     56,
     58,
-    92
+    92,
+    100
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 533,
       "ms": 4061457,
       "dish": "Fish"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 113,
+      "ms": 3607232,
+      "dish": "Burgers"
     }
   ]
 }

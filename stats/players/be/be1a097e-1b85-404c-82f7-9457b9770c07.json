@@ -4,7 +4,7 @@
   "names": [
     "sasongko"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 11,
   "worstRank": 231,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 37,
       "ms": 1072654,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 63,
+      "ms": 2921489,
+      "dish": "Burgers"
     }
   ]
 }
