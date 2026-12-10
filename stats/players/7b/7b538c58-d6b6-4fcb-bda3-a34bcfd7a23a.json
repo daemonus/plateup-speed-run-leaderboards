@@ -4,7 +4,7 @@
   "names": [
     "xte33"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 116,
   "worstRank": 254,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1730107,
   "weeksActive": [
     61,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 116,
       "ms": 1730107,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 122,
+      "ms": 3319093,
+      "dish": "Burgers"
     }
   ]
 }

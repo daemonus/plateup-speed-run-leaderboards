@@ -4,8 +4,8 @@
   "names": [
     "nZ"
   ],
-  "runs": 4,
-  "bestRank": 68,
+  "runs": 5,
+  "bestRank": 57,
   "worstRank": 161,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     95,
     96,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 161,
       "ms": 1950857,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 57,
+      "ms": 2627945,
+      "dish": "Burgers"
     }
   ]
 }

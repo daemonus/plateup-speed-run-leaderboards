@@ -4,7 +4,7 @@
   "names": [
     "Hodja."
   ],
-  "runs": 53,
+  "runs": 54,
   "bestRank": 63,
   "worstRank": 401,
   "firstPlaces": 0,
@@ -64,7 +64,8 @@
     77,
     81,
     82,
-    84
+    84,
+    100
   ],
   "history": [
     {
@@ -437,6 +438,13 @@
       "rank": 199,
       "ms": 1949436,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 74,
+      "ms": 2858771,
+      "dish": "Burgers"
     }
   ]
 }

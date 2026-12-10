@@ -4,7 +4,7 @@
   "names": [
     "sunlighticegirl"
   ],
-  "runs": 9,
+  "runs": 10,
   "bestRank": 8,
   "worstRank": 195,
   "firstPlaces": 0,
@@ -20,7 +20,8 @@
     85,
     86,
     88,
-    95
+    95,
+    100
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 57,
       "ms": 2565429,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 20,
+      "ms": 2053820,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "Philtheeee"
   ],
-  "runs": 37,
+  "runs": 38,
   "bestRank": 2,
   "worstRank": 175,
   "firstPlaces": 0,
@@ -48,7 +48,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -309,6 +310,13 @@
       "rank": 84,
       "ms": 1533013,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 28,
+      "ms": 2304497,
+      "dish": "Burgers"
     }
   ]
 }

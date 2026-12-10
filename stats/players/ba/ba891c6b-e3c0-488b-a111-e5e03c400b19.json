@@ -4,7 +4,7 @@
   "names": [
     "Audy_157"
   ],
-  "runs": 20,
+  "runs": 21,
   "bestRank": 9,
   "worstRank": 87,
   "firstPlaces": 0,
@@ -31,7 +31,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -173,6 +174,13 @@
       "rank": 32,
       "ms": 1030116,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 23,
+      "ms": 2161350,
+      "dish": "Burgers"
     }
   ]
 }
