@@ -4,7 +4,7 @@
   "names": [
     "cathy"
   ],
-  "runs": 6,
+  "runs": 7,
   "bestRank": 109,
   "worstRank": 248,
   "firstPlaces": 0,
@@ -17,7 +17,8 @@
     88,
     94,
     95,
-    96
+    96,
+    100
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 183,
       "ms": 3045982,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 114,
+      "ms": 3105513,
+      "dish": "Burgers"
     }
   ]
 }

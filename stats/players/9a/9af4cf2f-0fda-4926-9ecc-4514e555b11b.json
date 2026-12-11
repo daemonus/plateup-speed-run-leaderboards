@@ -4,7 +4,7 @@
   "names": [
     "n.tk.lee"
   ],
-  "runs": 78,
+  "runs": 79,
   "bestRank": 10,
   "worstRank": 527,
   "firstPlaces": 0,
@@ -89,7 +89,8 @@
     88,
     95,
     97,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -637,6 +638,13 @@
       "rank": 53,
       "ms": 1220383,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 32,
+      "ms": 2299426,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "Auyri"
   ],
-  "runs": 18,
+  "runs": 19,
   "bestRank": 30,
   "worstRank": 617,
   "firstPlaces": 0,
@@ -29,7 +29,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -157,6 +158,13 @@
       "rank": 90,
       "ms": 1578267,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 53,
+      "ms": 2532498,
+      "dish": "Burgers"
     }
   ]
 }

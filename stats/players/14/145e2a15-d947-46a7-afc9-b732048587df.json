@@ -1,0 +1,34 @@
+{
+  "id": "145e2a15-d947-46a7-afc9-b732048587df",
+  "persona": "NordicV3",
+  "names": [
+    "NordicV3"
+  ],
+  "runs": 2,
+  "bestRank": 201,
+  "worstRank": 798,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 4269722,
+  "weeksActive": [
+    -30,
+    100
+  ],
+  "history": [
+    {
+      "week": -30,
+      "start": "2024-06-10",
+      "rank": 798,
+      "ms": 4269722,
+      "dish": "Turkey"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 201,
+      "ms": 5992955,
+      "dish": "Burgers"
+    }
+  ]
+}

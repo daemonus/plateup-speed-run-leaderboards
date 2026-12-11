@@ -4,13 +4,13 @@
   "names": [
     "kaitydid_"
   ],
-  "runs": 7,
-  "bestRank": 204,
+  "runs": 8,
+  "bestRank": 110,
   "worstRank": 706,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3360679,
+  "bestMs": 3082276,
   "weeksActive": [
     52,
     53,
@@ -18,7 +18,8 @@
     72,
     90,
     94,
-    96
+    96,
+    100
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 398,
       "ms": 4120330,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 110,
+      "ms": 3082276,
+      "dish": "Burgers"
     }
   ]
 }

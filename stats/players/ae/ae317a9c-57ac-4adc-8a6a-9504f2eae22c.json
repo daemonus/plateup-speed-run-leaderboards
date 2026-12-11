@@ -4,16 +4,17 @@
   "names": [
     "turtsburglar"
   ],
-  "runs": 2,
-  "bestRank": 119,
+  "runs": 3,
+  "bestRank": 93,
   "worstRank": 175,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3402345,
+  "bestMs": 2987949,
   "weeksActive": [
     97,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -28,6 +29,13 @@
       "start": "2026-11-23",
       "rank": 175,
       "ms": 3580990,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 93,
+      "ms": 2987949,
       "dish": "Burgers"
     }
   ]

@@ -4,7 +4,7 @@
   "names": [
     "artemisthegamer40"
   ],
-  "runs": 78,
+  "runs": 79,
   "bestRank": 54,
   "worstRank": 278,
   "firstPlaces": 0,
@@ -89,7 +89,8 @@
     94,
     95,
     96,
-    98
+    98,
+    100
   ],
   "history": [
     {
@@ -636,6 +637,13 @@
       "start": "2026-11-23",
       "rank": 128,
       "ms": 2978965,
+      "dish": "Burgers"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 141,
+      "ms": 3408895,
       "dish": "Burgers"
     }
   ]
