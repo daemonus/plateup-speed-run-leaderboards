@@ -4,8 +4,8 @@
   "names": [
     "Rush224"
   ],
-  "runs": 4,
-  "bestRank": 195,
+  "runs": 3,
+  "bestRank": 307,
   "worstRank": 609,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,8 +14,7 @@
   "weeksActive": [
     -19,
     -18,
-    96,
-    100
+    96
   ],
   "history": [
     {
@@ -38,13 +37,6 @@
       "rank": 609,
       "ms": 6707317,
       "dish": "Pies"
-    },
-    {
-      "week": 100,
-      "start": "2026-12-07",
-      "rank": 195,
-      "ms": 5031862,
-      "dish": "Burgers"
     }
   ]
 }

@@ -4,17 +4,18 @@
   "names": [
     "\u30B3\u30B3"
   ],
-  "runs": 3,
-  "bestRank": 310,
+  "runs": 4,
+  "bestRank": 102,
   "worstRank": 543,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3479353,
+  "bestMs": 3030516,
   "weeksActive": [
     -6,
     -4,
-    80
+    80,
+    100
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 328,
       "ms": 4174932,
       "dish": "Pizza"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 102,
+      "ms": 3030516,
+      "dish": "Burgers"
     }
   ]
 }

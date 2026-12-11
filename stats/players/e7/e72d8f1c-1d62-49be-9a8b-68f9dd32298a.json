@@ -4,16 +4,17 @@
   "names": [
     "\u4E95\u539F"
   ],
-  "runs": 2,
-  "bestRank": 494,
+  "runs": 3,
+  "bestRank": 123,
   "worstRank": 559,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3970802,
+  "bestMs": 3100231,
   "weeksActive": [
     92,
-    96
+    96,
+    100
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 559,
       "ms": 5134604,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 123,
+      "ms": 3100231,
+      "dish": "Burgers"
     }
   ]
 }

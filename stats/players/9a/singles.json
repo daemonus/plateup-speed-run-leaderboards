@@ -1170,6 +1170,32 @@
     ]
   },
   {
+    "id": "9a611d9f-f7a8-4e93-9807-9a4709167838",
+    "persona": "Alpaca",
+    "names": [
+      "Alpaca"
+    ],
+    "runs": 1,
+    "bestRank": 196,
+    "worstRank": 196,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4154683,
+    "weeksActive": [
+      100
+    ],
+    "history": [
+      {
+        "week": 100,
+        "start": "2026-12-07",
+        "rank": 196,
+        "ms": 4154683,
+        "dish": "Burgers"
+      }
+    ]
+  },
+  {
     "id": "9a618826-26e2-4ce3-93e1-0ed27945630d",
     "persona": "itokei",
     "names": [

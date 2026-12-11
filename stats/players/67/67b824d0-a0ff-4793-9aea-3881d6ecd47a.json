@@ -4,7 +4,7 @@
   "names": [
     "nao_042824"
   ],
-  "runs": 12,
+  "runs": 13,
   "bestRank": 87,
   "worstRank": 348,
   "firstPlaces": 0,
@@ -23,7 +23,8 @@
     79,
     80,
     82,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 89,
       "ms": 1575163,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 88,
+      "ms": 2861461,
+      "dish": "Burgers"
     }
   ]
 }
