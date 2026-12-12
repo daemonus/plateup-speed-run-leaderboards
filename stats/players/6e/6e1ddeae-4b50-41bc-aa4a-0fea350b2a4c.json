@@ -4,17 +4,18 @@
   "names": [
     "SOH CAH TOA"
   ],
-  "runs": 3,
-  "bestRank": 135,
+  "runs": 4,
+  "bestRank": 95,
   "worstRank": 298,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3019811,
+  "bestMs": 2877667,
   "weeksActive": [
     92,
     93,
-    94
+    94,
+    100
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 135,
       "ms": 3019811,
       "dish": "Fajitas"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 95,
+      "ms": 2877667,
+      "dish": "Burgers"
     }
   ]
 }

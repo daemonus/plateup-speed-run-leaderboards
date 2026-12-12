@@ -3718,6 +3718,32 @@
     ]
   },
   {
+    "id": "36dfdbda-a96e-47db-9280-cd3e06d1bbc0",
+    "persona": "\u5C31\u662F\u7761\u4E0D\u591F",
+    "names": [
+      "\u5C31\u662F\u7761\u4E0D\u591F"
+    ],
+    "runs": 1,
+    "bestRank": 182,
+    "worstRank": 182,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3611521,
+    "weeksActive": [
+      100
+    ],
+    "history": [
+      {
+        "week": 100,
+        "start": "2026-12-07",
+        "rank": 182,
+        "ms": 3611521,
+        "dish": "Burgers"
+      }
+    ]
+  },
+  {
     "id": "36e0effe-dc05-48d1-baf9-59c16d55f071",
     "persona": "MiniMcJungJung",
     "names": [
@@ -4010,8 +4036,8 @@
       "SHIRONEKO"
     ],
     "runs": 1,
-    "bestRank": 140,
-    "worstRank": 140,
+    "bestRank": 151,
+    "worstRank": 151,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -4023,7 +4049,7 @@
       {
         "week": 100,
         "start": "2026-12-07",
-        "rank": 140,
+        "rank": 151,
         "ms": 3280142,
         "dish": "Burgers"
       }

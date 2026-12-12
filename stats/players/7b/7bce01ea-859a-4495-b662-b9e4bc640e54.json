@@ -4,7 +4,7 @@
   "names": [
     "DouDou"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 66,
   "worstRank": 280,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     63,
     66,
     70,
-    71
+    71,
+    100
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 125,
       "ms": 2756026,
       "dish": "Pizza"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 88,
+      "ms": 2810989,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "jokay678"
   ],
-  "runs": 52,
+  "runs": 53,
   "bestRank": 21,
   "worstRank": 336,
   "firstPlaces": 0,
@@ -63,7 +63,8 @@
     61,
     64,
     67,
-    68
+    68,
+    100
   ],
   "history": [
     {
@@ -429,6 +430,13 @@
       "rank": 86,
       "ms": 2047184,
       "dish": "Turkey"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 141,
+      "ms": 3165053,
+      "dish": "Burgers"
     }
   ]
 }

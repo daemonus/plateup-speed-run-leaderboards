@@ -4,7 +4,7 @@
   "names": [
     "elleu"
   ],
-  "runs": 15,
+  "runs": 16,
   "bestRank": 56,
   "worstRank": 200,
   "firstPlaces": 0,
@@ -26,7 +26,8 @@
     78,
     86,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -133,6 +134,13 @@
       "rank": 107,
       "ms": 1674179,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 81,
+      "ms": 2761152,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "\u9752\u7FCE"
   ],
-  "runs": 5,
-  "bestRank": 290,
+  "runs": 6,
+  "bestRank": 209,
   "worstRank": 596,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     -24,
     43,
     44,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 596,
       "ms": 3879206,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 209,
+      "ms": 4015352,
+      "dish": "Burgers"
     }
   ]
 }
