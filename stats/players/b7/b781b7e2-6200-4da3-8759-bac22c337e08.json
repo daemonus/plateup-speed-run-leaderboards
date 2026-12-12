@@ -4,7 +4,7 @@
   "names": [
     "SUTO"
   ],
-  "runs": 37,
+  "runs": 38,
   "bestRank": 137,
   "worstRank": 618,
   "firstPlaces": 0,
@@ -48,7 +48,8 @@
     94,
     95,
     96,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -309,6 +310,13 @@
       "rank": 211,
       "ms": 2168338,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 173,
+      "ms": 3401536,
+      "dish": "Burgers"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "Bandison"
   ],
-  "runs": 25,
+  "runs": 26,
   "bestRank": 99,
   "worstRank": 371,
   "firstPlaces": 0,
@@ -36,7 +36,8 @@
     92,
     93,
     95,
-    96
+    96,
+    100
   ],
   "history": [
     {
@@ -213,6 +214,13 @@
       "rank": 190,
       "ms": 3071218,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 126,
+      "ms": 3054417,
+      "dish": "Burgers"
     }
   ]
 }

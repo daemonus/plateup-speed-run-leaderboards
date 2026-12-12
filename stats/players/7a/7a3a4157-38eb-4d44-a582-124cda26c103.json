@@ -4,7 +4,7 @@
   "names": [
     "mta02*****"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 96,
   "worstRank": 282,
   "firstPlaces": 0,
@@ -15,7 +15,8 @@
     78,
     91,
     92,
-    96
+    96,
+    100
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 188,
       "ms": 3064484,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 112,
+      "ms": 2974275,
+      "dish": "Burgers"
     }
   ]
 }

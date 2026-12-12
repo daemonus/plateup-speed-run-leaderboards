@@ -4,7 +4,7 @@
   "names": [
     "Charliebonce"
   ],
-  "runs": 8,
+  "runs": 9,
   "bestRank": 228,
   "worstRank": 752,
   "firstPlaces": 0,
@@ -19,7 +19,8 @@
     89,
     92,
     93,
-    94
+    94,
+    100
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 329,
       "ms": 4219458,
       "dish": "Fajitas"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 233,
+      "ms": 4432172,
+      "dish": "Burgers"
     }
   ]
 }
