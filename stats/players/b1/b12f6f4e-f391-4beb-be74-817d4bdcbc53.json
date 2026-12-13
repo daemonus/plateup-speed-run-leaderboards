@@ -4,7 +4,7 @@
   "names": [
     "Jenny Cross"
   ],
-  "runs": 37,
+  "runs": 38,
   "bestRank": 71,
   "worstRank": 507,
   "firstPlaces": 0,
@@ -48,7 +48,8 @@
     89,
     94,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -309,6 +310,13 @@
       "rank": 412,
       "ms": 2962375,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 155,
+      "ms": 3130506,
+      "dish": "Burgers"
     }
   ]
 }

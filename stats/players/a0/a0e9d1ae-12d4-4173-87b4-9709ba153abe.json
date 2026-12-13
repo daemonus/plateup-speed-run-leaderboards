@@ -4,7 +4,7 @@
   "names": [
     "\u68C9\u82B1\u7CD6"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 255,
   "worstRank": 327,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3660479,
   "weeksActive": [
     80,
-    95
+    95,
+    100
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 327,
       "ms": 4600017,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 272,
+      "ms": 6734250,
+      "dish": "Burgers"
     }
   ]
 }

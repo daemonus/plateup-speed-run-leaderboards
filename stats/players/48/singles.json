@@ -32,8 +32,8 @@
       "\u72FC\uFF08wolf\uFF09"
     ],
     "runs": 1,
-    "bestRank": 240,
-    "worstRank": 240,
+    "bestRank": 256,
+    "worstRank": 256,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -45,7 +45,7 @@
       {
         "week": 100,
         "start": "2026-12-07",
-        "rank": 240,
+        "rank": 256,
         "ms": 4938693,
         "dish": "Burgers"
       }
@@ -2284,32 +2284,6 @@
         "rank": 1733,
         "ms": 5422313,
         "dish": "Stir Fry"
-      }
-    ]
-  },
-  {
-    "id": "48ab2d40-8fcf-402f-9706-9cf1c868508c",
-    "persona": "Smokeydbear",
-    "names": [
-      "Smokeydbear"
-    ],
-    "runs": 1,
-    "bestRank": 676,
-    "worstRank": 676,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 2248483,
-    "weeksActive": [
-      -93
-    ],
-    "history": [
-      {
-        "week": -93,
-        "start": "2023-03-27",
-        "rank": 676,
-        "ms": 2248483,
-        "dish": "Fish"
       }
     ]
   },

@@ -396,8 +396,8 @@
       "sheenchilla"
     ],
     "runs": 1,
-    "bestRank": 185,
-    "worstRank": 185,
+    "bestRank": 196,
+    "worstRank": 196,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -409,7 +409,7 @@
       {
         "week": 100,
         "start": "2026-12-07",
-        "rank": 185,
+        "rank": 196,
         "ms": 3489567,
         "dish": "Burgers"
       }
@@ -880,32 +880,6 @@
         "rank": 866,
         "ms": 5748145,
         "dish": "Pies"
-      }
-    ]
-  },
-  {
-    "id": "643bd32f-858c-4962-b3fa-6fcb3e1fac6d",
-    "persona": "\u66C9\u541B",
-    "names": [
-      "\u66C9\u541B"
-    ],
-    "runs": 1,
-    "bestRank": 231,
-    "worstRank": 231,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 4582312,
-    "weeksActive": [
-      -24
-    ],
-    "history": [
-      {
-        "week": -24,
-        "start": "2024-07-22",
-        "rank": 231,
-        "ms": 4582312,
-        "dish": "Breakfast"
       }
     ]
   },

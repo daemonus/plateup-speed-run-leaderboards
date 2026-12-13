@@ -4,7 +4,7 @@
   "names": [
     "Savage_Jenny"
   ],
-  "runs": 14,
+  "runs": 15,
   "bestRank": 146,
   "worstRank": 489,
   "firstPlaces": 0,
@@ -25,7 +25,8 @@
     89,
     94,
     95,
-    96
+    96,
+    100
   ],
   "history": [
     {
@@ -125,6 +126,13 @@
       "rank": 413,
       "ms": 4243800,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 180,
+      "ms": 3358138,
+      "dish": "Burgers"
     }
   ]
 }

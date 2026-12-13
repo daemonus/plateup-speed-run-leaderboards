@@ -4,8 +4,8 @@
   "names": [
     "Axiom"
   ],
-  "runs": 6,
-  "bestRank": 414,
+  "runs": 7,
+  "bestRank": 275,
   "worstRank": 702,
   "firstPlaces": 0,
   "top3": 0,
@@ -17,7 +17,8 @@
     20,
     30,
     32,
-    46
+    46,
+    100
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 614,
       "ms": 8303606,
       "dish": "Pizza"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 275,
+      "ms": 7179460,
+      "dish": "Burgers"
     }
   ]
 }

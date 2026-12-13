@@ -4,7 +4,7 @@
   "names": [
     "TheGMan"
   ],
-  "runs": 12,
+  "runs": 13,
   "bestRank": 31,
   "worstRank": 174,
   "firstPlaces": 0,
@@ -23,7 +23,8 @@
     15,
     84,
     85,
-    86
+    86,
+    100
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 48,
       "ms": 1251363,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 129,
+      "ms": 3034746,
+      "dish": "Burgers"
     }
   ]
 }

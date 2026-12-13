@@ -4,7 +4,7 @@
   "names": [
     "BarkingTui"
   ],
-  "runs": 26,
+  "runs": 27,
   "bestRank": 46,
   "worstRank": 379,
   "firstPlaces": 0,
@@ -37,7 +37,8 @@
     75,
     83,
     84,
-    85
+    85,
+    100
   ],
   "history": [
     {
@@ -221,6 +222,13 @@
       "rank": 170,
       "ms": 2795711,
       "dish": "Fish"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 85,
+      "ms": 2666429,
+      "dish": "Burgers"
     }
   ]
 }
