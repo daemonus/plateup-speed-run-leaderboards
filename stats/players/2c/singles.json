@@ -338,6 +338,32 @@
     ]
   },
   {
+    "id": "2c1869b4-b58e-4ccc-942c-01f1bfe5d26d",
+    "persona": "Wercik",
+    "names": [
+      "Wercik"
+    ],
+    "runs": 1,
+    "bestRank": 278,
+    "worstRank": 278,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4989739,
+    "weeksActive": [
+      100
+    ],
+    "history": [
+      {
+        "week": 100,
+        "start": "2026-12-07",
+        "rank": 278,
+        "ms": 4989739,
+        "dish": "Burgers"
+      }
+    ]
+  },
+  {
     "id": "2c1e828e-09d9-446c-9c2c-f07b4244177e",
     "persona": "DARKNEOS",
     "names": [
@@ -1774,8 +1800,8 @@
       "SirRamEsq"
     ],
     "runs": 1,
-    "bestRank": 244,
-    "worstRank": 244,
+    "bestRank": 261,
+    "worstRank": 261,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1787,7 +1813,7 @@
       {
         "week": 100,
         "start": "2026-12-07",
-        "rank": 244,
+        "rank": 261,
         "ms": 4219747,
         "dish": "Burgers"
       }

@@ -4,8 +4,8 @@
   "names": [
     "Cery"
   ],
-  "runs": 2,
-  "bestRank": 41,
+  "runs": 3,
+  "bestRank": 32,
   "worstRank": 74,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1490351,
   "weeksActive": [
     -93,
-    -88
+    -88,
+    100
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 41,
       "ms": 1946592,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 32,
+      "ms": 2080282,
+      "dish": "Burgers"
     }
   ]
 }

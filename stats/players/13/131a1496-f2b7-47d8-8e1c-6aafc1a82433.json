@@ -4,7 +4,7 @@
   "names": [
     "Kaetho"
   ],
-  "runs": 15,
+  "runs": 16,
   "bestRank": 88,
   "worstRank": 1101,
   "firstPlaces": 0,
@@ -26,7 +26,8 @@
     -47,
     -46,
     -39,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -133,6 +134,13 @@
       "rank": 383,
       "ms": 2848410,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 147,
+      "ms": 3053938,
+      "dish": "Burgers"
     }
   ]
 }

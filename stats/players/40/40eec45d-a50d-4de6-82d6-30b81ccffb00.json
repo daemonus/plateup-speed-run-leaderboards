@@ -5,18 +5,19 @@
     "Monchhichi",
     "Miss Wednesday"
   ],
-  "runs": 4,
-  "bestRank": 174,
+  "runs": 5,
+  "bestRank": 102,
   "worstRank": 536,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3480300,
+  "bestMs": 2793463,
   "weeksActive": [
     92,
     96,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -46,6 +47,13 @@
       "rank": 536,
       "ms": 3480300,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 102,
+      "ms": 2793463,
+      "dish": "Burgers"
     }
   ]
 }

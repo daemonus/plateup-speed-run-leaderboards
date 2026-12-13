@@ -4,8 +4,8 @@
   "names": [
     "TheAngryDuck"
   ],
-  "runs": 6,
-  "bestRank": 156,
+  "runs": 7,
+  "bestRank": 111,
   "worstRank": 261,
   "firstPlaces": 0,
   "top3": 0,
@@ -17,7 +17,8 @@
     94,
     95,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 156,
       "ms": 1930486,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 111,
+      "ms": 2821009,
+      "dish": "Burgers"
     }
   ]
 }

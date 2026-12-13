@@ -1,0 +1,34 @@
+{
+  "id": "040b044f-67dc-493a-b245-f5f1197a77b4",
+  "persona": "CitizenDread",
+  "names": [
+    "CitizenDread"
+  ],
+  "runs": 2,
+  "bestRank": 61,
+  "worstRank": 146,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2847152,
+  "weeksActive": [
+    -53,
+    100
+  ],
+  "history": [
+    {
+      "week": -53,
+      "start": "2024-01-01",
+      "rank": 61,
+      "ms": 2847152,
+      "dish": "Breakfast"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 146,
+      "ms": 3053241,
+      "dish": "Burgers"
+    }
+  ]
+}

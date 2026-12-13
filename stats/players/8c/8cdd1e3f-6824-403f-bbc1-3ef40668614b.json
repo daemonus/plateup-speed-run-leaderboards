@@ -1,0 +1,34 @@
+{
+  "id": "8cdd1e3f-6824-403f-bbc1-3ef40668614b",
+  "persona": "Marumitai",
+  "names": [
+    "Marumitai"
+  ],
+  "runs": 2,
+  "bestRank": 103,
+  "worstRank": 795,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2793919,
+  "weeksActive": [
+    92,
+    100
+  ],
+  "history": [
+    {
+      "week": 92,
+      "start": "2026-10-12",
+      "rank": 795,
+      "ms": 4688432,
+      "dish": "Fish"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 103,
+      "ms": 2793919,
+      "dish": "Burgers"
+    }
+  ]
+}

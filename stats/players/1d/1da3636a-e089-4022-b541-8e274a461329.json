@@ -4,7 +4,7 @@
   "names": [
     "yevfurman"
   ],
-  "runs": 19,
+  "runs": 20,
   "bestRank": 66,
   "worstRank": 555,
   "firstPlaces": 0,
@@ -30,7 +30,8 @@
     96,
     97,
     98,
-    99
+    99,
+    100
   ],
   "history": [
     {
@@ -165,6 +166,13 @@
       "rank": 160,
       "ms": 1941847,
       "dish": "Sundaes"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 93,
+      "ms": 2702773,
+      "dish": "Burgers"
     }
   ]
 }

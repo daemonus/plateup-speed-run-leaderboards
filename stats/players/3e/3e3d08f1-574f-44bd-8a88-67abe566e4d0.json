@@ -4,7 +4,7 @@
   "names": [
     "BA LA BABABA~"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 245,
   "worstRank": 572,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     57,
     61,
     65,
-    72
+    72,
+    100
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 251,
       "ms": 3708606,
       "dish": "Breakfast"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 284,
+      "ms": 5169692,
+      "dish": "Burgers"
     }
   ]
 }

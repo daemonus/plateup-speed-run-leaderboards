@@ -4,7 +4,7 @@
   "names": [
     "Its a me"
   ],
-  "runs": 47,
+  "runs": 48,
   "bestRank": 3,
   "worstRank": 451,
   "firstPlaces": 0,
@@ -58,7 +58,8 @@
     85,
     91,
     93,
-    96
+    96,
+    100
   ],
   "history": [
     {
@@ -389,6 +390,13 @@
       "rank": 31,
       "ms": 1874592,
       "dish": "Pies"
+    },
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 21,
+      "ms": 1919507,
+      "dish": "Burgers"
     }
   ]
 }
