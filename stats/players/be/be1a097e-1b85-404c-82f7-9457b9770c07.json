@@ -4,12 +4,12 @@
   "names": [
     "sasongko"
   ],
-  "runs": 8,
-  "bestRank": 11,
+  "runs": 9,
+  "bestRank": 6,
   "worstRank": 231,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1072654,
   "weeksActive": [
     92,
@@ -19,7 +19,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 125,
       "ms": 2921489,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 6,
+      "ms": 2376869,
+      "dish": "Hot Dogs"
     }
   ]
 }

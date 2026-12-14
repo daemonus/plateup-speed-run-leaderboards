@@ -4,8 +4,8 @@
   "names": [
     "Petalcaster"
   ],
-  "runs": 166,
-  "bestRank": 49,
+  "runs": 167,
+  "bestRank": 21,
   "worstRank": 1571,
   "firstPlaces": 0,
   "top3": 0,
@@ -177,7 +177,8 @@
     96,
     97,
     98,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -1341,6 +1342,13 @@
       "rank": 242,
       "ms": 3797052,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 21,
+      "ms": 3650186,
+      "dish": "Hot Dogs"
     }
   ]
 }

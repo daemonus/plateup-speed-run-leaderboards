@@ -4,8 +4,8 @@
   "names": [
     "Kelt"
   ],
-  "runs": 10,
-  "bestRank": 118,
+  "runs": 11,
+  "bestRank": 13,
   "worstRank": 1063,
   "firstPlaces": 0,
   "top3": 0,
@@ -21,7 +21,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 189,
       "ms": 3299354,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 13,
+      "ms": 2838702,
+      "dish": "Hot Dogs"
     }
   ]
 }

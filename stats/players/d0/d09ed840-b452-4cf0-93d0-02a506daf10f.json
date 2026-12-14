@@ -4,12 +4,12 @@
   "names": [
     "Feudal Lard"
   ],
-  "runs": 92,
-  "bestRank": 39,
+  "runs": 93,
+  "bestRank": 4,
   "worstRank": 357,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1415999,
   "weeksActive": [
     -5,
@@ -103,7 +103,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -749,6 +750,13 @@
       "rank": 74,
       "ms": 2572938,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 4,
+      "ms": 2141744,
+      "dish": "Hot Dogs"
     }
   ]
 }

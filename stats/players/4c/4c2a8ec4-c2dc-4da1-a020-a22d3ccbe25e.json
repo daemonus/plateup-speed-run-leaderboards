@@ -4,8 +4,8 @@
   "names": [
     "\u7741\u5927\u773C\u73E0\u5B50\u770B\u770B\u83DC\u5355\u5427"
   ],
-  "runs": 2,
-  "bestRank": 106,
+  "runs": 3,
+  "bestRank": 24,
   "worstRank": 327,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 2787875,
   "weeksActive": [
     94,
-    96
+    96,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 327,
       "ms": 3728957,
       "dish": "Pies"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 24,
+      "ms": 3922914,
+      "dish": "Hot Dogs"
     }
   ]
 }

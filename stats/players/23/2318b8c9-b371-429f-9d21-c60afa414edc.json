@@ -4,8 +4,8 @@
   "names": [
     "buzz92708"
   ],
-  "runs": 2,
-  "bestRank": 270,
+  "runs": 3,
+  "bestRank": 22,
   "worstRank": 276,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 2434796,
   "weeksActive": [
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 270,
       "ms": 4637203,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 22,
+      "ms": 3669927,
+      "dish": "Hot Dogs"
     }
   ]
 }

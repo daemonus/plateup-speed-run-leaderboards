@@ -4,12 +4,12 @@
   "names": [
     "d5shen"
   ],
-  "runs": 49,
-  "bestRank": 4,
+  "runs": 50,
+  "bestRank": 2,
   "worstRank": 405,
   "firstPlaces": 0,
-  "top3": 0,
-  "top10": 9,
+  "top3": 1,
+  "top10": 10,
   "bestMs": 964240,
   "weeksActive": [
     -56,
@@ -60,7 +60,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -405,6 +406,13 @@
       "rank": 28,
       "ms": 2057003,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 2,
+      "ms": 2122506,
+      "dish": "Hot Dogs"
     }
   ]
 }

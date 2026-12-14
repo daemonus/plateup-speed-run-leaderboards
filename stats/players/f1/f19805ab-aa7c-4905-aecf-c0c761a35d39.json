@@ -4,16 +4,17 @@
   "names": [
     "belleybutton"
   ],
-  "runs": 2,
-  "bestRank": 44,
+  "runs": 3,
+  "bestRank": 7,
   "worstRank": 80,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1115380,
   "weeksActive": [
     96,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 44,
       "ms": 1115380,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 7,
+      "ms": 2386697,
+      "dish": "Hot Dogs"
     }
   ]
 }
