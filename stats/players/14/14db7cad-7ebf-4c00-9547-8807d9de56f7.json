@@ -4,8 +4,8 @@
   "names": [
     "vanditasrivastava19"
   ],
-  "runs": 4,
-  "bestRank": 115,
+  "runs": 5,
+  "bestRank": 33,
   "worstRank": 155,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     96,
     97,
     98,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 141,
       "ms": 1862106,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 33,
+      "ms": 2666191,
+      "dish": "Hot Dogs"
     }
   ]
 }
