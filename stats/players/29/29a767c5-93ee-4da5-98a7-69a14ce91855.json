@@ -4,8 +4,8 @@
   "names": [
     "Hamusuke"
   ],
-  "runs": 29,
-  "bestRank": 106,
+  "runs": 30,
+  "bestRank": 68,
   "worstRank": 447,
   "firstPlaces": 0,
   "top3": 0,
@@ -40,7 +40,8 @@
     73,
     81,
     83,
-    92
+    92,
+    101
   ],
   "history": [
     {
@@ -245,6 +246,13 @@
       "rank": 351,
       "ms": 3565000,
       "dish": "Fish"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 68,
+      "ms": 3647988,
+      "dish": "Hot Dogs"
     }
   ]
 }

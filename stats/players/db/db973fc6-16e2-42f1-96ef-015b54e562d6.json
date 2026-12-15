@@ -1,0 +1,34 @@
+{
+  "id": "db973fc6-16e2-42f1-96ef-015b54e562d6",
+  "persona": "Birdo",
+  "names": [
+    "Birdo"
+  ],
+  "runs": 2,
+  "bestRank": 77,
+  "worstRank": 338,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3814442,
+  "weeksActive": [
+    95,
+    101
+  ],
+  "history": [
+    {
+      "week": 95,
+      "start": "2026-11-02",
+      "rank": 338,
+      "ms": 4702356,
+      "dish": "Hot Dogs"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 77,
+      "ms": 3814442,
+      "dish": "Hot Dogs"
+    }
+  ]
+}

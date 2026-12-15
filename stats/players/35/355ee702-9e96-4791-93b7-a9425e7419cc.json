@@ -4,8 +4,8 @@
   "names": [
     "DOWNLSTREET"
   ],
-  "runs": 33,
-  "bestRank": 67,
+  "runs": 34,
+  "bestRank": 38,
   "worstRank": 701,
   "firstPlaces": 0,
   "top3": 0,
@@ -44,7 +44,8 @@
     38,
     39,
     53,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -277,6 +278,13 @@
       "rank": 94,
       "ms": 2712683,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 38,
+      "ms": 2862847,
+      "dish": "Hot Dogs"
     }
   ]
 }

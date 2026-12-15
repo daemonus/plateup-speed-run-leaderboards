@@ -4,7 +4,7 @@
   "names": [
     "thelostt"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 30,
   "worstRank": 192,
   "firstPlaces": 0,
@@ -15,7 +15,8 @@
     46,
     77,
     89,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 30,
       "ms": 2067279,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 49,
+      "ms": 3209041,
+      "dish": "Hot Dogs"
     }
   ]
 }

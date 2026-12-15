@@ -4,7 +4,7 @@
   "names": [
     "shannon.stone4418"
   ],
-  "runs": 47,
+  "runs": 48,
   "bestRank": 48,
   "worstRank": 512,
   "firstPlaces": 0,
@@ -58,7 +58,8 @@
     95,
     97,
     98,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -389,6 +390,13 @@
       "rank": 399,
       "ms": 2895260,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 64,
+      "ms": 3491326,
+      "dish": "Hot Dogs"
     }
   ]
 }

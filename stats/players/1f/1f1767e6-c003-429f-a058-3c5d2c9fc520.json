@@ -4,7 +4,7 @@
   "names": [
     "LolaSupernova"
   ],
-  "runs": 78,
+  "runs": 79,
   "bestRank": 17,
   "worstRank": 336,
   "firstPlaces": 0,
@@ -89,7 +89,8 @@
     33,
     35,
     36,
-    38
+    38,
+    101
   ],
   "history": [
     {
@@ -637,6 +638,13 @@
       "rank": 161,
       "ms": 2749444,
       "dish": "Pies"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 56,
+      "ms": 3314579,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "toranosuke.ko"
   ],
-  "runs": 31,
-  "bestRank": 103,
+  "runs": 32,
+  "bestRank": 66,
   "worstRank": 334,
   "firstPlaces": 0,
   "top3": 0,
@@ -42,7 +42,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -261,6 +262,13 @@
       "rank": 114,
       "ms": 2856055,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 66,
+      "ms": 3612443,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "rawryu"
   ],
-  "runs": 2,
-  "bestRank": 267,
+  "runs": 3,
+  "bestRank": 94,
   "worstRank": 425,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 4137257,
   "weeksActive": [
     77,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 267,
       "ms": 4507527,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 94,
+      "ms": 4813373,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "Chrona"
   ],
-  "runs": 10,
-  "bestRank": 171,
+  "runs": 11,
+  "bestRank": 46,
   "worstRank": 573,
   "firstPlaces": 0,
   "top3": 0,
@@ -21,7 +21,8 @@
     83,
     87,
     96,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 195,
       "ms": 3387548,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 46,
+      "ms": 3145847,
+      "dish": "Hot Dogs"
     }
   ]
 }

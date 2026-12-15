@@ -4,8 +4,8 @@
   "names": [
     "j.p.bradshaw"
   ],
-  "runs": 7,
-  "bestRank": 89,
+  "runs": 8,
+  "bestRank": 55,
   "worstRank": 349,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     96,
     97,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 155,
       "ms": 3080372,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 55,
+      "ms": 3313603,
+      "dish": "Hot Dogs"
     }
   ]
 }

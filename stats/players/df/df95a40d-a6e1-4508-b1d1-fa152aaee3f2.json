@@ -4,8 +4,8 @@
   "names": [
     "AKI"
   ],
-  "runs": 5,
-  "bestRank": 204,
+  "runs": 6,
+  "bestRank": 73,
   "worstRank": 437,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     -47,
     -20,
     96,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 204,
       "ms": 2139148,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 73,
+      "ms": 3750034,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "TheGreenRoom212"
   ],
-  "runs": 89,
-  "bestRank": 32,
+  "runs": 90,
+  "bestRank": 31,
   "worstRank": 330,
   "firstPlaces": 0,
   "top3": 0,
@@ -100,7 +100,8 @@
     95,
     96,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -725,6 +726,13 @@
       "rank": 91,
       "ms": 2692509,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 31,
+      "ms": 2625246,
+      "dish": "Hot Dogs"
     }
   ]
 }

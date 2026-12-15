@@ -4,8 +4,8 @@
   "names": [
     "OakHardwood"
   ],
-  "runs": 10,
-  "bestRank": 62,
+  "runs": 11,
+  "bestRank": 39,
   "worstRank": 165,
   "firstPlaces": 0,
   "top3": 0,
@@ -21,7 +21,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 65,
       "ms": 2514814,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 39,
+      "ms": 2867167,
+      "dish": "Hot Dogs"
     }
   ]
 }

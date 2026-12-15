@@ -4,8 +4,8 @@
   "names": [
     "StarBlade3925"
   ],
-  "runs": 50,
-  "bestRank": 40,
+  "runs": 51,
+  "bestRank": 33,
   "worstRank": 319,
   "firstPlaces": 0,
   "top3": 0,
@@ -61,7 +61,8 @@
     74,
     81,
     82,
-    83
+    83,
+    101
   ],
   "history": [
     {
@@ -413,6 +414,13 @@
       "rank": 167,
       "ms": 1880500,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 33,
+      "ms": 2690787,
+      "dish": "Hot Dogs"
     }
   ]
 }

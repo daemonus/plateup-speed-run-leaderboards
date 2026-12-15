@@ -4,7 +4,7 @@
   "names": [
     "aggered"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 39,
   "worstRank": 364,
   "firstPlaces": 0,
@@ -15,7 +15,8 @@
     -93,
     -91,
     -90,
-    56
+    56,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 39,
       "ms": 1183379,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 74,
+      "ms": 3754641,
+      "dish": "Hot Dogs"
     }
   ]
 }

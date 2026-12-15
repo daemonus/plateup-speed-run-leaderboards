@@ -4,8 +4,8 @@
   "names": [
     "Yuu_Cookie_x3"
   ],
-  "runs": 2,
-  "bestRank": 244,
+  "runs": 3,
+  "bestRank": 89,
   "worstRank": 333,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 4216315,
   "weeksActive": [
     -46,
-    -42
+    -42,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 244,
       "ms": 6219367,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 89,
+      "ms": 4520044,
+      "dish": "Hot Dogs"
     }
   ]
 }

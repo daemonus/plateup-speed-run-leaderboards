@@ -4,8 +4,8 @@
   "names": [
     "Chocula042"
   ],
-  "runs": 2,
-  "bestRank": 263,
+  "runs": 3,
+  "bestRank": 104,
   "worstRank": 419,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 2980974,
   "weeksActive": [
     98,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 419,
       "ms": 2980974,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 104,
+      "ms": 6970432,
+      "dish": "Hot Dogs"
     }
   ]
 }

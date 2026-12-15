@@ -4,8 +4,8 @@
   "names": [
     "BaddieBulldog"
   ],
-  "runs": 45,
-  "bestRank": 31,
+  "runs": 46,
+  "bestRank": 20,
   "worstRank": 1413,
   "firstPlaces": 0,
   "top3": 0,
@@ -56,7 +56,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -373,6 +374,13 @@
       "rank": 33,
       "ms": 2102523,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 20,
+      "ms": 2353531,
+      "dish": "Hot Dogs"
     }
   ]
 }

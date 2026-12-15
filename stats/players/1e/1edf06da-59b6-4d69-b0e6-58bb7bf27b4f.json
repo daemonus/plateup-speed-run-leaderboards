@@ -4,12 +4,12 @@
   "names": [
     "beccaaaaaa"
   ],
-  "runs": 43,
+  "runs": 44,
   "bestRank": 3,
   "worstRank": 820,
   "firstPlaces": 0,
   "top3": 1,
-  "top10": 16,
+  "top10": 17,
   "bestMs": 654911,
   "weeksActive": [
     -77,
@@ -54,7 +54,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -357,6 +358,13 @@
       "rank": 23,
       "ms": 2037989,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 4,
+      "ms": 1601384,
+      "dish": "Hot Dogs"
     }
   ]
 }

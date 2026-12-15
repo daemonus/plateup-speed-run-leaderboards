@@ -4,8 +4,8 @@
   "names": [
     "waffles_like_an_iron"
   ],
-  "runs": 42,
-  "bestRank": 120,
+  "runs": 43,
+  "bestRank": 58,
   "worstRank": 616,
   "firstPlaces": 0,
   "top3": 0,
@@ -53,7 +53,8 @@
     83,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -349,6 +350,13 @@
       "rank": 223,
       "ms": 3613251,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 58,
+      "ms": 3376945,
+      "dish": "Hot Dogs"
     }
   ]
 }

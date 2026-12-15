@@ -833,9 +833,17 @@
       {
         "id": "3438b848-d113-4352-8a3b-01bc4ffa76a3",
         "persona": "spuff",
-        "ms": 957024,
+        "ms": 920404,
         "week": 101,
         "rank": 1,
+        "dish": "Hot Dogs"
+      },
+      {
+        "id": "e5c02f61-4d29-4de0-8a8f-7668c4397d22",
+        "persona": "[rpx]candy",
+        "ms": 971225,
+        "week": 101,
+        "rank": 2,
         "dish": "Hot Dogs"
       },
       {
@@ -943,14 +951,6 @@
         "dish": "Hot Dogs"
       },
       {
-        "id": "e5c02f61-4d29-4de0-8a8f-7668c4397d22",
-        "persona": "[rpx]candy",
-        "ms": 1275055,
-        "week": 78,
-        "rank": 4,
-        "dish": "Hot Dogs"
-      },
-      {
         "id": "d6783041-2334-4597-94cc-28ae1c0c4c5a",
         "persona": "LucilleTea",
         "ms": 1306361,
@@ -972,6 +972,14 @@
         "ms": 1328334,
         "week": -59,
         "rank": 4,
+        "dish": "Hot Dogs"
+      },
+      {
+        "id": "a599aa83-0787-4090-b21c-21a3c201c5cb",
+        "persona": "jinx",
+        "ms": 1331460,
+        "week": 101,
+        "rank": 3,
         "dish": "Hot Dogs"
       },
       {
@@ -1012,14 +1020,6 @@
         "ms": 1437532,
         "week": 42,
         "rank": 1,
-        "dish": "Hot Dogs"
-      },
-      {
-        "id": "a599aa83-0787-4090-b21c-21a3c201c5cb",
-        "persona": "jinx",
-        "ms": 1453327,
-        "week": 61,
-        "rank": 3,
         "dish": "Hot Dogs"
       }
     ]

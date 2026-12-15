@@ -4,12 +4,12 @@
   "names": [
     "Audy_157"
   ],
-  "runs": 21,
-  "bestRank": 9,
+  "runs": 22,
+  "bestRank": 5,
   "worstRank": 87,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 1,
+  "top10": 2,
   "bestMs": 1030116,
   "weeksActive": [
     -64,
@@ -32,7 +32,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -181,6 +182,13 @@
       "rank": 38,
       "ms": 2161350,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 5,
+      "ms": 1641349,
+      "dish": "Hot Dogs"
     }
   ]
 }

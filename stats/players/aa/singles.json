@@ -494,6 +494,32 @@
     ]
   },
   {
+    "id": "aa257b05-fee4-45ce-97c0-8d2db8803567",
+    "persona": "\u5C0F\u54C8",
+    "names": [
+      "\u5C0F\u54C8"
+    ],
+    "runs": 1,
+    "bestRank": 61,
+    "worstRank": 61,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3427639,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 61,
+        "ms": 3427639,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
     "id": "aa264288-ca04-449c-a613-86b0d28e5b5b",
     "persona": "BasedBird",
     "names": [
@@ -1452,6 +1478,32 @@
         "rank": 670,
         "ms": 6287919,
         "dish": "Turkey"
+      }
+    ]
+  },
+  {
+    "id": "aa6c3bb4-895e-42f0-8027-79ff09d03c2c",
+    "persona": "sarahbaka",
+    "names": [
+      "sarahbaka"
+    ],
+    "runs": 1,
+    "bestRank": 90,
+    "worstRank": 90,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4583883,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 90,
+        "ms": 4583883,
+        "dish": "Hot Dogs"
       }
     ]
   },
