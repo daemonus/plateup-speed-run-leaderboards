@@ -4,7 +4,7 @@
   "names": [
     "BryanL64"
   ],
-  "runs": 87,
+  "runs": 88,
   "bestRank": 81,
   "worstRank": 1142,
   "firstPlaces": 0,
@@ -98,7 +98,8 @@
     96,
     97,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -709,6 +710,13 @@
       "rank": 205,
       "ms": 3424079,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 93,
+      "ms": 3292498,
+      "dish": "Hot Dogs"
     }
   ]
 }

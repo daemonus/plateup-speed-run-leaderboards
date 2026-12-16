@@ -4,8 +4,8 @@
   "names": [
     "Lucky"
   ],
-  "runs": 6,
-  "bestRank": 138,
+  "runs": 7,
+  "bestRank": 117,
   "worstRank": 775,
   "firstPlaces": 0,
   "top3": 0,
@@ -17,7 +17,8 @@
     -40,
     -38,
     58,
-    66
+    66,
+    101
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 331,
       "ms": 3743992,
       "dish": "Breakfast"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 117,
+      "ms": 3591217,
+      "dish": "Hot Dogs"
     }
   ]
 }

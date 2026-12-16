@@ -1,0 +1,34 @@
+{
+  "id": "99e493fe-de4f-4527-aee0-35748965ec93",
+  "persona": "sonder",
+  "names": [
+    "sonder"
+  ],
+  "runs": 2,
+  "bestRank": 161,
+  "worstRank": 229,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3671141,
+  "weeksActive": [
+    100,
+    101
+  ],
+  "history": [
+    {
+      "week": 100,
+      "start": "2026-12-07",
+      "rank": 229,
+      "ms": 3671141,
+      "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 161,
+      "ms": 4466433,
+      "dish": "Hot Dogs"
+    }
+  ]
+}

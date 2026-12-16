@@ -4,8 +4,8 @@
   "names": [
     "Kalle"
   ],
-  "runs": 11,
-  "bestRank": 51,
+  "runs": 12,
+  "bestRank": 25,
   "worstRank": 160,
   "firstPlaces": 0,
   "top3": 0,
@@ -22,7 +22,8 @@
     90,
     91,
     94,
-    96
+    96,
+    101
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 78,
       "ms": 2410309,
       "dish": "Pies"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 25,
+      "ms": 2245425,
+      "dish": "Hot Dogs"
     }
   ]
 }

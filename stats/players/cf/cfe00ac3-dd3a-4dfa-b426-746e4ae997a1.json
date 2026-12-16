@@ -4,8 +4,8 @@
   "names": [
     "MyST"
   ],
-  "runs": 15,
-  "bestRank": 55,
+  "runs": 16,
+  "bestRank": 54,
   "worstRank": 397,
   "firstPlaces": 0,
   "top3": 0,
@@ -26,7 +26,8 @@
     95,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -133,6 +134,13 @@
       "rank": 116,
       "ms": 2861091,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 54,
+      "ms": 2732792,
+      "dish": "Hot Dogs"
     }
   ]
 }

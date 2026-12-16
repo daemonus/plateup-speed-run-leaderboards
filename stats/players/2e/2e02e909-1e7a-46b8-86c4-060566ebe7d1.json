@@ -4,8 +4,8 @@
   "names": [
     "3080\u5357\u5317\u6211\u6700\u83DC"
   ],
-  "runs": 3,
-  "bestRank": 507,
+  "runs": 4,
+  "bestRank": 178,
   "worstRank": 620,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     -4,
     52,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 611,
       "ms": 3946981,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 178,
+      "ms": 4786770,
+      "dish": "Hot Dogs"
     }
   ]
 }

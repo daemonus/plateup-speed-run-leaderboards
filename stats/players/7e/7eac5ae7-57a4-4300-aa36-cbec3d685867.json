@@ -4,8 +4,8 @@
   "names": [
     "E.N.D.1592"
   ],
-  "runs": 3,
-  "bestRank": 179,
+  "runs": 4,
+  "bestRank": 84,
   "worstRank": 858,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     92,
     96,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 179,
       "ms": 2023610,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 84,
+      "ms": 3202072,
+      "dish": "Hot Dogs"
     }
   ]
 }

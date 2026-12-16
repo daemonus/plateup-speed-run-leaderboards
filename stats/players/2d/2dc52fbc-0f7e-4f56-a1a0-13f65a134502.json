@@ -4,7 +4,7 @@
   "names": [
     "oga"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 82,
   "worstRank": 227,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     95,
     96,
     97,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 227,
       "ms": 2235290,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 125,
+      "ms": 3722722,
+      "dish": "Hot Dogs"
     }
   ]
 }

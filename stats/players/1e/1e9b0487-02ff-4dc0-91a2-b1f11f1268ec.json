@@ -4,8 +4,8 @@
   "names": [
     "Azanei"
   ],
-  "runs": 31,
-  "bestRank": 138,
+  "runs": 32,
+  "bestRank": 132,
   "worstRank": 471,
   "firstPlaces": 0,
   "top3": 0,
@@ -42,7 +42,8 @@
     86,
     87,
     88,
-    89
+    89,
+    101
   ],
   "history": [
     {
@@ -261,6 +262,13 @@
       "rank": 178,
       "ms": 3245393,
       "dish": "Pizza"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 132,
+      "ms": 3799392,
+      "dish": "Hot Dogs"
     }
   ]
 }

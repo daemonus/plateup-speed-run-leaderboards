@@ -4,7 +4,7 @@
   "names": [
     "Samph"
   ],
-  "runs": 95,
+  "runs": 96,
   "bestRank": 21,
   "worstRank": 729,
   "firstPlaces": 0,
@@ -106,7 +106,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -773,6 +774,13 @@
       "rank": 52,
       "ms": 2365263,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 46,
+      "ms": 2628906,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "yadushige"
   ],
-  "runs": 57,
-  "bestRank": 88,
+  "runs": 58,
+  "bestRank": 71,
   "worstRank": 707,
   "firstPlaces": 0,
   "top3": 0,
@@ -68,7 +68,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -469,6 +470,13 @@
       "rank": 99,
       "ms": 2786918,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 71,
+      "ms": 3048842,
+      "dish": "Hot Dogs"
     }
   ]
 }

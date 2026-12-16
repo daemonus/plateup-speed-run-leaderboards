@@ -4,8 +4,8 @@
   "names": [
     "maxene"
   ],
-  "runs": 8,
-  "bestRank": 103,
+  "runs": 9,
+  "bestRank": 62,
   "worstRank": 175,
   "firstPlaces": 0,
   "top3": 0,
@@ -19,7 +19,8 @@
     95,
     96,
     98,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 136,
       "ms": 3005375,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 62,
+      "ms": 2854568,
+      "dish": "Hot Dogs"
     }
   ]
 }

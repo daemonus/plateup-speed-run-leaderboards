@@ -4,8 +4,8 @@
   "names": [
     "baklava"
   ],
-  "runs": 2,
-  "bestRank": 60,
+  "runs": 3,
+  "bestRank": 59,
   "worstRank": 137,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1761318,
   "weeksActive": [
     83,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 60,
       "ms": 2446059,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 59,
+      "ms": 2786007,
+      "dish": "Hot Dogs"
     }
   ]
 }

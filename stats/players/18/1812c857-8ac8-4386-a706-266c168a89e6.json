@@ -4,8 +4,8 @@
   "names": [
     "syg14"
   ],
-  "runs": 25,
-  "bestRank": 71,
+  "runs": 26,
+  "bestRank": 43,
   "worstRank": 523,
   "firstPlaces": 0,
   "top3": 0,
@@ -36,7 +36,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -213,6 +214,13 @@
       "rank": 86,
       "ms": 2643218,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 43,
+      "ms": 2611302,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "kevkat27"
   ],
-  "runs": 87,
+  "runs": 88,
   "bestRank": 34,
   "worstRank": 509,
   "firstPlaces": 0,
@@ -98,7 +98,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -709,6 +710,13 @@
       "rank": 152,
       "ms": 3072661,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 107,
+      "ms": 3429437,
+      "dish": "Hot Dogs"
     }
   ]
 }

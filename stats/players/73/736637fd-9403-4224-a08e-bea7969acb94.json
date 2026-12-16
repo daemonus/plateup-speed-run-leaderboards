@@ -4,7 +4,7 @@
   "names": [
     "JINhie"
   ],
-  "runs": 17,
+  "runs": 18,
   "bestRank": 92,
   "worstRank": 861,
   "firstPlaces": 0,
@@ -28,7 +28,8 @@
     79,
     80,
     81,
-    97
+    97,
+    101
   ],
   "history": [
     {
@@ -149,6 +150,13 @@
       "rank": 163,
       "ms": 3994084,
       "dish": "Fajitas"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 150,
+      "ms": 4145394,
+      "dish": "Hot Dogs"
     }
   ]
 }

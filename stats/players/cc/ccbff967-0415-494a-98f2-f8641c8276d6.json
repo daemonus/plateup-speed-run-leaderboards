@@ -4,8 +4,8 @@
   "names": [
     "AsterCoffeeBean"
   ],
-  "runs": 7,
-  "bestRank": 142,
+  "runs": 8,
+  "bestRank": 126,
   "worstRank": 448,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     23,
     24,
     26,
-    50
+    50,
+    101
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 161,
       "ms": 4155211,
       "dish": "Stir Fry"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 126,
+      "ms": 3727161,
+      "dish": "Hot Dogs"
     }
   ]
 }

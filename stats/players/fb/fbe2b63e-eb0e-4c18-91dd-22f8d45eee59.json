@@ -4,7 +4,7 @@
   "names": [
     "Airwalk"
   ],
-  "runs": 41,
+  "runs": 42,
   "bestRank": 13,
   "worstRank": 1167,
   "firstPlaces": 0,
@@ -52,7 +52,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -341,6 +342,13 @@
       "rank": 20,
       "ms": 1908933,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 52,
+      "ms": 2706333,
+      "dish": "Hot Dogs"
     }
   ]
 }

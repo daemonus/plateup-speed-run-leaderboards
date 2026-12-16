@@ -4,7 +4,7 @@
   "names": [
     "leilani.peake"
   ],
-  "runs": 22,
+  "runs": 23,
   "bestRank": 31,
   "worstRank": 295,
   "firstPlaces": 0,
@@ -33,7 +33,8 @@
     96,
     97,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -189,6 +190,13 @@
       "rank": 62,
       "ms": 2481796,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 58,
+      "ms": 2776967,
+      "dish": "Hot Dogs"
     }
   ]
 }

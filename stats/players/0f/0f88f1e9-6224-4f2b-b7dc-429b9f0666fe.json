@@ -4,16 +4,17 @@
   "names": [
     "2765329572"
   ],
-  "runs": 2,
-  "bestRank": 342,
+  "runs": 3,
+  "bestRank": 102,
   "worstRank": 798,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 5440062,
+  "bestMs": 3408971,
   "weeksActive": [
     13,
-    14
+    14,
+    101
   ],
   "history": [
     {
@@ -28,6 +29,13 @@
       "start": "2025-04-14",
       "rank": 342,
       "ms": 5440062,
+      "dish": "Hot Dogs"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 102,
+      "ms": 3408971,
       "dish": "Hot Dogs"
     }
   ]

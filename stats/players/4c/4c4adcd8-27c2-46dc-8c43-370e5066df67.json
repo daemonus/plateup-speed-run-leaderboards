@@ -4,7 +4,7 @@
   "names": [
     "koumori144"
   ],
-  "runs": 36,
+  "runs": 37,
   "bestRank": 59,
   "worstRank": 339,
   "firstPlaces": 0,
@@ -47,7 +47,8 @@
     95,
     96,
     98,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -301,6 +302,13 @@
       "rank": 308,
       "ms": 2532812,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 121,
+      "ms": 3647052,
+      "dish": "Hot Dogs"
     }
   ]
 }

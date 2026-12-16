@@ -1,0 +1,34 @@
+{
+  "id": "a236a499-15c4-40ac-92c4-05a5c6331696",
+  "persona": "DocWhat?",
+  "names": [
+    "DocWhat?"
+  ],
+  "runs": 2,
+  "bestRank": 146,
+  "worstRank": 302,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 4023320,
+  "weeksActive": [
+    74,
+    101
+  ],
+  "history": [
+    {
+      "week": 74,
+      "start": "2026-06-08",
+      "rank": 302,
+      "ms": 4881435,
+      "dish": "Breakfast"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 146,
+      "ms": 4023320,
+      "dish": "Hot Dogs"
+    }
+  ]
+}

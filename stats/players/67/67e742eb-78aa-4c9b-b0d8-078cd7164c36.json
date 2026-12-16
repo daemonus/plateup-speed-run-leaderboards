@@ -4,8 +4,8 @@
   "names": [
     "jplda23"
   ],
-  "runs": 3,
-  "bestRank": 243,
+  "runs": 4,
+  "bestRank": 189,
   "worstRank": 647,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     96,
     97,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 647,
       "ms": 4304355,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 189,
+      "ms": 5389165,
+      "dish": "Hot Dogs"
     }
   ]
 }

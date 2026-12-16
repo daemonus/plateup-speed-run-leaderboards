@@ -4,8 +4,8 @@
   "names": [
     "steam"
   ],
-  "runs": 39,
-  "bestRank": 44,
+  "runs": 40,
+  "bestRank": 40,
   "worstRank": 249,
   "firstPlaces": 0,
   "top3": 0,
@@ -50,7 +50,8 @@
     81,
     83,
     86,
-    92
+    92,
+    101
   ],
   "history": [
     {
@@ -325,6 +326,13 @@
       "rank": 151,
       "ms": 2817904,
       "dish": "Fish"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 40,
+      "ms": 2539583,
+      "dish": "Hot Dogs"
     }
   ]
 }

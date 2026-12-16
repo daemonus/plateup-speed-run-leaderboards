@@ -4,7 +4,7 @@
   "names": [
     "ijb108"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 81,
   "worstRank": 131,
   "firstPlaces": 0,
@@ -15,7 +15,8 @@
     88,
     91,
     92,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 131,
       "ms": 2978222,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 103,
+      "ms": 3411337,
+      "dish": "Hot Dogs"
     }
   ]
 }

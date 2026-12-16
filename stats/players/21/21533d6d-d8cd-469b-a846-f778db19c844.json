@@ -4,8 +4,8 @@
   "names": [
     "maddynew"
   ],
-  "runs": 18,
-  "bestRank": 46,
+  "runs": 19,
+  "bestRank": 15,
   "worstRank": 390,
   "firstPlaces": 0,
   "top3": 0,
@@ -29,7 +29,8 @@
     74,
     78,
     81,
-    88
+    88,
+    101
   ],
   "history": [
     {
@@ -157,6 +158,13 @@
       "rank": 80,
       "ms": 2592013,
       "dish": "Pies"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 15,
+      "ms": 1960419,
+      "dish": "Hot Dogs"
     }
   ]
 }

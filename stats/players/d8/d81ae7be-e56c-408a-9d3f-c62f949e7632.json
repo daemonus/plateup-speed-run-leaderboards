@@ -4,8 +4,8 @@
   "names": [
     "PlasteredPond"
   ],
-  "runs": 4,
-  "bestRank": 169,
+  "runs": 5,
+  "bestRank": 88,
   "worstRank": 303,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     -44,
     1,
     13,
-    47
+    47,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 205,
       "ms": 3678720,
       "dish": "Pizza"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 88,
+      "ms": 3229063,
+      "dish": "Hot Dogs"
     }
   ]
 }

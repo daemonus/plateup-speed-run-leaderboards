@@ -4,8 +4,8 @@
   "names": [
     "FriedPorkBuns"
   ],
-  "runs": 2,
-  "bestRank": 255,
+  "runs": 3,
+  "bestRank": 112,
   "worstRank": 330,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 2645839,
   "weeksActive": [
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 255,
       "ms": 4029762,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 112,
+      "ms": 3497700,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "FizzyElf"
   ],
-  "runs": 4,
-  "bestRank": 72,
+  "runs": 5,
+  "bestRank": 68,
   "worstRank": 442,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     1,
     3,
     4,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 289,
       "ms": 5596368,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 68,
+      "ms": 2965816,
+      "dish": "Hot Dogs"
     }
   ]
 }
