@@ -4,8 +4,8 @@
   "names": [
     "NOT A GOOSE"
   ],
-  "runs": 8,
-  "bestRank": 63,
+  "runs": 9,
+  "bestRank": 36,
   "worstRank": 127,
   "firstPlaces": 0,
   "top3": 0,
@@ -19,7 +19,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 84,
       "ms": 2635303,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 36,
+      "ms": 2384321,
+      "dish": "Hot Dogs"
     }
   ]
 }

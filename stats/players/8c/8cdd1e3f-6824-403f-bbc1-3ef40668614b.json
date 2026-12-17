@@ -4,8 +4,8 @@
   "names": [
     "Marumitai"
   ],
-  "runs": 2,
-  "bestRank": 103,
+  "runs": 3,
+  "bestRank": 84,
   "worstRank": 795,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 2793919,
   "weeksActive": [
     92,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 103,
       "ms": 2793919,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 84,
+      "ms": 2939725,
+      "dish": "Hot Dogs"
     }
   ]
 }

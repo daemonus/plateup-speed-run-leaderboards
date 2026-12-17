@@ -4,7 +4,7 @@
   "names": [
     "TroubledPhoenix"
   ],
-  "runs": 118,
+  "runs": 119,
   "bestRank": 86,
   "worstRank": 556,
   "firstPlaces": 0,
@@ -129,7 +129,8 @@
     88,
     89,
     98,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -957,6 +958,13 @@
       "rank": 342,
       "ms": 2673907,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 150,
+      "ms": 3729073,
+      "dish": "Hot Dogs"
     }
   ]
 }

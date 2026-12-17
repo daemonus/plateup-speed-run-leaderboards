@@ -240,12 +240,12 @@
       "LeliAval"
     ],
     "runs": 1,
-    "bestRank": 130,
-    "worstRank": 130,
+    "bestRank": 64,
+    "worstRank": 64,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
-    "bestMs": 3577964,
+    "bestMs": 2727502,
     "weeksActive": [
       101
     ],
@@ -253,8 +253,8 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 130,
-        "ms": 3577964,
+        "rank": 64,
+        "ms": 2727502,
         "dish": "Hot Dogs"
       }
     ]

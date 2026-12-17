@@ -1306,8 +1306,8 @@
       "\u74F6\u88C5\u53EF\u53EF"
     ],
     "runs": 1,
-    "bestRank": 202,
-    "worstRank": 202,
+    "bestRank": 218,
+    "worstRank": 218,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1319,7 +1319,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 202,
+        "rank": 218,
         "ms": 5082341,
         "dish": "Hot Dogs"
       }
@@ -3272,32 +3272,6 @@
         "rank": 709,
         "ms": 4197429,
         "dish": "Pies"
-      }
-    ]
-  },
-  {
-    "id": "94f022ca-b161-4987-bebd-1b9d9f5b7879",
-    "persona": "\u5012\u4E0B\u7761\u89C9",
-    "names": [
-      "\u5012\u4E0B\u7761\u89C9"
-    ],
-    "runs": 1,
-    "bestRank": 479,
-    "worstRank": 479,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3238785,
-    "weeksActive": [
-      99
-    ],
-    "history": [
-      {
-        "week": 99,
-        "start": "2026-11-30",
-        "rank": 479,
-        "ms": 3238785,
-        "dish": "Sundaes"
       }
     ]
   },

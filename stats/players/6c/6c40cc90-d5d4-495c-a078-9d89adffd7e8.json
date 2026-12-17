@@ -1,0 +1,34 @@
+{
+  "id": "6c40cc90-d5d4-495c-a078-9d89adffd7e8",
+  "persona": "science_dude",
+  "names": [
+    "science_dude"
+  ],
+  "runs": 2,
+  "bestRank": 124,
+  "worstRank": 360,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2720223,
+  "weeksActive": [
+    99,
+    101
+  ],
+  "history": [
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 360,
+      "ms": 2720223,
+      "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 124,
+      "ms": 3374713,
+      "dish": "Hot Dogs"
+    }
+  ]
+}

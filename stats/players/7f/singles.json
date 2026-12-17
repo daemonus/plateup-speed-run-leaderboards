@@ -208,6 +208,32 @@
     ]
   },
   {
+    "id": "7f119a44-87aa-42b4-a4ed-48c2c4a2d0de",
+    "persona": "\u63D0\u62C9\u7C73\u8607d(\u0060\uFF65\u2200\uFF65)b",
+    "names": [
+      "\u63D0\u62C9\u7C73\u8607d(\u0060\uFF65\u2200\uFF65)b"
+    ],
+    "runs": 1,
+    "bestRank": 126,
+    "worstRank": 126,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3380305,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 126,
+        "ms": 3380305,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
     "id": "7f129120-af12-4399-9464-86822ecbf45b",
     "persona": "Mon Woffel",
     "names": [
@@ -422,8 +448,8 @@
       "Xirtaeb"
     ],
     "runs": 1,
-    "bestRank": 209,
-    "worstRank": 209,
+    "bestRank": 226,
+    "worstRank": 226,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -435,7 +461,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 209,
+        "rank": 226,
         "ms": 5360875,
         "dish": "Hot Dogs"
       }

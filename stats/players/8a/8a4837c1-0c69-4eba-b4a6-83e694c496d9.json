@@ -4,7 +4,7 @@
   "names": [
     "bloopbloop"
   ],
-  "runs": 30,
+  "runs": 31,
   "bestRank": 44,
   "worstRank": 281,
   "firstPlaces": 0,
@@ -41,7 +41,8 @@
     38,
     48,
     82,
-    84
+    84,
+    101
   ],
   "history": [
     {
@@ -253,6 +254,13 @@
       "rank": 196,
       "ms": 1938960,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 73,
+      "ms": 2815925,
+      "dish": "Hot Dogs"
     }
   ]
 }
