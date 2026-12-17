@@ -4,8 +4,8 @@
   "names": [
     "Iceland"
   ],
-  "runs": 54,
-  "bestRank": 43,
+  "runs": 55,
+  "bestRank": 37,
   "worstRank": 592,
   "firstPlaces": 0,
   "top3": 0,
@@ -65,7 +65,8 @@
     84,
     85,
     87,
-    96
+    96,
+    101
   ],
   "history": [
     {
@@ -445,6 +446,13 @@
       "rank": 112,
       "ms": 2623615,
       "dish": "Pies"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 37,
+      "ms": 2437352,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "Danzose"
   ],
-  "runs": 13,
+  "runs": 14,
   "bestRank": 16,
   "worstRank": 326,
   "firstPlaces": 0,
@@ -24,7 +24,8 @@
     91,
     94,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -117,6 +118,13 @@
       "rank": 67,
       "ms": 2519980,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 73,
+      "ms": 2904278,
+      "dish": "Hot Dogs"
     }
   ]
 }

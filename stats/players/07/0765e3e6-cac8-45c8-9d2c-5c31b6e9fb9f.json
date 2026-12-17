@@ -4,7 +4,7 @@
   "names": [
     "Mstryoda"
   ],
-  "runs": 30,
+  "runs": 31,
   "bestRank": 105,
   "worstRank": 852,
   "firstPlaces": 0,
@@ -41,7 +41,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -253,6 +254,13 @@
       "rank": 124,
       "ms": 2907922,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 149,
+      "ms": 3856946,
+      "dish": "Hot Dogs"
     }
   ]
 }

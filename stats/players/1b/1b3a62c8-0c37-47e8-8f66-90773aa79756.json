@@ -4,7 +4,7 @@
   "names": [
     "Az_TsuYu"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 79,
   "worstRank": 179,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1464974,
   "weeksActive": [
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 179,
       "ms": 3233073,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 113,
+      "ms": 3354330,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "Moncoft"
   ],
-  "runs": 121,
+  "runs": 122,
   "bestRank": 2,
   "worstRank": 247,
   "firstPlaces": 0,
@@ -132,7 +132,8 @@
     96,
     97,
     98,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -981,6 +982,13 @@
       "rank": 17,
       "ms": 1877652,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 11,
+      "ms": 1739612,
+      "dish": "Hot Dogs"
     }
   ]
 }

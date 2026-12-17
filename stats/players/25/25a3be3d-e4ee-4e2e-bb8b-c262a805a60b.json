@@ -4,7 +4,7 @@
   "names": [
     "wham12"
   ],
-  "runs": 31,
+  "runs": 32,
   "bestRank": 141,
   "worstRank": 651,
   "firstPlaces": 0,
@@ -42,7 +42,8 @@
     93,
     94,
     95,
-    98
+    98,
+    101
   ],
   "history": [
     {
@@ -261,6 +262,13 @@
       "rank": 141,
       "ms": 3109330,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 144,
+      "ms": 3782247,
+      "dish": "Hot Dogs"
     }
   ]
 }

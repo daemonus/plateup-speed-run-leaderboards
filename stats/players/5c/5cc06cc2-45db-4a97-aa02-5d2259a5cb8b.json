@@ -4,7 +4,7 @@
   "names": [
     "mcksteelet"
   ],
-  "runs": 93,
+  "runs": 94,
   "bestRank": 10,
   "worstRank": 709,
   "firstPlaces": 0,
@@ -104,7 +104,8 @@
     96,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -757,6 +758,13 @@
       "rank": 66,
       "ms": 2518953,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 75,
+      "ms": 2930986,
+      "dish": "Hot Dogs"
     }
   ]
 }

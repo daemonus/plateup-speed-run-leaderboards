@@ -4,7 +4,7 @@
   "names": [
     "Starsayr"
   ],
-  "runs": 29,
+  "runs": 30,
   "bestRank": 11,
   "worstRank": 385,
   "firstPlaces": 0,
@@ -40,7 +40,8 @@
     88,
     93,
     96,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -245,6 +246,13 @@
       "rank": 117,
       "ms": 1738837,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 106,
+      "ms": 3295089,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "p.kaers"
   ],
-  "runs": 35,
+  "runs": 36,
   "bestRank": 10,
   "worstRank": 299,
   "firstPlaces": 0,
@@ -46,7 +46,8 @@
     89,
     91,
     98,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -293,6 +294,13 @@
       "rank": 24,
       "ms": 2041501,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 18,
+      "ms": 1937680,
+      "dish": "Hot Dogs"
     }
   ]
 }
