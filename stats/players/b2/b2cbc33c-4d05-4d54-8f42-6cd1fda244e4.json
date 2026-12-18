@@ -4,7 +4,7 @@
   "names": [
     "boku"
   ],
-  "runs": 18,
+  "runs": 19,
   "bestRank": 5,
   "worstRank": 245,
   "firstPlaces": 0,
@@ -29,7 +29,8 @@
     80,
     82,
     83,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -157,6 +158,13 @@
       "rank": 101,
       "ms": 2790171,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 94,
+      "ms": 2930991,
+      "dish": "Hot Dogs"
     }
   ]
 }

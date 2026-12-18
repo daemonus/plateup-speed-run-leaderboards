@@ -4,7 +4,7 @@
   "names": [
     "uvp_vxv"
   ],
-  "runs": 6,
+  "runs": 7,
   "bestRank": 100,
   "worstRank": 511,
   "firstPlaces": 0,
@@ -17,7 +17,8 @@
     92,
     93,
     96,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 196,
       "ms": 3393019,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 129,
+      "ms": 3293248,
+      "dish": "Hot Dogs"
     }
   ]
 }

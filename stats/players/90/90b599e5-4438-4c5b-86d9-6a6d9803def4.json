@@ -4,7 +4,7 @@
   "names": [
     "boki"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 22,
   "worstRank": 248,
   "firstPlaces": 0,
@@ -15,7 +15,8 @@
     47,
     53,
     82,
-    86
+    86,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 193,
       "ms": 2122623,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 59,
+      "ms": 2593944,
+      "dish": "Hot Dogs"
     }
   ]
 }

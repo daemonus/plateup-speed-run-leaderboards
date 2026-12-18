@@ -702,6 +702,32 @@
     ]
   },
   {
+    "id": "133ff3ae-29a9-4deb-a945-11c818eac40f",
+    "persona": "Chevy_je",
+    "names": [
+      "Chevy_je"
+    ],
+    "runs": 1,
+    "bestRank": 121,
+    "worstRank": 121,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3248088,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 121,
+        "ms": 3248088,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
     "id": "1343f341-6979-434f-8229-22e7cc114d87",
     "persona": "Amphethis",
     "names": [
@@ -2268,8 +2294,8 @@
       "Ryder"
     ],
     "runs": 1,
-    "bestRank": 75,
-    "worstRank": 75,
+    "bestRank": 79,
+    "worstRank": 79,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2281,7 +2307,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 75,
+        "rank": 79,
         "ms": 2782601,
         "dish": "Hot Dogs"
       }

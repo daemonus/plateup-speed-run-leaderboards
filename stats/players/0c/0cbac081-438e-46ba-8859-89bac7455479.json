@@ -4,16 +4,17 @@
   "names": [
     "ricecracker77"
   ],
-  "runs": 2,
-  "bestRank": 178,
+  "runs": 3,
+  "bestRank": 142,
   "worstRank": 204,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4389748,
+  "bestMs": 3369502,
   "weeksActive": [
     48,
-    50
+    50,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 178,
       "ms": 4389748,
       "dish": "Stir Fry"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 142,
+      "ms": 3369502,
+      "dish": "Hot Dogs"
     }
   ]
 }

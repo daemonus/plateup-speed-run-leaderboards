@@ -32,8 +32,8 @@
       "Gaari"
     ],
     "runs": 1,
-    "bestRank": 245,
-    "worstRank": 245,
+    "bestRank": 265,
+    "worstRank": 265,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -45,7 +45,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 245,
+        "rank": 265,
         "ms": 5745094,
         "dish": "Hot Dogs"
       }
@@ -1426,6 +1426,32 @@
         "rank": 284,
         "ms": 2784831,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "9a6ebaa1-a6ae-49a3-88ae-5ce12206f376",
+    "persona": "cherishig",
+    "names": [
+      "cherishig"
+    ],
+    "runs": 1,
+    "bestRank": 183,
+    "worstRank": 183,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3813636,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 183,
+        "ms": 3813636,
+        "dish": "Hot Dogs"
       }
     ]
   },

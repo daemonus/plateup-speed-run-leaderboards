@@ -4,8 +4,8 @@
   "names": [
     "andereik11"
   ],
-  "runs": 11,
-  "bestRank": 61,
+  "runs": 12,
+  "bestRank": 48,
   "worstRank": 366,
   "firstPlaces": 0,
   "top3": 0,
@@ -22,7 +22,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 109,
       "ms": 2811397,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 48,
+      "ms": 2484208,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "yuyumeme"
   ],
-  "runs": 11,
+  "runs": 12,
   "bestRank": 47,
   "worstRank": 236,
   "firstPlaces": 0,
@@ -22,7 +22,8 @@
     61,
     66,
     70,
-    71
+    71,
+    101
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 220,
       "ms": 3317837,
       "dish": "Pizza"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 146,
+      "ms": 3381562,
+      "dish": "Hot Dogs"
     }
   ]
 }
