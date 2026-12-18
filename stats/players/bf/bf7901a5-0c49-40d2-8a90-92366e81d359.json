@@ -4,8 +4,8 @@
   "names": [
     "Arctic"
   ],
-  "runs": 3,
-  "bestRank": 43,
+  "runs": 4,
+  "bestRank": 37,
   "worstRank": 57,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     96,
     97,
-    98
+    98,
+    101
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 57,
       "ms": 2409888,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 37,
+      "ms": 2367994,
+      "dish": "Hot Dogs"
     }
   ]
 }

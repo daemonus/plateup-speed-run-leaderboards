@@ -4,8 +4,8 @@
   "names": [
     "ehhmaji"
   ],
-  "runs": 6,
-  "bestRank": 114,
+  "runs": 7,
+  "bestRank": 78,
   "worstRank": 547,
   "firstPlaces": 0,
   "top3": 0,
@@ -17,7 +17,8 @@
     83,
     84,
     85,
-    86
+    86,
+    101
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 114,
       "ms": 1727006,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 78,
+      "ms": 2788653,
+      "dish": "Hot Dogs"
     }
   ]
 }

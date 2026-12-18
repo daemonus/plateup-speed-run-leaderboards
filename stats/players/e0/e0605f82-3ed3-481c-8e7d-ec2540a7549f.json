@@ -4,8 +4,8 @@
   "names": [
     "SleepeSoul"
   ],
-  "runs": 2,
-  "bestRank": 292,
+  "runs": 3,
+  "bestRank": 220,
   "worstRank": 629,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 4007126,
   "weeksActive": [
     31,
-    94
+    94,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 292,
       "ms": 4007126,
       "dish": "Fajitas"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 220,
+      "ms": 4638057,
+      "dish": "Hot Dogs"
     }
   ]
 }

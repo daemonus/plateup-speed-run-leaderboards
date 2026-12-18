@@ -1280,8 +1280,8 @@
       "Empejee"
     ],
     "runs": 1,
-    "bestRank": 82,
-    "worstRank": 82,
+    "bestRank": 88,
+    "worstRank": 88,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1293,7 +1293,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 82,
+        "rank": 88,
         "ms": 2910566,
         "dish": "Hot Dogs"
       }
@@ -2725,6 +2725,32 @@
         "start": "2024-05-20",
         "rank": 336,
         "ms": 4246279,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
+    "id": "bbadbf5b-e3cd-42fa-8468-83311858ceb7",
+    "persona": "OuVrou",
+    "names": [
+      "OuVrou"
+    ],
+    "runs": 1,
+    "bestRank": 212,
+    "worstRank": 212,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4543775,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 212,
+        "ms": 4543775,
         "dish": "Hot Dogs"
       }
     ]

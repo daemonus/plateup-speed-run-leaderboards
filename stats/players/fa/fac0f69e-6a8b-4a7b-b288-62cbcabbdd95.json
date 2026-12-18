@@ -4,7 +4,7 @@
   "names": [
     "0731yn"
   ],
-  "runs": 11,
+  "runs": 12,
   "bestRank": 15,
   "worstRank": 213,
   "firstPlaces": 0,
@@ -22,7 +22,8 @@
     92,
     93,
     94,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 48,
       "ms": 1174705,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 29,
+      "ms": 2199354,
+      "dish": "Hot Dogs"
     }
   ]
 }

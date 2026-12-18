@@ -4,8 +4,8 @@
   "names": [
     "AC23"
   ],
-  "runs": 3,
-  "bestRank": 167,
+  "runs": 4,
+  "bestRank": 81,
   "worstRank": 266,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     7,
     11,
-    13
+    13,
+    101
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 167,
       "ms": 2392766,
       "dish": "Turkey"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 81,
+      "ms": 2851112,
+      "dish": "Hot Dogs"
     }
   ]
 }

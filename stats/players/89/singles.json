@@ -1384,8 +1384,8 @@
       "Beka"
     ],
     "runs": 1,
-    "bestRank": 221,
-    "worstRank": 221,
+    "bestRank": 236,
+    "worstRank": 236,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1397,7 +1397,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 221,
+        "rank": 236,
         "ms": 5255560,
         "dish": "Hot Dogs"
       }
@@ -3662,6 +3662,32 @@
         "rank": 54,
         "ms": 2154510,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "89f65681-6dbf-4b3e-906b-aaf0fee5892b",
+    "persona": "Chocolate",
+    "names": [
+      "Chocolate"
+    ],
+    "runs": 1,
+    "bestRank": 195,
+    "worstRank": 195,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4250329,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 195,
+        "ms": 4250329,
+        "dish": "Hot Dogs"
       }
     ]
   },
