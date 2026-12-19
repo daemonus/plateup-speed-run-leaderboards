@@ -4,7 +4,7 @@
   "names": [
     "\u91CE\u8594\u8587"
   ],
-  "runs": 20,
+  "runs": 21,
   "bestRank": 155,
   "worstRank": 791,
   "firstPlaces": 0,
@@ -31,7 +31,8 @@
     78,
     80,
     82,
-    88
+    88,
+    101
   ],
   "history": [
     {
@@ -173,6 +174,13 @@
       "rank": 296,
       "ms": 4209805,
       "dish": "Pies"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 209,
+      "ms": 3800782,
+      "dish": "Hot Dogs"
     }
   ]
 }

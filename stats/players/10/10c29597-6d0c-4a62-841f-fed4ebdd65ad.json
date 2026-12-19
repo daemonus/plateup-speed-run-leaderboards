@@ -4,18 +4,19 @@
   "names": [
     "jas"
   ],
-  "runs": 4,
-  "bestRank": 172,
+  "runs": 5,
+  "bestRank": 166,
   "worstRank": 551,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3586037,
+  "bestMs": 3414356,
   "weeksActive": [
     96,
     97,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 236,
       "ms": 3712435,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 166,
+      "ms": 3414356,
+      "dish": "Hot Dogs"
     }
   ]
 }

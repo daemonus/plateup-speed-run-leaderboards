@@ -4,7 +4,7 @@
   "names": [
     "EmeraldAngel"
   ],
-  "runs": 16,
+  "runs": 17,
   "bestRank": 164,
   "worstRank": 502,
   "firstPlaces": 0,
@@ -27,7 +27,8 @@
     61,
     62,
     63,
-    64
+    64,
+    101
   ],
   "history": [
     {
@@ -141,6 +142,13 @@
       "rank": 202,
       "ms": 1957424,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 310,
+      "ms": 5361103,
+      "dish": "Hot Dogs"
     }
   ]
 }

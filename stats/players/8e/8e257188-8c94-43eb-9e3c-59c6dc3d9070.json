@@ -1,0 +1,34 @@
+{
+  "id": "8e257188-8c94-43eb-9e3c-59c6dc3d9070",
+  "persona": "Yellow Flying Penguin",
+  "names": [
+    "Yellow Flying Penguin"
+  ],
+  "runs": 2,
+  "bestRank": 113,
+  "worstRank": 220,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3003636,
+  "weeksActive": [
+    75,
+    101
+  ],
+  "history": [
+    {
+      "week": 75,
+      "start": "2026-06-15",
+      "rank": 220,
+      "ms": 3731810,
+      "dish": "Pies"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 113,
+      "ms": 3003636,
+      "dish": "Hot Dogs"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "names": [
     "petiten00b"
   ],
-  "runs": 70,
+  "runs": 71,
   "bestRank": 16,
   "worstRank": 328,
   "firstPlaces": 0,
@@ -81,7 +81,8 @@
     92,
     93,
     95,
-    97
+    97,
+    101
   ],
   "history": [
     {
@@ -573,6 +574,13 @@
       "rank": 75,
       "ms": 2988252,
       "dish": "Fajitas"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 78,
+      "ms": 2688409,
+      "dish": "Hot Dogs"
     }
   ]
 }

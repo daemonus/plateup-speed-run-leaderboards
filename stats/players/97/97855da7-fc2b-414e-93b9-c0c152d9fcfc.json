@@ -4,7 +4,7 @@
   "names": [
     "gry34"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 242,
   "worstRank": 946,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 5116928,
   "weeksActive": [
     92,
-    97
+    97,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 242,
       "ms": 6548396,
       "dish": "Fajitas"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 308,
+      "ms": 5345837,
+      "dish": "Hot Dogs"
     }
   ]
 }

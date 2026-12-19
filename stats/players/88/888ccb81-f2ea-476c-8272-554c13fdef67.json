@@ -4,7 +4,7 @@
   "names": [
     "Kava"
   ],
-  "runs": 108,
+  "runs": 109,
   "bestRank": 16,
   "worstRank": 1319,
   "firstPlaces": 0,
@@ -119,7 +119,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -877,6 +878,13 @@
       "rank": 34,
       "ms": 2111738,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 26,
+      "ms": 2087329,
+      "dish": "Hot Dogs"
     }
   ]
 }

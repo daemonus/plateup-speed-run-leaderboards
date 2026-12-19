@@ -4,16 +4,17 @@
   "names": [
     "@iS"
   ],
-  "runs": 2,
-  "bestRank": 46,
+  "runs": 3,
+  "bestRank": 33,
   "worstRank": 72,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 2283140,
+  "bestMs": 2276752,
   "weeksActive": [
     96,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 46,
       "ms": 2283140,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 33,
+      "ms": 2276752,
+      "dish": "Hot Dogs"
     }
   ]
 }

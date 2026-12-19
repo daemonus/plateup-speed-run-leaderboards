@@ -4,7 +4,7 @@
   "names": [
     "TheCell69"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 155,
   "worstRank": 272,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     81,
     83,
     84,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 271,
       "ms": 4693370,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 236,
+      "ms": 4115773,
+      "dish": "Hot Dogs"
     }
   ]
 }

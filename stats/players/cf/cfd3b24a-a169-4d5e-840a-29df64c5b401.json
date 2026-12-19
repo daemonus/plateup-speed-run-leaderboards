@@ -4,7 +4,7 @@
   "names": [
     "Killer_Squirrel"
   ],
-  "runs": 25,
+  "runs": 26,
   "bestRank": 119,
   "worstRank": 432,
   "firstPlaces": 0,
@@ -36,7 +36,8 @@
     96,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -213,6 +214,13 @@
       "rank": 159,
       "ms": 3084711,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 173,
+      "ms": 3432111,
+      "dish": "Hot Dogs"
     }
   ]
 }

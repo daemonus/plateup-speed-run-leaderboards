@@ -494,32 +494,6 @@
     ]
   },
   {
-    "id": "8e257188-8c94-43eb-9e3c-59c6dc3d9070",
-    "persona": "Yellow Flying Penguin",
-    "names": [
-      "Yellow Flying Penguin"
-    ],
-    "runs": 1,
-    "bestRank": 220,
-    "worstRank": 220,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3731810,
-    "weeksActive": [
-      75
-    ],
-    "history": [
-      {
-        "week": 75,
-        "start": "2026-06-15",
-        "rank": 220,
-        "ms": 3731810,
-        "dish": "Pies"
-      }
-    ]
-  },
-  {
     "id": "8e2a81d1-fe96-4097-b9c9-f32b45962107",
     "persona": "Slubbidub",
     "names": [
@@ -3386,8 +3360,8 @@
       "Tokneks"
     ],
     "runs": 1,
-    "bestRank": 266,
-    "worstRank": 266,
+    "bestRank": 289,
+    "worstRank": 289,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3399,7 +3373,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 266,
+        "rank": 289,
         "ms": 4722996,
         "dish": "Hot Dogs"
       }

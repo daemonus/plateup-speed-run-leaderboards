@@ -936,32 +936,6 @@
     ]
   },
   {
-    "id": "284d9083-aa5c-43b3-859f-683e5cbfeab3",
-    "persona": "essaclso",
-    "names": [
-      "essaclso"
-    ],
-    "runs": 1,
-    "bestRank": 133,
-    "worstRank": 133,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 1807716,
-    "weeksActive": [
-      99
-    ],
-    "history": [
-      {
-        "week": 99,
-        "start": "2026-11-30",
-        "rank": 133,
-        "ms": 1807716,
-        "dish": "Sundaes"
-      }
-    ]
-  },
-  {
     "id": "285055e0-379e-46e5-b2f2-d4d1c7b0cdf8",
     "persona": "Tom",
     "names": [
@@ -1410,8 +1384,8 @@
       "PlatinumGlasses"
     ],
     "runs": 1,
-    "bestRank": 227,
-    "worstRank": 227,
+    "bestRank": 246,
+    "worstRank": 246,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1423,7 +1397,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 227,
+        "rank": 246,
         "ms": 4284481,
         "dish": "Hot Dogs"
       }

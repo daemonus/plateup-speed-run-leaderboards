@@ -4,7 +4,7 @@
   "names": [
     "LinXiaoAi"
   ],
-  "runs": 33,
+  "runs": 34,
   "bestRank": 154,
   "worstRank": 677,
   "firstPlaces": 0,
@@ -44,7 +44,8 @@
     97,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -277,6 +278,13 @@
       "rank": 268,
       "ms": 4535425,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 266,
+      "ms": 4512686,
+      "dish": "Hot Dogs"
     }
   ]
 }
