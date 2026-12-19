@@ -4,7 +4,7 @@
   "names": [
     "whitnack"
   ],
-  "runs": 106,
+  "runs": 107,
   "bestRank": 11,
   "worstRank": 649,
   "firstPlaces": 0,
@@ -117,7 +117,8 @@
     96,
     97,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -861,6 +862,13 @@
       "rank": 104,
       "ms": 2799261,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 75,
+      "ms": 2683919,
+      "dish": "Hot Dogs"
     }
   ]
 }

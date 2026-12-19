@@ -208,6 +208,32 @@
     ]
   },
   {
+    "id": "f0091bbe-7dd6-4793-a58a-c7c651460311",
+    "persona": "EscanorLionSin7",
+    "names": [
+      "EscanorLionSin7"
+    ],
+    "runs": 1,
+    "bestRank": 239,
+    "worstRank": 239,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4456793,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 239,
+        "ms": 4456793,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
     "id": "f010164d-6729-4a7e-b8ec-e508471ac8b5",
     "persona": "Shark",
     "names": [
@@ -2294,8 +2320,8 @@
       "MightyLizard"
     ],
     "runs": 1,
-    "bestRank": 220,
-    "worstRank": 220,
+    "bestRank": 236,
+    "worstRank": 236,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2307,7 +2333,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 220,
+        "rank": 236,
         "ms": 4397970,
         "dish": "Hot Dogs"
       }

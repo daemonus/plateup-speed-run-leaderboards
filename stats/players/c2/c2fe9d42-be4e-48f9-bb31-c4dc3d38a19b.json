@@ -4,18 +4,19 @@
   "names": [
     "Vanzard"
   ],
-  "runs": 4,
-  "bestRank": 253,
+  "runs": 5,
+  "bestRank": 133,
   "worstRank": 862,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3523591,
+  "bestMs": 3273793,
   "weeksActive": [
     90,
     91,
     92,
-    93
+    93,
+    101
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 421,
       "ms": 5022171,
       "dish": "Salad"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 133,
+      "ms": 3273793,
+      "dish": "Hot Dogs"
     }
   ]
 }

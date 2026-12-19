@@ -4,7 +4,7 @@
   "names": [
     "kirito123san"
   ],
-  "runs": 6,
+  "runs": 7,
   "bestRank": 51,
   "worstRank": 434,
   "firstPlaces": 0,
@@ -17,7 +17,8 @@
     96,
     98,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 227,
       "ms": 3643160,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 66,
+      "ms": 2611171,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "OK."
   ],
-  "runs": 2,
-  "bestRank": 658,
+  "runs": 3,
+  "bestRank": 247,
   "worstRank": 793,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 4220057,
   "weeksActive": [
     -31,
-    -30
+    -30,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 793,
       "ms": 4220057,
       "dish": "Turkey"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 247,
+      "ms": 4522864,
+      "dish": "Hot Dogs"
     }
   ]
 }

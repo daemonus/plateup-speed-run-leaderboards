@@ -1462,8 +1462,8 @@
       "NotEdward"
     ],
     "runs": 1,
-    "bestRank": 231,
-    "worstRank": 231,
+    "bestRank": 251,
+    "worstRank": 251,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1475,7 +1475,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 231,
+        "rank": 251,
         "ms": 4544508,
         "dish": "Hot Dogs"
       }
@@ -3064,6 +3064,32 @@
         "rank": 290,
         "ms": 3417103,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "56bde845-8044-4522-8004-20dc2e582c48",
+    "persona": "LazzzyBelka",
+    "names": [
+      "LazzzyBelka"
+    ],
+    "runs": 1,
+    "bestRank": 231,
+    "worstRank": 231,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4341918,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 231,
+        "ms": 4341918,
+        "dish": "Hot Dogs"
       }
     ]
   },

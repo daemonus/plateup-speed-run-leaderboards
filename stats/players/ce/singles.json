@@ -214,8 +214,8 @@
       "takuzyou haikibutu"
     ],
     "runs": 1,
-    "bestRank": 105,
-    "worstRank": 105,
+    "bestRank": 114,
+    "worstRank": 114,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -227,7 +227,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 105,
+        "rank": 114,
         "ms": 3074481,
         "dish": "Hot Dogs"
       }
@@ -1556,6 +1556,32 @@
         "rank": 600,
         "ms": 6412987,
         "dish": "Pizza"
+      }
+    ]
+  },
+  {
+    "id": "ce876043-f9c1-4ab3-9539-4c2fa48777d9",
+    "persona": "Alfa",
+    "names": [
+      "Alfa"
+    ],
+    "runs": 1,
+    "bestRank": 294,
+    "worstRank": 294,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 7230863,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 294,
+        "ms": 7230863,
+        "dish": "Hot Dogs"
       }
     ]
   },

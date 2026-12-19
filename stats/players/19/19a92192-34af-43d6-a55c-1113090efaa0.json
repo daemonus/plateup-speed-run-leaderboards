@@ -4,7 +4,7 @@
   "names": [
     "triple_miss"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 100,
   "worstRank": 407,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     65,
     70,
     72,
-    75
+    75,
+    101
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 100,
       "ms": 2671552,
       "dish": "Pies"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 267,
+      "ms": 4734509,
+      "dish": "Hot Dogs"
     }
   ]
 }

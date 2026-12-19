@@ -422,8 +422,8 @@
       "GMoney"
     ],
     "runs": 1,
-    "bestRank": 219,
-    "worstRank": 219,
+    "bestRank": 235,
+    "worstRank": 235,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -435,7 +435,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 219,
+        "rank": 235,
         "ms": 4379105,
         "dish": "Hot Dogs"
       }
@@ -1192,32 +1192,6 @@
         "rank": 1288,
         "ms": 3801517,
         "dish": "Stir Fry"
-      }
-    ]
-  },
-  {
-    "id": "d16781b5-19c9-4b68-8542-ecd45d50196c",
-    "persona": "H_Mitch",
-    "names": [
-      "H_Mitch"
-    ],
-    "runs": 1,
-    "bestRank": 27,
-    "worstRank": 27,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 1797746,
-    "weeksActive": [
-      96
-    ],
-    "history": [
-      {
-        "week": 96,
-        "start": "2026-11-09",
-        "rank": 27,
-        "ms": 1797746,
-        "dish": "Pies"
       }
     ]
   },

@@ -520,32 +520,6 @@
     ]
   },
   {
-    "id": "692a8e33-ed92-476d-9c73-95d6758deac7",
-    "persona": "Shiroi",
-    "names": [
-      "Shiroi"
-    ],
-    "runs": 1,
-    "bestRank": 450,
-    "worstRank": 450,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 5237995,
-    "weeksActive": [
-      93
-    ],
-    "history": [
-      {
-        "week": 93,
-        "start": "2026-10-19",
-        "rank": 450,
-        "ms": 5237995,
-        "dish": "Salad"
-      }
-    ]
-  },
-  {
     "id": "692b1ef7-c53a-4adb-a589-c5b58e809cf2",
     "persona": "Quirrel",
     "names": [
@@ -3412,8 +3386,8 @@
       "Ther"
     ],
     "runs": 1,
-    "bestRank": 258,
-    "worstRank": 258,
+    "bestRank": 281,
+    "worstRank": 281,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3425,7 +3399,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 258,
+        "rank": 281,
         "ms": 5321471,
         "dish": "Hot Dogs"
       }

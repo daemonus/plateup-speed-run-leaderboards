@@ -4,7 +4,7 @@
   "names": [
     "minaka5"
   ],
-  "runs": 41,
+  "runs": 42,
   "bestRank": 54,
   "worstRank": 521,
   "firstPlaces": 0,
@@ -52,7 +52,8 @@
     86,
     88,
     91,
-    93
+    93,
+    101
   ],
   "history": [
     {
@@ -341,6 +342,13 @@
       "rank": 96,
       "ms": 2967243,
       "dish": "Salad"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 112,
+      "ms": 3049483,
+      "dish": "Hot Dogs"
     }
   ]
 }

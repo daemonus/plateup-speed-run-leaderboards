@@ -4,7 +4,7 @@
   "names": [
     "shell_tsukimi"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 130,
   "worstRank": 441,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3053797,
   "weeksActive": [
     97,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 441,
       "ms": 3053797,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 223,
+      "ms": 4195017,
+      "dish": "Hot Dogs"
     }
   ]
 }
