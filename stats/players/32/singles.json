@@ -1300,6 +1300,32 @@
     ]
   },
   {
+    "id": "326a68d2-a5f1-4030-a6cc-1f08460c0417",
+    "persona": "emmvp",
+    "names": [
+      "emmvp"
+    ],
+    "runs": 1,
+    "bestRank": 212,
+    "worstRank": 212,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3696699,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 212,
+        "ms": 3696699,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
     "id": "326aaddf-1629-4348-9e7a-62fe41469793",
     "persona": "flibbyjibbits",
     "names": [
@@ -2528,8 +2554,8 @@
       "Ryna1512"
     ],
     "runs": 1,
-    "bestRank": 207,
-    "worstRank": 207,
+    "bestRank": 225,
+    "worstRank": 225,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2541,7 +2567,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 207,
+        "rank": 225,
         "ms": 3782481,
         "dish": "Hot Dogs"
       }

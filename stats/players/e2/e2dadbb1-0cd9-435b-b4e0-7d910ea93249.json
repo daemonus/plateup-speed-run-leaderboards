@@ -4,8 +4,8 @@
   "names": [
     "FallenRider"
   ],
-  "runs": 2,
-  "bestRank": 126,
+  "runs": 3,
+  "bestRank": 103,
   "worstRank": 149,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1770506,
   "weeksActive": [
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 149,
       "ms": 3057553,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 103,
+      "ms": 2860053,
+      "dish": "Hot Dogs"
     }
   ]
 }

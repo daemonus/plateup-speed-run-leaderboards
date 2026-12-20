@@ -3068,6 +3068,32 @@
     ]
   },
   {
+    "id": "71e81ac2-1535-4607-b1e8-379c88db6ef0",
+    "persona": "xfinitywifi",
+    "names": [
+      "xfinitywifi"
+    ],
+    "runs": 1,
+    "bestRank": 265,
+    "worstRank": 265,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4249222,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 265,
+        "ms": 4249222,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
     "id": "71e9f228-cf7b-4f3a-8c8f-27bc1da67ccb",
     "persona": "IsEeYoU",
     "names": [
@@ -3256,8 +3282,8 @@
       "Umiko"
     ],
     "runs": 1,
-    "bestRank": 184,
-    "worstRank": 184,
+    "bestRank": 197,
+    "worstRank": 197,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3269,7 +3295,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 184,
+        "rank": 197,
         "ms": 3564034,
         "dish": "Hot Dogs"
       }

@@ -4,7 +4,7 @@
   "names": [
     "\u5149"
   ],
-  "runs": 67,
+  "runs": 68,
   "bestRank": 120,
   "worstRank": 556,
   "firstPlaces": 0,
@@ -78,7 +78,8 @@
     92,
     94,
     96,
-    97
+    97,
+    101
   ],
   "history": [
     {
@@ -549,6 +550,13 @@
       "rank": 160,
       "ms": 3956046,
       "dish": "Fajitas"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 147,
+      "ms": 3255254,
+      "dish": "Hot Dogs"
     }
   ]
 }

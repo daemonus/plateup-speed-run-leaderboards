@@ -4,7 +4,7 @@
   "names": [
     "fugu"
   ],
-  "runs": 15,
+  "runs": 16,
   "bestRank": 50,
   "worstRank": 250,
   "firstPlaces": 0,
@@ -26,7 +26,8 @@
     85,
     90,
     98,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -133,6 +134,13 @@
       "rank": 204,
       "ms": 3423528,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 101,
+      "ms": 2845436,
+      "dish": "Hot Dogs"
     }
   ]
 }

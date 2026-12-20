@@ -4,7 +4,7 @@
   "names": [
     "iSharface"
   ],
-  "runs": 33,
+  "runs": 34,
   "bestRank": 82,
   "worstRank": 390,
   "firstPlaces": 0,
@@ -44,7 +44,8 @@
     88,
     89,
     92,
-    93
+    93,
+    101
   ],
   "history": [
     {
@@ -277,6 +278,13 @@
       "rank": 142,
       "ms": 3237106,
       "dish": "Salad"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 98,
+      "ms": 2798918,
+      "dish": "Hot Dogs"
     }
   ]
 }

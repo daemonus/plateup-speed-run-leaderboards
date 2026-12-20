@@ -240,8 +240,8 @@
       "LeliAval"
     ],
     "runs": 1,
-    "bestRank": 83,
-    "worstRank": 83,
+    "bestRank": 86,
+    "worstRank": 86,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -253,7 +253,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 83,
+        "rank": 86,
         "ms": 2727502,
         "dish": "Hot Dogs"
       }
@@ -2154,32 +2154,6 @@
         "rank": 243,
         "ms": 3303128,
         "dish": "Breakfast"
-      }
-    ]
-  },
-  {
-    "id": "a39fccec-48b3-4ec7-89e1-11875b313ba5",
-    "persona": "dakuwanga",
-    "names": [
-      "dakuwanga"
-    ],
-    "runs": 1,
-    "bestRank": 196,
-    "worstRank": 196,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3141716,
-    "weeksActive": [
-      96
-    ],
-    "history": [
-      {
-        "week": 96,
-        "start": "2026-11-09",
-        "rank": 196,
-        "ms": 3141716,
-        "dish": "Pies"
       }
     ]
   },

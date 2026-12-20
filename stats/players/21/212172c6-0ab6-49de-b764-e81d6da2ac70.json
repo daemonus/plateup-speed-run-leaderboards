@@ -4,7 +4,7 @@
   "names": [
     "jto2v"
   ],
-  "runs": 24,
+  "runs": 25,
   "bestRank": 59,
   "worstRank": 559,
   "firstPlaces": 0,
@@ -35,7 +35,8 @@
     87,
     88,
     96,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -205,6 +206,13 @@
       "rank": 59,
       "ms": 2437036,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 88,
+      "ms": 2734427,
+      "dish": "Hot Dogs"
     }
   ]
 }

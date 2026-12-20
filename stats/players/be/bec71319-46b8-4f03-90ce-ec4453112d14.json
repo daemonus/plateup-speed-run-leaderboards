@@ -1,0 +1,34 @@
+{
+  "id": "bec71319-46b8-4f03-90ce-ec4453112d14",
+  "persona": "TonyTacoShop",
+  "names": [
+    "TonyTacoShop"
+  ],
+  "runs": 2,
+  "bestRank": 208,
+  "worstRank": 279,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3658109,
+  "weeksActive": [
+    95,
+    101
+  ],
+  "history": [
+    {
+      "week": 95,
+      "start": "2026-11-02",
+      "rank": 279,
+      "ms": 4228922,
+      "dish": "Hot Dogs"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 208,
+      "ms": 3658109,
+      "dish": "Hot Dogs"
+    }
+  ]
+}
