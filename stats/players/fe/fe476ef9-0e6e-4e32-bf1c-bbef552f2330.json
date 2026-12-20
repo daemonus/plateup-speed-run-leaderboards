@@ -4,7 +4,7 @@
   "names": [
     "alc"
   ],
-  "runs": 30,
+  "runs": 31,
   "bestRank": 50,
   "worstRank": 432,
   "firstPlaces": 0,
@@ -41,7 +41,8 @@
     83,
     96,
     97,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -253,6 +254,13 @@
       "rank": 315,
       "ms": 2556204,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 135,
+      "ms": 3041173,
+      "dish": "Hot Dogs"
     }
   ]
 }

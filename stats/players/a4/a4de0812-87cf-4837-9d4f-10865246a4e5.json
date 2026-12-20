@@ -4,7 +4,7 @@
   "names": [
     "#2"
   ],
-  "runs": 17,
+  "runs": 18,
   "bestRank": 6,
   "worstRank": 346,
   "firstPlaces": 0,
@@ -28,7 +28,8 @@
     67,
     70,
     71,
-    73
+    73,
+    101
   ],
   "history": [
     {
@@ -149,6 +150,13 @@
       "rank": 47,
       "ms": 2340588,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 56,
+      "ms": 2416633,
+      "dish": "Hot Dogs"
     }
   ]
 }

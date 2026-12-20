@@ -4,7 +4,7 @@
   "names": [
     "eskarabajo6.0"
   ],
-  "runs": 40,
+  "runs": 41,
   "bestRank": 99,
   "worstRank": 541,
   "firstPlaces": 0,
@@ -51,7 +51,8 @@
     94,
     95,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -333,6 +334,13 @@
       "rank": 172,
       "ms": 3175583,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 119,
+      "ms": 2901982,
+      "dish": "Hot Dogs"
     }
   ]
 }

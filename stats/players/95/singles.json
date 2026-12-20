@@ -396,8 +396,8 @@
       "Bkmarcel[GER]"
     ],
     "runs": 1,
-    "bestRank": 244,
-    "worstRank": 244,
+    "bestRank": 270,
+    "worstRank": 270,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -409,7 +409,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 244,
+        "rank": 270,
         "ms": 3963131,
         "dish": "Hot Dogs"
       }
@@ -932,6 +932,32 @@
         "rank": 290,
         "ms": 3584974,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "954cfa05-5d20-42b2-9c21-9c5427a819f0",
+    "persona": "milkyguitarlord",
+    "names": [
+      "milkyguitarlord"
+    ],
+    "runs": 1,
+    "bestRank": 107,
+    "worstRank": 107,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2826880,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 107,
+        "ms": 2826880,
+        "dish": "Hot Dogs"
       }
     ]
   },

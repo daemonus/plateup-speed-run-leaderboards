@@ -4,7 +4,7 @@
   "names": [
     "ansosog"
   ],
-  "runs": 4,
+  "runs": 5,
   "bestRank": 233,
   "worstRank": 847,
   "firstPlaces": 0,
@@ -15,7 +15,8 @@
     -71,
     -39,
     -38,
-    -17
+    -17,
+    101
   ],
   "history": [
     {
@@ -44,6 +45,13 @@
       "start": "2024-09-09",
       "rank": 233,
       "ms": 3490891,
+      "dish": "Hot Dogs"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 284,
+      "ms": 4069250,
       "dish": "Hot Dogs"
     }
   ]

@@ -4,7 +4,7 @@
   "names": [
     "francoisedelorme"
   ],
-  "runs": 53,
+  "runs": 54,
   "bestRank": 75,
   "worstRank": 513,
   "firstPlaces": 0,
@@ -64,7 +64,8 @@
     92,
     96,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -437,6 +438,13 @@
       "rank": 153,
       "ms": 3077543,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 181,
+      "ms": 3331236,
+      "dish": "Hot Dogs"
     }
   ]
 }

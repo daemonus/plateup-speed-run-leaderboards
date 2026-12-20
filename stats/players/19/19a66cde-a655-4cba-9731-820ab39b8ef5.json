@@ -4,7 +4,7 @@
   "names": [
     "EXM"
   ],
-  "runs": 3,
+  "runs": 4,
   "bestRank": 40,
   "worstRank": 279,
   "firstPlaces": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     97,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 40,
       "ms": 2198181,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 89,
+      "ms": 2700831,
+      "dish": "Hot Dogs"
     }
   ]
 }

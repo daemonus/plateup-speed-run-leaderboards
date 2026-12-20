@@ -910,6 +910,32 @@
     ]
   },
   {
+    "id": "9237debf-0b1b-4f1a-a248-b82144d3d5a0",
+    "persona": "\u795E\u79D8\u62B9\u8336\u5473\u9C91\u9C7C",
+    "names": [
+      "\u795E\u79D8\u62B9\u8336\u5473\u9C91\u9C7C"
+    ],
+    "runs": 1,
+    "bestRank": 260,
+    "worstRank": 260,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3890511,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 260,
+        "ms": 3890511,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
     "id": "9239733f-3868-4509-a29c-99c0aee85975",
     "persona": "Bearly Looping",
     "names": [
@@ -3048,8 +3074,8 @@
       "throatgoat"
     ],
     "runs": 1,
-    "bestRank": 268,
-    "worstRank": 268,
+    "bestRank": 300,
+    "worstRank": 300,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3061,7 +3087,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 268,
+        "rank": 300,
         "ms": 4319161,
         "dish": "Hot Dogs"
       }

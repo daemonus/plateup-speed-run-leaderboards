@@ -2060,8 +2060,8 @@
       "ZoeLoeClaw"
     ],
     "runs": 1,
-    "bestRank": 253,
-    "worstRank": 253,
+    "bestRank": 283,
+    "worstRank": 283,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2073,7 +2073,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 253,
+        "rank": 283,
         "ms": 4066955,
         "dish": "Hot Dogs"
       }
@@ -3662,6 +3662,32 @@
         "rank": 437,
         "ms": 4167857,
         "dish": "Pies"
+      }
+    ]
+  },
+  {
+    "id": "f2fe3e6b-33af-49f3-96bb-a66b4df3e7f1",
+    "persona": "Little R",
+    "names": [
+      "Little R"
+    ],
+    "runs": 1,
+    "bestRank": 153,
+    "worstRank": 153,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3169810,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 153,
+        "ms": 3169810,
+        "dish": "Hot Dogs"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "names": [
     "\uD835\uDD95\uD835\uDD97\uD835\uDD8E\uD835\uDD93\uD835\uDD88\uD835\uDD8A\uD835\uDD98\uD835\uDD98 \uD835\uDD98\uD835\uDD9A\uD835\uDD98\uD835\uDD8D\uD835\uDD8E"
   ],
-  "runs": 15,
+  "runs": 16,
   "bestRank": 191,
   "worstRank": 470,
   "firstPlaces": 0,
@@ -26,7 +26,8 @@
     85,
     86,
     87,
-    92
+    92,
+    101
   ],
   "history": [
     {
@@ -133,6 +134,13 @@
       "rank": 470,
       "ms": 3909311,
       "dish": "Fish"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 197,
+      "ms": 3410657,
+      "dish": "Hot Dogs"
     }
   ]
 }

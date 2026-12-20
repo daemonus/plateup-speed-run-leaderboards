@@ -1462,8 +1462,8 @@
       "NotEdward"
     ],
     "runs": 1,
-    "bestRank": 293,
-    "worstRank": 293,
+    "bestRank": 325,
+    "worstRank": 325,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1475,7 +1475,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 293,
+        "rank": 325,
         "ms": 4544508,
         "dish": "Hot Dogs"
       }
@@ -3074,8 +3074,8 @@
       "LazzzyBelka"
     ],
     "runs": 1,
-    "bestRank": 270,
-    "worstRank": 270,
+    "bestRank": 302,
+    "worstRank": 302,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3087,7 +3087,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 270,
+        "rank": 302,
         "ms": 4341918,
         "dish": "Hot Dogs"
       }
@@ -3402,6 +3402,32 @@
         "rank": 1071,
         "ms": 4015253,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "56db49c1-58b4-4dc5-8b58-8dab9847b5bc",
+    "persona": "NegaRoxy",
+    "names": [
+      "NegaRoxy"
+    ],
+    "runs": 1,
+    "bestRank": 215,
+    "worstRank": 215,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3504998,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 215,
+        "ms": 3504998,
+        "dish": "Hot Dogs"
       }
     ]
   },

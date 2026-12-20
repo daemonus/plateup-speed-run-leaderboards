@@ -4,7 +4,7 @@
   "names": [
     "Keks"
   ],
-  "runs": 3,
+  "runs": 4,
   "bestRank": 65,
   "worstRank": 142,
   "firstPlaces": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     67,
     68,
-    74
+    74,
+    101
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 65,
       "ms": 2873950,
       "dish": "Breakfast"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 68,
+      "ms": 2535111,
+      "dish": "Hot Dogs"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "MISOIRAN"
   ],
-  "runs": 27,
+  "runs": 28,
   "bestRank": 3,
   "worstRank": 392,
   "firstPlaces": 0,
@@ -38,7 +38,8 @@
     95,
     96,
     97,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -229,6 +230,13 @@
       "rank": 27,
       "ms": 994904,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 13,
+      "ms": 1704060,
+      "dish": "Hot Dogs"
     }
   ]
 }

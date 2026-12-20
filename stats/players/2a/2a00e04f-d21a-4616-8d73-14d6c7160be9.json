@@ -4,12 +4,12 @@
   "names": [
     "Yanni-_"
   ],
-  "runs": 33,
+  "runs": 34,
   "bestRank": 2,
   "worstRank": 229,
   "firstPlaces": 0,
   "top3": 2,
-  "top10": 10,
+  "top10": 11,
   "bestMs": 1093268,
   "weeksActive": [
     -2,
@@ -44,7 +44,8 @@
     70,
     86,
     87,
-    99
+    99,
+    101
   ],
   "history": [
     {
@@ -277,6 +278,13 @@
       "rank": 70,
       "ms": 1413084,
       "dish": "Sundaes"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 10,
+      "ms": 1584285,
+      "dish": "Hot Dogs"
     }
   ]
 }

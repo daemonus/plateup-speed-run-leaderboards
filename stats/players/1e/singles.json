@@ -1508,6 +1508,32 @@
     ]
   },
   {
+    "id": "1e8d50b3-acbe-4e65-ad88-cf226b5ef8f8",
+    "persona": "Phisto",
+    "names": [
+      "Phisto"
+    ],
+    "runs": 1,
+    "bestRank": 308,
+    "worstRank": 308,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4408211,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 308,
+        "ms": 4408211,
+        "dish": "Hot Dogs"
+      }
+    ]
+  },
+  {
     "id": "1e90832d-3c0c-49e5-b159-566814bf4b71",
     "persona": "Satoru Gojo",
     "names": [
@@ -2710,8 +2736,8 @@
       "Lord SprzedamOpla"
     ],
     "runs": 1,
-    "bestRank": 128,
-    "worstRank": 128,
+    "bestRank": 142,
+    "worstRank": 142,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2723,7 +2749,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 128,
+        "rank": 142,
         "ms": 3057761,
         "dish": "Hot Dogs"
       }

@@ -240,8 +240,8 @@
       "LeliAval"
     ],
     "runs": 1,
-    "bestRank": 86,
-    "worstRank": 86,
+    "bestRank": 93,
+    "worstRank": 93,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -253,7 +253,7 @@
       {
         "week": 101,
         "start": "2026-12-14",
-        "rank": 86,
+        "rank": 93,
         "ms": 2727502,
         "dish": "Hot Dogs"
       }
@@ -3012,6 +3012,32 @@
         "rank": 1415,
         "ms": 2739255,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "a3ea7a5c-716e-44a4-bc14-5beec9ff6650",
+    "persona": "BreadMan",
+    "names": [
+      "BreadMan"
+    ],
+    "runs": 1,
+    "bestRank": 352,
+    "worstRank": 352,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4916390,
+    "weeksActive": [
+      101
+    ],
+    "history": [
+      {
+        "week": 101,
+        "start": "2026-12-14",
+        "rank": 352,
+        "ms": 4916390,
+        "dish": "Hot Dogs"
       }
     ]
   },

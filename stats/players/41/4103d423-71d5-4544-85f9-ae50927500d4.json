@@ -4,16 +4,17 @@
   "names": [
     "Estop Revolt"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 115,
-  "worstRank": 142,
+  "worstRank": 144,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
   "bestMs": 2752770,
   "weeksActive": [
     46,
-    74
+    74,
+    101
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 115,
       "ms": 3200172,
       "dish": "Breakfast"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 144,
+      "ms": 3071600,
+      "dish": "Hot Dogs"
     }
   ]
 }

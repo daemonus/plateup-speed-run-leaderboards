@@ -4,7 +4,7 @@
   "names": [
     "Leonidas"
   ],
-  "runs": 5,
+  "runs": 6,
   "bestRank": 93,
   "worstRank": 316,
   "firstPlaces": 0,
@@ -16,7 +16,8 @@
     -5,
     -4,
     99,
-    100
+    100,
+    101
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 100,
       "ms": 2787213,
       "dish": "Burgers"
+    },
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 184,
+      "ms": 3346614,
+      "dish": "Hot Dogs"
     }
   ]
 }
