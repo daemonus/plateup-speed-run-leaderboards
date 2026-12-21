@@ -4,12 +4,12 @@
   "names": [
     "MISOIRAN"
   ],
-  "runs": 28,
+  "runs": 29,
   "bestRank": 3,
   "worstRank": 392,
   "firstPlaces": 0,
   "top3": 1,
-  "top10": 11,
+  "top10": 12,
   "bestMs": 793368,
   "weeksActive": [
     60,
@@ -39,7 +39,8 @@
     96,
     97,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -237,6 +238,13 @@
       "rank": 13,
       "ms": 1704060,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 4,
+      "ms": 1800292,
+      "dish": "Pizza"
     }
   ]
 }

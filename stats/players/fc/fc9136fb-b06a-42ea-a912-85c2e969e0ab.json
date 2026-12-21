@@ -4,8 +4,8 @@
   "names": [
     "sabluu"
   ],
-  "runs": 5,
-  "bestRank": 366,
+  "runs": 6,
+  "bestRank": 66,
   "worstRank": 803,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     34,
     35,
     36,
-    39
+    39,
+    102
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 382,
       "ms": 14437413,
       "dish": "Stir Fry"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 66,
+      "ms": 7452150,
+      "dish": "Pizza"
     }
   ]
 }

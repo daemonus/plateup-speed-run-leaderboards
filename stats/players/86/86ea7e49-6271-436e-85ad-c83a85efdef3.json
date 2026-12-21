@@ -4,8 +4,8 @@
   "names": [
     "Raagentreg"
   ],
-  "runs": 66,
-  "bestRank": 39,
+  "runs": 67,
+  "bestRank": 29,
   "worstRank": 508,
   "firstPlaces": 0,
   "top3": 0,
@@ -77,7 +77,8 @@
     98,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -541,6 +542,13 @@
       "rank": 61,
       "ms": 2478051,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 29,
+      "ms": 2771352,
+      "dish": "Pizza"
     }
   ]
 }

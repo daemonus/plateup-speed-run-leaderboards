@@ -4,8 +4,8 @@
   "names": [
     "smol fish"
   ],
-  "runs": 9,
-  "bestRank": 63,
+  "runs": 10,
+  "bestRank": 36,
   "worstRank": 185,
   "firstPlaces": 0,
   "top3": 0,
@@ -20,7 +20,8 @@
     94,
     97,
     98,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 63,
       "ms": 2492494,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 36,
+      "ms": 3028582,
+      "dish": "Pizza"
     }
   ]
 }
