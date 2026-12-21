@@ -4,12 +4,12 @@
   "names": [
     "[rpx]candy"
   ],
-  "runs": 82,
+  "runs": 83,
   "bestRank": 1,
   "worstRank": 208,
-  "firstPlaces": 6,
-  "top3": 19,
-  "top10": 39,
+  "firstPlaces": 7,
+  "top3": 20,
+  "top10": 40,
   "bestMs": 522066,
   "weeksActive": [
     8,
@@ -93,7 +93,8 @@
     98,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -669,6 +670,13 @@
       "rank": 1,
       "ms": 880602,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 1,
+      "ms": 1378386,
+      "dish": "Pizza"
     }
   ]
 }

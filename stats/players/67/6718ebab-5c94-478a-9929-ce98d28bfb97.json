@@ -4,8 +4,8 @@
   "names": [
     "MrsMcGeek"
   ],
-  "runs": 89,
-  "bestRank": 58,
+  "runs": 90,
+  "bestRank": 28,
   "worstRank": 1469,
   "firstPlaces": 0,
   "top3": 0,
@@ -100,7 +100,8 @@
     98,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -725,6 +726,13 @@
       "rank": 183,
       "ms": 3339525,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 28,
+      "ms": 3147579,
+      "dish": "Pizza"
     }
   ]
 }

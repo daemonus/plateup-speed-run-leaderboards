@@ -4,7 +4,7 @@
   "names": [
     "Philtheeee"
   ],
-  "runs": 39,
+  "runs": 40,
   "bestRank": 2,
   "worstRank": 175,
   "firstPlaces": 0,
@@ -50,7 +50,8 @@
     98,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -325,6 +326,13 @@
       "rank": 16,
       "ms": 1759852,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 18,
+      "ms": 2685062,
+      "dish": "Pizza"
     }
   ]
 }

@@ -4,16 +4,17 @@
   "names": [
     "dakuwanga"
   ],
-  "runs": 2,
-  "bestRank": 196,
+  "runs": 3,
+  "bestRank": 27,
   "worstRank": 220,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3141716,
+  "bestMs": 3138044,
   "weeksActive": [
     96,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 220,
       "ms": 3590326,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 27,
+      "ms": 3138044,
+      "dish": "Pizza"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "Jimbos Monkey"
   ],
-  "runs": 191,
+  "runs": 192,
   "bestRank": 10,
   "worstRank": 1205,
   "firstPlaces": 0,
@@ -202,7 +202,8 @@
     97,
     98,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -1541,6 +1542,13 @@
       "rank": 64,
       "ms": 2496911,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 14,
+      "ms": 2482020,
+      "dish": "Pizza"
     }
   ]
 }

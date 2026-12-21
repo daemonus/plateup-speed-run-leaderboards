@@ -4,8 +4,8 @@
   "names": [
     "moshi.mochi.mochi"
   ],
-  "runs": 5,
-  "bestRank": 55,
+  "runs": 6,
+  "bestRank": 20,
   "worstRank": 195,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     96,
     97,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 85,
       "ms": 2680294,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 20,
+      "ms": 2741557,
+      "dish": "Pizza"
     }
   ]
 }

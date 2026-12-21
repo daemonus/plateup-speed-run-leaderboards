@@ -4,7 +4,7 @@
   "names": [
     "Chezy"
   ],
-  "runs": 15,
+  "runs": 16,
   "bestRank": 10,
   "worstRank": 264,
   "firstPlaces": 0,
@@ -26,7 +26,8 @@
     98,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -133,6 +134,13 @@
       "rank": 66,
       "ms": 2515832,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 29,
+      "ms": 3216548,
+      "dish": "Pizza"
     }
   ]
 }

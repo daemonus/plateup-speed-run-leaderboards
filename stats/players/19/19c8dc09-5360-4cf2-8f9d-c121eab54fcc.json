@@ -4,12 +4,12 @@
   "names": [
     "Quail Checkers"
   ],
-  "runs": 93,
+  "runs": 94,
   "bestRank": 2,
   "worstRank": 374,
   "firstPlaces": 0,
   "top3": 17,
-  "top10": 50,
+  "top10": 51,
   "bestMs": 1000232,
   "weeksActive": [
     -94,
@@ -104,7 +104,8 @@
     31,
     32,
     83,
-    84
+    84,
+    102
   ],
   "history": [
     {
@@ -757,6 +758,13 @@
       "rank": 25,
       "ms": 1000232,
       "dish": "Sundaes"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 8,
+      "ms": 2121324,
+      "dish": "Pizza"
     }
   ]
 }
