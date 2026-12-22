@@ -4,8 +4,8 @@
   "names": [
     "Charliebonce"
   ],
-  "runs": 9,
-  "bestRank": 228,
+  "runs": 10,
+  "bestRank": 93,
   "worstRank": 752,
   "firstPlaces": 0,
   "top3": 0,
@@ -20,7 +20,8 @@
     92,
     93,
     94,
-    100
+    100,
+    102
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 265,
       "ms": 4432172,
       "dish": "Burgers"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 93,
+      "ms": 5756317,
+      "dish": "Pizza"
     }
   ]
 }

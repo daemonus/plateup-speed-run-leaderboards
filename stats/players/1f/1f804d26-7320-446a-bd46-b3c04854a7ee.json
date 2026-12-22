@@ -4,8 +4,8 @@
   "names": [
     "perdueaime"
   ],
-  "runs": 65,
-  "bestRank": 54,
+  "runs": 66,
+  "bestRank": 45,
   "worstRank": 561,
   "firstPlaces": 0,
   "top3": 0,
@@ -76,7 +76,8 @@
     88,
     91,
     92,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -533,6 +534,13 @@
       "rank": 146,
       "ms": 3091570,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 45,
+      "ms": 3043357,
+      "dish": "Pizza"
     }
   ]
 }

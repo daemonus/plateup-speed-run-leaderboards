@@ -4,8 +4,8 @@
   "names": [
     "Zelda Cloud"
   ],
-  "runs": 4,
-  "bestRank": 74,
+  "runs": 5,
+  "bestRank": 46,
   "worstRank": 299,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     95,
     96,
     97,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 74,
       "ms": 2590331,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 46,
+      "ms": 3115470,
+      "dish": "Pizza"
     }
   ]
 }

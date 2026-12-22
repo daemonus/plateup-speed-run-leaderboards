@@ -4,8 +4,8 @@
   "names": [
     "Scarlett"
   ],
-  "runs": 19,
-  "bestRank": 115,
+  "runs": 20,
+  "bestRank": 71,
   "worstRank": 774,
   "firstPlaces": 0,
   "top3": 0,
@@ -30,7 +30,8 @@
     92,
     96,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -165,6 +166,13 @@
       "rank": 279,
       "ms": 4029237,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 71,
+      "ms": 3708819,
+      "dish": "Pizza"
     }
   ]
 }

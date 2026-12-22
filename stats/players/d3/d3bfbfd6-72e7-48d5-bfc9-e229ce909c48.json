@@ -4,7 +4,7 @@
   "names": [
     "EllaOFrail"
   ],
-  "runs": 137,
+  "runs": 138,
   "bestRank": 15,
   "worstRank": 1023,
   "firstPlaces": 0,
@@ -148,7 +148,8 @@
     97,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -1109,6 +1110,13 @@
       "rank": 18,
       "ms": 1834081,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 18,
+      "ms": 2381278,
+      "dish": "Pizza"
     }
   ]
 }

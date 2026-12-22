@@ -4,7 +4,7 @@
   "names": [
     "Mpyr"
   ],
-  "runs": 92,
+  "runs": 93,
   "bestRank": 8,
   "worstRank": 129,
   "firstPlaces": 0,
@@ -103,7 +103,8 @@
     97,
     98,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -749,6 +750,13 @@
       "rank": 92,
       "ms": 2718723,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 23,
+      "ms": 2543027,
+      "dish": "Pizza"
     }
   ]
 }

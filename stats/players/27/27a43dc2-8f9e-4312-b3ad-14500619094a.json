@@ -4,8 +4,8 @@
   "names": [
     "yuli"
   ],
-  "runs": 6,
-  "bestRank": 221,
+  "runs": 7,
+  "bestRank": 82,
   "worstRank": 722,
   "firstPlaces": 0,
   "top3": 0,
@@ -17,7 +17,8 @@
     66,
     71,
     72,
-    73
+    73,
+    102
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 221,
       "ms": 3676729,
       "dish": "Burgers"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 82,
+      "ms": 4067902,
+      "dish": "Pizza"
     }
   ]
 }

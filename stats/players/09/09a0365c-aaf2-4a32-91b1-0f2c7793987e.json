@@ -4,18 +4,19 @@
   "names": [
     "ramenicole04"
   ],
-  "runs": 4,
-  "bestRank": 165,
+  "runs": 5,
+  "bestRank": 56,
   "worstRank": 790,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3543473,
+  "bestMs": 3287042,
   "weeksActive": [
     83,
     85,
     86,
-    91
+    91,
+    102
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 165,
       "ms": 3809234,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 56,
+      "ms": 3287042,
+      "dish": "Pizza"
     }
   ]
 }
