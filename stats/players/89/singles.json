@@ -890,8 +890,8 @@
       "sushi"
     ],
     "runs": 1,
-    "bestRank": 94,
-    "worstRank": 94,
+    "bestRank": 132,
+    "worstRank": 132,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -903,7 +903,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 94,
+        "rank": 132,
         "ms": 5979139,
         "dish": "Pizza"
       }
@@ -2284,6 +2284,32 @@
         "rank": 337,
         "ms": 3165032,
         "dish": "Breakfast"
+      }
+    ]
+  },
+  {
+    "id": "899de1fc-6e22-4eb1-86fc-e0e790317bec",
+    "persona": "Cpt.Wiggles",
+    "names": [
+      "Cpt.Wiggles"
+    ],
+    "runs": 1,
+    "bestRank": 138,
+    "worstRank": 138,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 41450824,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 138,
+        "ms": 41450824,
+        "dish": "Pizza"
       }
     ]
   },

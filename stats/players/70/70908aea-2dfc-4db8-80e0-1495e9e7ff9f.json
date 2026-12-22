@@ -4,8 +4,8 @@
   "names": [
     "rockysledding"
   ],
-  "runs": 7,
-  "bestRank": 136,
+  "runs": 8,
+  "bestRank": 86,
   "worstRank": 298,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     21,
     23,
     36,
-    59
+    59,
+    102
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 225,
       "ms": 3354004,
       "dish": "Salad"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 86,
+      "ms": 3437664,
+      "dish": "Pizza"
     }
   ]
 }

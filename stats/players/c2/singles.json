@@ -1560,6 +1560,32 @@
     ]
   },
   {
+    "id": "c2742225-3bba-4b62-9bb9-4bfc6c787cc8",
+    "persona": "skeldzz",
+    "names": [
+      "skeldzz"
+    ],
+    "runs": 1,
+    "bestRank": 74,
+    "worstRank": 74,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 3276816,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 74,
+        "ms": 3276816,
+        "dish": "Pizza"
+      }
+    ]
+  },
+  {
     "id": "c278da70-331f-4eab-80db-dd3bbad13bbe",
     "persona": "22\u5EA6\u5E7B\u65E5",
     "names": [
@@ -2830,32 +2856,6 @@
         "rank": 472,
         "ms": 4111613,
         "dish": "Breakfast"
-      }
-    ]
-  },
-  {
-    "id": "c2cb6518-1e6a-4f09-bbf1-e1f773351061",
-    "persona": "gonzaleztaro",
-    "names": [
-      "gonzaleztaro"
-    ],
-    "runs": 1,
-    "bestRank": 534,
-    "worstRank": 534,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 4702124,
-    "weeksActive": [
-      -87
-    ],
-    "history": [
-      {
-        "week": -87,
-        "start": "2023-05-08",
-        "rank": 534,
-        "ms": 4702124,
-        "dish": "Stir Fry"
       }
     ]
   },

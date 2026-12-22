@@ -4,16 +4,17 @@
   "names": [
     "Duckiduckidingdong"
   ],
-  "runs": 2,
-  "bestRank": 243,
+  "runs": 3,
+  "bestRank": 45,
   "worstRank": 618,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3450713,
+  "bestMs": 2840689,
   "weeksActive": [
     -71,
-    -70
+    -70,
+    102
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 243,
       "ms": 3768967,
       "dish": "Breakfast"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 45,
+      "ms": 2840689,
+      "dish": "Pizza"
     }
   ]
 }

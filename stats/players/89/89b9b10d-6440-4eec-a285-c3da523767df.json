@@ -4,12 +4,12 @@
   "names": [
     "3mmber"
   ],
-  "runs": 44,
+  "runs": 45,
   "bestRank": 4,
   "worstRank": 295,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 9,
+  "top10": 10,
   "bestMs": 744874,
   "weeksActive": [
     -64,
@@ -55,7 +55,8 @@
     98,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -365,6 +366,13 @@
       "rank": 6,
       "ms": 1461391,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 6,
+      "ms": 1744151,
+      "dish": "Pizza"
     }
   ]
 }

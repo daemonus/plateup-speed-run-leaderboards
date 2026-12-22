@@ -4,12 +4,12 @@
   "names": [
     "hypericum11"
   ],
-  "runs": 39,
-  "bestRank": 6,
+  "runs": 40,
+  "bestRank": 4,
   "worstRank": 249,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 4,
+  "top10": 5,
   "bestMs": 1085502,
   "weeksActive": [
     40,
@@ -50,7 +50,8 @@
     89,
     90,
     91,
-    92
+    92,
+    102
   ],
   "history": [
     {
@@ -325,6 +326,13 @@
       "rank": 19,
       "ms": 1586028,
       "dish": "Fish"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 4,
+      "ms": 1658715,
+      "dish": "Pizza"
     }
   ]
 }

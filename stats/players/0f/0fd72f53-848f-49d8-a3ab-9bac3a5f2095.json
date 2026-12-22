@@ -4,8 +4,8 @@
   "names": [
     "Samfire"
   ],
-  "runs": 10,
-  "bestRank": 42,
+  "runs": 11,
+  "bestRank": 26,
   "worstRank": 287,
   "firstPlaces": 0,
   "top3": 0,
@@ -21,7 +21,8 @@
     98,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 47,
       "ms": 2353460,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 26,
+      "ms": 2497559,
+      "dish": "Pizza"
     }
   ]
 }

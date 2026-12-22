@@ -4,7 +4,7 @@
   "names": [
     "Karasu"
   ],
-  "runs": 18,
+  "runs": 19,
   "bestRank": 47,
   "worstRank": 503,
   "firstPlaces": 0,
@@ -29,7 +29,8 @@
     27,
     28,
     39,
-    61
+    61,
+    102
   ],
   "history": [
     {
@@ -157,6 +158,13 @@
       "rank": 155,
       "ms": 2962496,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 62,
+      "ms": 3091155,
+      "dish": "Pizza"
     }
   ]
 }
