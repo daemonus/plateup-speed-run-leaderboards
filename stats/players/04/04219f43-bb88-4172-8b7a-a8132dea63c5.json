@@ -4,7 +4,7 @@
   "names": [
     "T Boner"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 83,
   "worstRank": 185,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 2962476,
   "weeksActive": [
     55,
-    79
+    79,
+    102
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 185,
       "ms": 4017791,
       "dish": "Salad"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 98,
+      "ms": 3448143,
+      "dish": "Pizza"
     }
   ]
 }

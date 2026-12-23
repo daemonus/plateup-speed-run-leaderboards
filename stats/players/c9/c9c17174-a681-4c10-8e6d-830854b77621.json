@@ -4,7 +4,7 @@
   "names": [
     "SoavDannom"
   ],
-  "runs": 71,
+  "runs": 72,
   "bestRank": 18,
   "worstRank": 1232,
   "firstPlaces": 0,
@@ -82,7 +82,8 @@
     96,
     98,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -581,6 +582,13 @@
       "rank": 132,
       "ms": 3013235,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 49,
+      "ms": 2819161,
+      "dish": "Pizza"
     }
   ]
 }

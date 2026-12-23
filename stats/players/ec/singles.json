@@ -858,6 +858,32 @@
     ]
   },
   {
+    "id": "ec482eef-db29-4a36-a7ba-c6433b5834bd",
+    "persona": "amdib49",
+    "names": [
+      "amdib49"
+    ],
+    "runs": 1,
+    "bestRank": 40,
+    "worstRank": 40,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2684232,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 40,
+        "ms": 2684232,
+        "dish": "Pizza"
+      }
+    ]
+  },
+  {
     "id": "ec48efd0-e6b8-4210-a0e8-9f69cafcdea8",
     "persona": "\u53EC\u5524\u5C0F\u6BDB\u9A74",
     "names": [
@@ -2606,8 +2632,8 @@
       "Sweet Koorn"
     ],
     "runs": 1,
-    "bestRank": 123,
-    "worstRank": 123,
+    "bestRank": 139,
+    "worstRank": 139,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2619,7 +2645,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 123,
+        "rank": 139,
         "ms": 4652140,
         "dish": "Pizza"
       }

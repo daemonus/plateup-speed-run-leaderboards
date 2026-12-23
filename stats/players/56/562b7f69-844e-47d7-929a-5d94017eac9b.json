@@ -4,7 +4,7 @@
   "names": [
     "Gwindor_88"
   ],
-  "runs": 50,
+  "runs": 51,
   "bestRank": 13,
   "worstRank": 792,
   "firstPlaces": 0,
@@ -61,7 +61,8 @@
     69,
     88,
     89,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -413,6 +414,13 @@
       "rank": 45,
       "ms": 2336251,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 39,
+      "ms": 2676311,
+      "dish": "Pizza"
     }
   ]
 }

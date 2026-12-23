@@ -890,8 +890,8 @@
       "sushi"
     ],
     "runs": 1,
-    "bestRank": 132,
-    "worstRank": 132,
+    "bestRank": 150,
+    "worstRank": 150,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -903,7 +903,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 132,
+        "rank": 150,
         "ms": 5979139,
         "dish": "Pizza"
       }
@@ -1924,6 +1924,32 @@
     ]
   },
   {
+    "id": "897f6fd9-131b-4692-87ad-94a1dd1fc6e7",
+    "persona": "FalseBug",
+    "names": [
+      "FalseBug"
+    ],
+    "runs": 1,
+    "bestRank": 58,
+    "worstRank": 58,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2907545,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 58,
+        "ms": 2907545,
+        "dish": "Pizza"
+      }
+    ]
+  },
+  {
     "id": "89800293-a5ca-4994-94e2-e32f66f50332",
     "persona": "dmswl3350kr",
     "names": [
@@ -2294,8 +2320,8 @@
       "Cpt.Wiggles"
     ],
     "runs": 1,
-    "bestRank": 138,
-    "worstRank": 138,
+    "bestRank": 157,
+    "worstRank": 157,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2307,7 +2333,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 138,
+        "rank": 157,
         "ms": 41450824,
         "dish": "Pizza"
       }

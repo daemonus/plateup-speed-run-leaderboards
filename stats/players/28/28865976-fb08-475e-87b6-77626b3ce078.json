@@ -4,8 +4,8 @@
   "names": [
     "Ginger_G0re"
   ],
-  "runs": 2,
-  "bestRank": 265,
+  "runs": 3,
+  "bestRank": 154,
   "worstRank": 412,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3771014,
   "weeksActive": [
     89,
-    92
+    92,
+    102
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 412,
       "ms": 3771014,
       "dish": "Fish"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 154,
+      "ms": 6780387,
+      "dish": "Pizza"
     }
   ]
 }
