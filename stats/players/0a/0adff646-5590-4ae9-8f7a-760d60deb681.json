@@ -4,8 +4,8 @@
   "names": [
     "ChrisMYee"
   ],
-  "runs": 39,
-  "bestRank": 24,
+  "runs": 40,
+  "bestRank": 21,
   "worstRank": 553,
   "firstPlaces": 0,
   "top3": 0,
@@ -50,7 +50,8 @@
     5,
     7,
     9,
-    92
+    92,
+    102
   ],
   "history": [
     {
@@ -325,6 +326,13 @@
       "rank": 41,
       "ms": 2036091,
       "dish": "Fish"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 21,
+      "ms": 2309966,
+      "dish": "Pizza"
     }
   ]
 }

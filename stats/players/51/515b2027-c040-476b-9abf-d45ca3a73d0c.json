@@ -4,7 +4,7 @@
   "names": [
     "aggered"
   ],
-  "runs": 5,
+  "runs": 6,
   "bestRank": 39,
   "worstRank": 364,
   "firstPlaces": 0,
@@ -16,7 +16,8 @@
     -91,
     -90,
     56,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 242,
       "ms": 3754641,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 82,
+      "ms": 3061991,
+      "dish": "Pizza"
     }
   ]
 }

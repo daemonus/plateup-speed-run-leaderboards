@@ -4,7 +4,7 @@
   "names": [
     "Thekatiemc"
   ],
-  "runs": 41,
+  "runs": 42,
   "bestRank": 38,
   "worstRank": 2166,
   "firstPlaces": 0,
@@ -52,7 +52,8 @@
     80,
     98,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -341,6 +342,13 @@
       "rank": 140,
       "ms": 3051748,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 65,
+      "ms": 2874126,
+      "dish": "Pizza"
     }
   ]
 }

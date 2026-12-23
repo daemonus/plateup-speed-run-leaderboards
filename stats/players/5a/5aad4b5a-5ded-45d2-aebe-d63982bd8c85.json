@@ -4,7 +4,7 @@
   "names": [
     "estama"
   ],
-  "runs": 10,
+  "runs": 11,
   "bestRank": 46,
   "worstRank": 261,
   "firstPlaces": 0,
@@ -21,7 +21,8 @@
     62,
     63,
     64,
-    65
+    65,
+    102
   ],
   "history": [
     {
@@ -92,6 +93,13 @@
       "start": "2026-04-06",
       "rank": 108,
       "ms": 2764746,
+      "dish": "Pizza"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 77,
+      "ms": 3019261,
       "dish": "Pizza"
     }
   ]

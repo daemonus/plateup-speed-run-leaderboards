@@ -4,7 +4,7 @@
   "names": [
     "The Sabah"
   ],
-  "runs": 8,
+  "runs": 9,
   "bestRank": 10,
   "worstRank": 164,
   "firstPlaces": 0,
@@ -19,7 +19,8 @@
     97,
     98,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 54,
       "ms": 2401227,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 14,
+      "ms": 2005115,
+      "dish": "Pizza"
     }
   ]
 }
