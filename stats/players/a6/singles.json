@@ -630,8 +630,8 @@
       "KimchiDaGoat"
     ],
     "runs": 1,
-    "bestRank": 190,
-    "worstRank": 190,
+    "bestRank": 207,
+    "worstRank": 207,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -643,7 +643,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 190,
+        "rank": 207,
         "ms": 5441729,
         "dish": "Pizza"
       }
@@ -2466,6 +2466,32 @@
         "rank": 316,
         "ms": 4523055,
         "dish": "Stir Fry"
+      }
+    ]
+  },
+  {
+    "id": "a6ba8d84-10f2-46db-bbd1-b09f77df7c63",
+    "persona": "514339764",
+    "names": [
+      "514339764"
+    ],
+    "runs": 1,
+    "bestRank": 206,
+    "worstRank": 206,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 5313919,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 206,
+        "ms": 5313919,
+        "dish": "Pizza"
       }
     ]
   },

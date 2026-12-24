@@ -4,18 +4,19 @@
   "names": [
     "\u65E9\u7761\u65E9\u8D77\u5C0F\u5929\u624D"
   ],
-  "runs": 4,
-  "bestRank": 282,
+  "runs": 5,
+  "bestRank": 176,
   "worstRank": 503,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4549604,
+  "bestMs": 4092739,
   "weeksActive": [
     94,
     96,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 377,
       "ms": 5816953,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 176,
+      "ms": 4092739,
+      "dish": "Pizza"
     }
   ]
 }

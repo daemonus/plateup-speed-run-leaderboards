@@ -2522,32 +2522,6 @@
     ]
   },
   {
-    "id": "0db12e22-1c39-414c-a025-7be6d319aeb2",
-    "persona": "Capybara",
-    "names": [
-      "Capybara"
-    ],
-    "runs": 1,
-    "bestRank": 374,
-    "worstRank": 374,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 5753135,
-    "weeksActive": [
-      101
-    ],
-    "history": [
-      {
-        "week": 101,
-        "start": "2026-12-14",
-        "rank": 374,
-        "ms": 5753135,
-        "dish": "Hot Dogs"
-      }
-    ]
-  },
-  {
     "id": "0db37b39-3803-4345-b557-dc02c7abc2e4",
     "persona": "Ghost",
     "names": [
@@ -2970,8 +2944,8 @@
       "Robi"
     ],
     "runs": 1,
-    "bestRank": 48,
-    "worstRank": 48,
+    "bestRank": 51,
+    "worstRank": 51,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2983,7 +2957,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 48,
+        "rank": 51,
         "ms": 2618018,
         "dish": "Pizza"
       }

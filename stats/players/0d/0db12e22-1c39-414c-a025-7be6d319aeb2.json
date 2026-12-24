@@ -1,0 +1,34 @@
+{
+  "id": "0db12e22-1c39-414c-a025-7be6d319aeb2",
+  "persona": "Capybara",
+  "names": [
+    "Capybara"
+  ],
+  "runs": 2,
+  "bestRank": 148,
+  "worstRank": 374,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3700039,
+  "weeksActive": [
+    101,
+    102
+  ],
+  "history": [
+    {
+      "week": 101,
+      "start": "2026-12-14",
+      "rank": 374,
+      "ms": 5753135,
+      "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 148,
+      "ms": 3700039,
+      "dish": "Pizza"
+    }
+  ]
+}
