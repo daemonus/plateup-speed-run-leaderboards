@@ -890,8 +890,8 @@
       "sushi"
     ],
     "runs": 1,
-    "bestRank": 174,
-    "worstRank": 174,
+    "bestRank": 195,
+    "worstRank": 195,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -903,7 +903,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 174,
+        "rank": 195,
         "ms": 5979139,
         "dish": "Pizza"
       }
@@ -1399,32 +1399,6 @@
         "start": "2026-05-11",
         "rank": 75,
         "ms": 2681573,
-        "dish": "Hot Dogs"
-      }
-    ]
-  },
-  {
-    "id": "8959acde-f3db-47e7-ba54-a0a17d9639b5",
-    "persona": "Beka",
-    "names": [
-      "Beka"
-    ],
-    "runs": 1,
-    "bestRank": 361,
-    "worstRank": 361,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 5255560,
-    "weeksActive": [
-      101
-    ],
-    "history": [
-      {
-        "week": 101,
-        "start": "2026-12-14",
-        "rank": 361,
-        "ms": 5255560,
         "dish": "Hot Dogs"
       }
     ]
@@ -1930,8 +1904,8 @@
       "FalseBug"
     ],
     "runs": 1,
-    "bestRank": 68,
-    "worstRank": 68,
+    "bestRank": 76,
+    "worstRank": 76,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1943,7 +1917,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 68,
+        "rank": 76,
         "ms": 2907545,
         "dish": "Pizza"
       }
@@ -2320,8 +2294,8 @@
       "Cpt.Wiggles"
     ],
     "runs": 1,
-    "bestRank": 182,
-    "worstRank": 182,
+    "bestRank": 204,
+    "worstRank": 204,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2333,7 +2307,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 182,
+        "rank": 204,
         "ms": 41450824,
         "dish": "Pizza"
       }

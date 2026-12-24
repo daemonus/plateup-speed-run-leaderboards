@@ -4,7 +4,7 @@
   "names": [
     "Unknown"
   ],
-  "runs": 41,
+  "runs": 42,
   "bestRank": 26,
   "worstRank": 492,
   "firstPlaces": 0,
@@ -52,7 +52,8 @@
     85,
     92,
     98,
-    100
+    100,
+    102
   ],
   "history": [
     {
@@ -341,6 +342,13 @@
       "rank": 71,
       "ms": 2552367,
       "dish": "Burgers"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 31,
+      "ms": 2443682,
+      "dish": "Pizza"
     }
   ]
 }

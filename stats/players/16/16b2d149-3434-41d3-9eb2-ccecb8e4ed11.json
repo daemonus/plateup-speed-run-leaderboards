@@ -4,7 +4,7 @@
   "names": [
     "Professor_PYG"
   ],
-  "runs": 5,
+  "runs": 6,
   "bestRank": 54,
   "worstRank": 122,
   "firstPlaces": 0,
@@ -16,7 +16,8 @@
     44,
     45,
     92,
-    93
+    93,
+    102
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 91,
       "ms": 2939136,
       "dish": "Salad"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 54,
+      "ms": 2693395,
+      "dish": "Pizza"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "jblub324"
   ],
-  "runs": 10,
+  "runs": 11,
   "bestRank": 75,
   "worstRank": 242,
   "firstPlaces": 0,
@@ -21,7 +21,8 @@
     92,
     93,
     94,
-    95
+    95,
+    102
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 121,
       "ms": 3059298,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 94,
+      "ms": 3093151,
+      "dish": "Pizza"
     }
   ]
 }
