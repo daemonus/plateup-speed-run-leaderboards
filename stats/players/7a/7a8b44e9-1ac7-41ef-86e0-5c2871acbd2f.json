@@ -4,7 +4,7 @@
   "names": [
     "Fungus Milk"
   ],
-  "runs": 16,
+  "runs": 17,
   "bestRank": 55,
   "worstRank": 379,
   "firstPlaces": 0,
@@ -27,7 +27,8 @@
     -54,
     -32,
     -31,
-    30
+    30,
+    102
   ],
   "history": [
     {
@@ -141,6 +142,13 @@
       "rank": 159,
       "ms": 2924048,
       "dish": "Breakfast"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 115,
+      "ms": 3119666,
+      "dish": "Pizza"
     }
   ]
 }

@@ -1072,8 +1072,8 @@
       "Tenkozoo"
     ],
     "runs": 1,
-    "bestRank": 125,
-    "worstRank": 125,
+    "bestRank": 138,
+    "worstRank": 138,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1085,7 +1085,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 125,
+        "rank": 138,
         "ms": 3345701,
         "dish": "Pizza"
       }
@@ -2492,6 +2492,32 @@
         "rank": 519,
         "ms": 3074386,
         "dish": "Turkey"
+      }
+    ]
+  },
+  {
+    "id": "e2bbcfee-9a76-447f-9558-2577eda03190",
+    "persona": "Smart DOG",
+    "names": [
+      "Smart DOG"
+    ],
+    "runs": 1,
+    "bestRank": 4,
+    "worstRank": 4,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 1,
+    "bestMs": 1595912,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 4,
+        "ms": 1595912,
+        "dish": "Pizza"
       }
     ]
   },

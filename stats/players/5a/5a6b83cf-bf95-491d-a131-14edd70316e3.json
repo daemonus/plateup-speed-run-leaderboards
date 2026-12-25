@@ -1,0 +1,34 @@
+{
+  "id": "5a6b83cf-bf95-491d-a131-14edd70316e3",
+  "persona": "GY",
+  "names": [
+    "GY"
+  ],
+  "runs": 2,
+  "bestRank": 223,
+  "worstRank": 580,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 3760093,
+  "weeksActive": [
+    99,
+    102
+  ],
+  "history": [
+    {
+      "week": 99,
+      "start": "2026-11-30",
+      "rank": 580,
+      "ms": 3760093,
+      "dish": "Sundaes"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 223,
+      "ms": 5389715,
+      "dish": "Pizza"
+    }
+  ]
+}

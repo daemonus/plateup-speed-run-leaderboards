@@ -4,7 +4,7 @@
   "names": [
     "tashagorath"
   ],
-  "runs": 13,
+  "runs": 14,
   "bestRank": 101,
   "worstRank": 508,
   "firstPlaces": 0,
@@ -24,7 +24,8 @@
     94,
     95,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -117,6 +118,13 @@
       "rank": 262,
       "ms": 3894511,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 153,
+      "ms": 3508250,
+      "dish": "Pizza"
     }
   ]
 }

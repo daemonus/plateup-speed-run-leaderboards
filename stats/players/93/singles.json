@@ -2912,32 +2912,6 @@
     ]
   },
   {
-    "id": "93b6f48d-828f-470e-a285-f1880a101651",
-    "persona": "BIGHAIREless",
-    "names": [
-      "BIGHAIREless"
-    ],
-    "runs": 1,
-    "bestRank": 324,
-    "worstRank": 324,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 2601937,
-    "weeksActive": [
-      99
-    ],
-    "history": [
-      {
-        "week": 99,
-        "start": "2026-11-30",
-        "rank": 324,
-        "ms": 2601937,
-        "dish": "Sundaes"
-      }
-    ]
-  },
-  {
     "id": "93b83662-d798-4ba9-a7d6-26ab03afffbb",
     "persona": "\u7A46\u4E03",
     "names": [
@@ -3724,8 +3698,8 @@
       "gabe"
     ],
     "runs": 1,
-    "bestRank": 88,
-    "worstRank": 88,
+    "bestRank": 99,
+    "worstRank": 99,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3737,7 +3711,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 88,
+        "rank": 99,
         "ms": 2994733,
         "dish": "Pizza"
       }

@@ -4,7 +4,7 @@
   "names": [
     "a2beans"
   ],
-  "runs": 13,
+  "runs": 14,
   "bestRank": 83,
   "worstRank": 656,
   "firstPlaces": 0,
@@ -24,7 +24,8 @@
     96,
     98,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -117,6 +118,13 @@
       "rank": 225,
       "ms": 3643884,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 108,
+      "ms": 3065565,
+      "dish": "Pizza"
     }
   ]
 }

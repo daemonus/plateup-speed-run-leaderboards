@@ -4,8 +4,8 @@
   "names": [
     "JoeStar"
   ],
-  "runs": 7,
-  "bestRank": 175,
+  "runs": 8,
+  "bestRank": 94,
   "worstRank": 395,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     -46,
     -33,
     -30,
-    67
+    67,
+    102
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 175,
       "ms": 3101718,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 94,
+      "ms": 2963824,
+      "dish": "Pizza"
     }
   ]
 }
