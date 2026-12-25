@@ -4,7 +4,7 @@
   "names": [
     "Keiruha"
   ],
-  "runs": 135,
+  "runs": 136,
   "bestRank": 10,
   "worstRank": 348,
   "firstPlaces": 0,
@@ -146,7 +146,8 @@
     96,
     97,
     99,
-    100
+    100,
+    102
   ],
   "history": [
     {
@@ -1093,6 +1094,13 @@
       "rank": 81,
       "ms": 2614389,
       "dish": "Burgers"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 47,
+      "ms": 2599218,
+      "dish": "Pizza"
     }
   ]
 }

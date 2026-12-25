@@ -4,7 +4,7 @@
   "names": [
     "\u5679\u5679\u672C\u5679"
   ],
-  "runs": 5,
+  "runs": 6,
   "bestRank": 100,
   "worstRank": 764,
   "firstPlaces": 0,
@@ -16,7 +16,8 @@
     93,
     95,
     96,
-    97
+    97,
+    102
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 100,
       "ms": 3240191,
       "dish": "Fajitas"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 121,
+      "ms": 3130300,
+      "dish": "Pizza"
     }
   ]
 }

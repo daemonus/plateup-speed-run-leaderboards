@@ -4,7 +4,7 @@
   "names": [
     "keiko202"
   ],
-  "runs": 120,
+  "runs": 121,
   "bestRank": 8,
   "worstRank": 477,
   "firstPlaces": 0,
@@ -131,7 +131,8 @@
     93,
     94,
     96,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -973,6 +974,13 @@
       "rank": 44,
       "ms": 2334870,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 87,
+      "ms": 2868525,
+      "dish": "Pizza"
     }
   ]
 }

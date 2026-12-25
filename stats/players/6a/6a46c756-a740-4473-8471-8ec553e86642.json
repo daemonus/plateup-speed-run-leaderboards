@@ -1,10 +1,11 @@
 {
   "id": "6a46c756-a740-4473-8471-8ec553e86642",
-  "persona": "Nzumi",
+  "persona": "kyu",
   "names": [
+    "kyu",
     "Nzumi"
   ],
-  "runs": 3,
+  "runs": 4,
   "bestRank": 45,
   "worstRank": 100,
   "firstPlaces": 0,
@@ -14,7 +15,8 @@
   "weeksActive": [
     31,
     67,
-    68
+    68,
+    102
   ],
   "history": [
     {
@@ -37,6 +39,13 @@
       "rank": 100,
       "ms": 2111650,
       "dish": "Turkey"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 55,
+      "ms": 2628751,
+      "dish": "Pizza"
     }
   ]
 }
