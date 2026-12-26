@@ -4,7 +4,7 @@
   "names": [
     "leseul69"
   ],
-  "runs": 9,
+  "runs": 10,
   "bestRank": 144,
   "worstRank": 872,
   "firstPlaces": 0,
@@ -20,7 +20,8 @@
     97,
     98,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 305,
       "ms": 4350076,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 185,
+      "ms": 3503301,
+      "dish": "Pizza"
     }
   ]
 }

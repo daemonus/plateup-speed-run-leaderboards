@@ -4,7 +4,7 @@
   "names": [
     "TiaNicolio"
   ],
-  "runs": 13,
+  "runs": 14,
   "bestRank": 86,
   "worstRank": 499,
   "firstPlaces": 0,
@@ -24,7 +24,8 @@
     45,
     67,
     68,
-    69
+    69,
+    102
   ],
   "history": [
     {
@@ -117,6 +118,13 @@
       "rank": 110,
       "ms": 3087187,
       "dish": "Burgers"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 189,
+      "ms": 3516360,
+      "dish": "Pizza"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "Yami"
   ],
-  "runs": 10,
+  "runs": 11,
   "bestRank": 199,
   "worstRank": 802,
   "firstPlaces": 0,
@@ -21,7 +21,8 @@
     64,
     83,
     88,
-    89
+    89,
+    102
   ],
   "history": [
     {
@@ -92,6 +93,13 @@
       "start": "2026-09-21",
       "rank": 278,
       "ms": 3895224,
+      "dish": "Pizza"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 242,
+      "ms": 4305327,
       "dish": "Pizza"
     }
   ]

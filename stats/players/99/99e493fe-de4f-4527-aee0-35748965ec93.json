@@ -4,7 +4,7 @@
   "names": [
     "sonder"
   ],
-  "runs": 2,
+  "runs": 3,
   "bestRank": 229,
   "worstRank": 312,
   "firstPlaces": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3671141,
   "weeksActive": [
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 312,
       "ms": 4466433,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 243,
+      "ms": 4312771,
+      "dish": "Pizza"
     }
   ]
 }

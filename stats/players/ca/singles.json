@@ -1196,32 +1196,6 @@
     ]
   },
   {
-    "id": "ca54acce-0ebb-450e-9001-8387c927aebc",
-    "persona": "\u65CB\u8F6C\u7684\u9A6C\u6876",
-    "names": [
-      "\u65CB\u8F6C\u7684\u9A6C\u6876"
-    ],
-    "runs": 1,
-    "bestRank": 934,
-    "worstRank": 934,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 4601805,
-    "weeksActive": [
-      64
-    ],
-    "history": [
-      {
-        "week": 64,
-        "start": "2026-03-30",
-        "rank": 934,
-        "ms": 4601805,
-        "dish": "Sundaes"
-      }
-    ]
-  },
-  {
     "id": "ca5518b4-9ceb-4403-95cc-ce8872cb5469",
     "persona": "Bloom",
     "names": [
@@ -2336,32 +2310,6 @@
         "rank": 515,
         "ms": 4231063,
         "dish": "Fish"
-      }
-    ]
-  },
-  {
-    "id": "caa01c71-175a-49df-82a9-4bb7c737d639",
-    "persona": "Glacrfrog",
-    "names": [
-      "Glacrfrog"
-    ],
-    "runs": 1,
-    "bestRank": 52,
-    "worstRank": 52,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 2949114,
-    "weeksActive": [
-      -50
-    ],
-    "history": [
-      {
-        "week": -50,
-        "start": "2024-01-22",
-        "rank": 52,
-        "ms": 2949114,
-        "dish": "Hot Dogs"
       }
     ]
   },

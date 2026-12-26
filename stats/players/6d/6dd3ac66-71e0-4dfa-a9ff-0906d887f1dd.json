@@ -4,8 +4,8 @@
   "names": [
     "YYLL"
   ],
-  "runs": 3,
-  "bestRank": 234,
+  "runs": 4,
+  "bestRank": 181,
   "worstRank": 416,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     93,
     95,
-    99
+    99,
+    102
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 367,
       "ms": 2747902,
       "dish": "Sundaes"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 181,
+      "ms": 3461056,
+      "dish": "Pizza"
     }
   ]
 }
