@@ -4,7 +4,7 @@
   "names": [
     "HiTomY77"
   ],
-  "runs": 17,
+  "runs": 18,
   "bestRank": 86,
   "worstRank": 294,
   "firstPlaces": 0,
@@ -28,7 +28,8 @@
     26,
     68,
     69,
-    96
+    96,
+    102
   ],
   "history": [
     {
@@ -149,6 +150,13 @@
       "rank": 228,
       "ms": 3284441,
       "dish": "Pies"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 136,
+      "ms": 3205640,
+      "dish": "Pizza"
     }
   ]
 }

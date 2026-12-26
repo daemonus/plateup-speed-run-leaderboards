@@ -4,8 +4,8 @@
   "names": [
     "Nat"
   ],
-  "runs": 4,
-  "bestRank": 230,
+  "runs": 5,
+  "bestRank": 191,
   "worstRank": 430,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     94,
     96,
     97,
-    99
+    99,
+    102
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 379,
       "ms": 2817889,
       "dish": "Sundaes"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 191,
+      "ms": 3754015,
+      "dish": "Pizza"
     }
   ]
 }

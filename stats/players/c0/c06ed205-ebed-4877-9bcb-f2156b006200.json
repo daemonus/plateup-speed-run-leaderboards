@@ -4,7 +4,7 @@
   "names": [
     "Kotoboo"
   ],
-  "runs": 31,
+  "runs": 32,
   "bestRank": 23,
   "worstRank": 293,
   "firstPlaces": 0,
@@ -42,7 +42,8 @@
     93,
     95,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -261,6 +262,13 @@
       "rank": 49,
       "ms": 2374391,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 27,
+      "ms": 2308985,
+      "dish": "Pizza"
     }
   ]
 }

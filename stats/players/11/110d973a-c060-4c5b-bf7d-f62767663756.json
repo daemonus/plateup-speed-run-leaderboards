@@ -4,7 +4,7 @@
   "names": [
     "MsAnne"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 166,
   "worstRank": 820,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     -20,
     16,
     99,
-    100
+    100,
+    102
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 262,
       "ms": 4235754,
       "dish": "Burgers"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 177,
+      "ms": 3596342,
+      "dish": "Pizza"
     }
   ]
 }

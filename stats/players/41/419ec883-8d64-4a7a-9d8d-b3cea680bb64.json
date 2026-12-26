@@ -1,0 +1,34 @@
+{
+  "id": "419ec883-8d64-4a7a-9d8d-b3cea680bb64",
+  "persona": "Wen",
+  "names": [
+    "Wen"
+  ],
+  "runs": 2,
+  "bestRank": 105,
+  "worstRank": 351,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2965561,
+  "weeksActive": [
+    96,
+    102
+  ],
+  "history": [
+    {
+      "week": 96,
+      "start": "2026-11-09",
+      "rank": 351,
+      "ms": 3869721,
+      "dish": "Pies"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 105,
+      "ms": 2965561,
+      "dish": "Pizza"
+    }
+  ]
+}

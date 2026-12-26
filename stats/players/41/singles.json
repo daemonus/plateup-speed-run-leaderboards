@@ -1098,8 +1098,8 @@
       "X_Chris"
     ],
     "runs": 1,
-    "bestRank": 222,
-    "worstRank": 222,
+    "bestRank": 234,
+    "worstRank": 234,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1111,7 +1111,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 222,
+        "rank": 234,
         "ms": 4480060,
         "dish": "Pizza"
       }
@@ -1816,32 +1816,6 @@
         "rank": 382,
         "ms": 2417861,
         "dish": "Fish"
-      }
-    ]
-  },
-  {
-    "id": "419ec883-8d64-4a7a-9d8d-b3cea680bb64",
-    "persona": "Wen",
-    "names": [
-      "Wen"
-    ],
-    "runs": 1,
-    "bestRank": 351,
-    "worstRank": 351,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3869721,
-    "weeksActive": [
-      96
-    ],
-    "history": [
-      {
-        "week": 96,
-        "start": "2026-11-09",
-        "rank": 351,
-        "ms": 3869721,
-        "dish": "Pies"
       }
     ]
   },
