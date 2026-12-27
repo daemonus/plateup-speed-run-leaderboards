@@ -4,7 +4,7 @@
   "names": [
     "Nit.L"
   ],
-  "runs": 24,
+  "runs": 25,
   "bestRank": 38,
   "worstRank": 317,
   "firstPlaces": 0,
@@ -35,7 +35,8 @@
     95,
     96,
     98,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -205,6 +206,13 @@
       "rank": 102,
       "ms": 2787229,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 145,
+      "ms": 3101056,
+      "dish": "Pizza"
     }
   ]
 }

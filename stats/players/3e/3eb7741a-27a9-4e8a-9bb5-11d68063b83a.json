@@ -4,7 +4,7 @@
   "names": [
     "\u66B4\u8E81\u9ED1\u59B9\uFF08\u53CC\u6D4B\u8BF7\uFF0B\u6211\u4E00\u8D77\u73A9\uFF01"
   ],
-  "runs": 26,
+  "runs": 27,
   "bestRank": 36,
   "worstRank": 229,
   "firstPlaces": 0,
@@ -37,7 +37,8 @@
     97,
     98,
     99,
-    100
+    100,
+    102
   ],
   "history": [
     {
@@ -221,6 +222,13 @@
       "rank": 78,
       "ms": 2593572,
       "dish": "Burgers"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 108,
+      "ms": 2867301,
+      "dish": "Pizza"
     }
   ]
 }

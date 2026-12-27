@@ -4,16 +4,17 @@
   "names": [
     "lzh0705"
   ],
-  "runs": 2,
-  "bestRank": 386,
+  "runs": 3,
+  "bestRank": 140,
   "worstRank": 395,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 4451598,
+  "bestMs": 3059292,
   "weeksActive": [
     -2,
-    0
+    0,
+    102
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 395,
       "ms": 4988715,
       "dish": "Stir Fry"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 140,
+      "ms": 3059292,
+      "dish": "Pizza"
     }
   ]
 }

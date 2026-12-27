@@ -4,7 +4,7 @@
   "names": [
     "\u30C4\u30CA\u30DE\u30E8"
   ],
-  "runs": 6,
+  "runs": 7,
   "bestRank": 201,
   "worstRank": 528,
   "firstPlaces": 0,
@@ -17,7 +17,8 @@
     11,
     14,
     15,
-    20
+    20,
+    102
   ],
   "history": [
     {
@@ -61,6 +62,13 @@
       "rank": 331,
       "ms": 2669254,
       "dish": "Turkey"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 264,
+      "ms": 4209804,
+      "dish": "Pizza"
     }
   ]
 }

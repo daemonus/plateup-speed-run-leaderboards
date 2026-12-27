@@ -754,6 +754,32 @@
     ]
   },
   {
+    "id": "b34caf90-031c-4af9-be66-6aeba108834f",
+    "persona": "you-t3321",
+    "names": [
+      "you-t3321"
+    ],
+    "runs": 1,
+    "bestRank": 94,
+    "worstRank": 94,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 2807447,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 94,
+        "ms": 2807447,
+        "dish": "Pizza"
+      }
+    ]
+  },
+  {
     "id": "b34e3d96-e137-4409-a65f-01938a072e62",
     "persona": "cblcz",
     "names": [
@@ -3308,8 +3334,8 @@
       "SokkaBoy"
     ],
     "runs": 1,
-    "bestRank": 78,
-    "worstRank": 78,
+    "bestRank": 80,
+    "worstRank": 80,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -3321,7 +3347,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 78,
+        "rank": 80,
         "ms": 2697607,
         "dish": "Pizza"
       }
