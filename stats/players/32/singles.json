@@ -1722,8 +1722,8 @@
       "when"
     ],
     "runs": 1,
-    "bestRank": 186,
-    "worstRank": 186,
+    "bestRank": 196,
+    "worstRank": 196,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1735,7 +1735,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 186,
+        "rank": 196,
         "ms": 3368919,
         "dish": "Pizza"
       }
@@ -2570,32 +2570,6 @@
         "rank": 311,
         "ms": 3516380,
         "dish": "Breakfast"
-      }
-    ]
-  },
-  {
-    "id": "32ca8481-2d26-405f-b3cb-ee5ed376b22b",
-    "persona": "Ryna1512",
-    "names": [
-      "Ryna1512"
-    ],
-    "runs": 1,
-    "bestRank": 248,
-    "worstRank": 248,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 3782481,
-    "weeksActive": [
-      101
-    ],
-    "history": [
-      {
-        "week": 101,
-        "start": "2026-12-14",
-        "rank": 248,
-        "ms": 3782481,
-        "dish": "Hot Dogs"
       }
     ]
   },

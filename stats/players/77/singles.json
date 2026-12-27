@@ -1332,8 +1332,8 @@
       "\u6211\u83DC\u6211\u4E0D\u96BE\u53D7\u5417"
     ],
     "runs": 1,
-    "bestRank": 178,
-    "worstRank": 178,
+    "bestRank": 188,
+    "worstRank": 188,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1345,7 +1345,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 178,
+        "rank": 188,
         "ms": 3311854,
         "dish": "Pizza"
       }
@@ -2050,32 +2050,6 @@
         "rank": 504,
         "ms": 2106599,
         "dish": "Fish"
-      }
-    ]
-  },
-  {
-    "id": "77940def-1e90-4f4a-820a-9b2f48d73493",
-    "persona": "\u4E91\u6CFD",
-    "names": [
-      "\u4E91\u6CFD"
-    ],
-    "runs": 1,
-    "bestRank": 245,
-    "worstRank": 245,
-    "firstPlaces": 0,
-    "top3": 0,
-    "top10": 0,
-    "bestMs": 5704910,
-    "weeksActive": [
-      91
-    ],
-    "history": [
-      {
-        "week": 91,
-        "start": "2026-10-05",
-        "rank": 245,
-        "ms": 5704910,
-        "dish": "Hot Dogs"
       }
     ]
   },
