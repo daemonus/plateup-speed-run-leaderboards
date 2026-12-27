@@ -4,7 +4,7 @@
   "names": [
     "Jamm"
   ],
-  "runs": 31,
+  "runs": 32,
   "bestRank": 25,
   "worstRank": 400,
   "firstPlaces": 0,
@@ -42,7 +42,8 @@
     89,
     90,
     94,
-    96
+    96,
+    102
   ],
   "history": [
     {
@@ -261,6 +262,13 @@
       "rank": 36,
       "ms": 2005237,
       "dish": "Pies"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 37,
+      "ms": 2355283,
+      "dish": "Pizza"
     }
   ]
 }

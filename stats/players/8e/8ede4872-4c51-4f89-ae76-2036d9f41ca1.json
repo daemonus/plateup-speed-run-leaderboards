@@ -4,16 +4,17 @@
   "names": [
     "SLIWAX"
   ],
-  "runs": 2,
-  "bestRank": 413,
+  "runs": 3,
+  "bestRank": 269,
   "worstRank": 575,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 5064136,
+  "bestMs": 4347745,
   "weeksActive": [
     82,
-    85
+    85,
+    102
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 413,
       "ms": 5064136,
       "dish": "Fish"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 269,
+      "ms": 4347745,
+      "dish": "Pizza"
     }
   ]
 }

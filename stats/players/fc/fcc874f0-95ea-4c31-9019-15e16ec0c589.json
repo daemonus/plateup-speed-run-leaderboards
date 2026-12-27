@@ -4,8 +4,8 @@
   "names": [
     "Stonedeath"
   ],
-  "runs": 3,
-  "bestRank": 78,
+  "runs": 4,
+  "bestRank": 59,
   "worstRank": 106,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     34,
     35,
-    36
+    36,
+    102
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 81,
       "ms": 2156173,
       "dish": "Fish"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 59,
+      "ms": 2583973,
+      "dish": "Pizza"
     }
   ]
 }

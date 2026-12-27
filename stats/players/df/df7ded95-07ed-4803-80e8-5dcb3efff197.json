@@ -1,0 +1,34 @@
+{
+  "id": "df7ded95-07ed-4803-80e8-5dcb3efff197",
+  "persona": "Evie",
+  "names": [
+    "Evie"
+  ],
+  "runs": 2,
+  "bestRank": 52,
+  "worstRank": 56,
+  "firstPlaces": 0,
+  "top3": 0,
+  "top10": 0,
+  "bestMs": 2174379,
+  "weeksActive": [
+    92,
+    102
+  ],
+  "history": [
+    {
+      "week": 92,
+      "start": "2026-10-12",
+      "rank": 56,
+      "ms": 2174379,
+      "dish": "Fish"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 52,
+      "ms": 2517687,
+      "dish": "Pizza"
+    }
+  ]
+}

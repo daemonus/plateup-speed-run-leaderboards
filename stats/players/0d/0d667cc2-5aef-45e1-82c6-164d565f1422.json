@@ -4,7 +4,7 @@
   "names": [
     "Batman the Rock"
   ],
-  "runs": 32,
+  "runs": 33,
   "bestRank": 8,
   "worstRank": 479,
   "firstPlaces": 0,
@@ -43,7 +43,8 @@
     96,
     99,
     100,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -269,6 +270,13 @@
       "rank": 22,
       "ms": 1919348,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 38,
+      "ms": 2392665,
+      "dish": "Pizza"
     }
   ]
 }

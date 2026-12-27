@@ -1644,8 +1644,8 @@
       "Friend #4 (Gwen)"
     ],
     "runs": 1,
-    "bestRank": 209,
-    "worstRank": 209,
+    "bestRank": 226,
+    "worstRank": 226,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1657,7 +1657,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 209,
+        "rank": 226,
         "ms": 3784125,
         "dish": "Pizza"
       }
@@ -1790,6 +1790,32 @@
         "rank": 441,
         "ms": 6548877,
         "dish": "Breakfast"
+      }
+    ]
+  },
+  {
+    "id": "9476ab8e-049f-4522-a5d5-6cc6c9178cec",
+    "persona": "1SX",
+    "names": [
+      "1SX"
+    ],
+    "runs": 1,
+    "bestRank": 250,
+    "worstRank": 250,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4077209,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 250,
+        "ms": 4077209,
+        "dish": "Pizza"
       }
     ]
   },

@@ -4,7 +4,7 @@
   "names": [
     "Birdie2813"
   ],
-  "runs": 27,
+  "runs": 28,
   "bestRank": 61,
   "worstRank": 289,
   "firstPlaces": 0,
@@ -38,7 +38,8 @@
     63,
     64,
     71,
-    95
+    95,
+    102
   ],
   "history": [
     {
@@ -229,6 +230,13 @@
       "rank": 70,
       "ms": 2662848,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 169,
+      "ms": 3309137,
+      "dish": "Pizza"
     }
   ]
 }

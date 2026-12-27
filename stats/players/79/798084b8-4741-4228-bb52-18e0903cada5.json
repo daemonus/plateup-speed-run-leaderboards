@@ -4,7 +4,7 @@
   "names": [
     "shannon.stone4418"
   ],
-  "runs": 48,
+  "runs": 49,
   "bestRank": 48,
   "worstRank": 512,
   "firstPlaces": 0,
@@ -59,7 +59,8 @@
     97,
     98,
     99,
-    101
+    101,
+    102
   ],
   "history": [
     {
@@ -397,6 +398,13 @@
       "rank": 213,
       "ms": 3491326,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 102,
+      "start": "2026-12-21",
+      "rank": 237,
+      "ms": 3894390,
+      "dish": "Pizza"
     }
   ]
 }

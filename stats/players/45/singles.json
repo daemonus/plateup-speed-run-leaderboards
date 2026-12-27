@@ -1436,8 +1436,8 @@
       "kimu2830"
     ],
     "runs": 1,
-    "bestRank": 171,
-    "worstRank": 171,
+    "bestRank": 182,
+    "worstRank": 182,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1449,7 +1449,7 @@
       {
         "week": 102,
         "start": "2026-12-21",
-        "rank": 171,
+        "rank": 182,
         "ms": 3382597,
         "dish": "Pizza"
       }
@@ -3272,6 +3272,32 @@
         "rank": 598,
         "ms": 2179532,
         "dish": "Fish"
+      }
+    ]
+  },
+  {
+    "id": "45ff3dcb-5666-4807-a8d4-3d0496843eef",
+    "persona": "Lumberfoot",
+    "names": [
+      "Lumberfoot"
+    ],
+    "runs": 1,
+    "bestRank": 261,
+    "worstRank": 261,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4303292,
+    "weeksActive": [
+      102
+    ],
+    "history": [
+      {
+        "week": 102,
+        "start": "2026-12-21",
+        "rank": 261,
+        "ms": 4303292,
+        "dish": "Pizza"
       }
     ]
   }
