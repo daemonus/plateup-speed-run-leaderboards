@@ -4,12 +4,12 @@
   "names": [
     "spuff"
   ],
-  "runs": 40,
+  "runs": 41,
   "bestRank": 1,
   "worstRank": 214,
-  "firstPlaces": 3,
-  "top3": 23,
-  "top10": 30,
+  "firstPlaces": 4,
+  "top3": 24,
+  "top10": 31,
   "bestMs": 471310,
   "weeksActive": [
     -94,
@@ -51,7 +51,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -333,6 +334,13 @@
       "rank": 2,
       "ms": 1102850,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 1,
+      "ms": 1476631,
+      "dish": "Salad"
     }
   ]
 }

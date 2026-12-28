@@ -4,12 +4,12 @@
   "names": [
     "Feudal Lard"
   ],
-  "runs": 94,
-  "bestRank": 32,
+  "runs": 95,
+  "bestRank": 5,
   "worstRank": 357,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1415999,
   "weeksActive": [
     -5,
@@ -105,7 +105,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -765,6 +766,13 @@
       "rank": 35,
       "ms": 2328465,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 5,
+      "ms": 2461445,
+      "dish": "Salad"
     }
   ]
 }

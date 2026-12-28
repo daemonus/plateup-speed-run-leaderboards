@@ -4,12 +4,12 @@
   "names": [
     "mmmmmmmhmm"
   ],
-  "runs": 57,
-  "bestRank": 4,
+  "runs": 58,
+  "bestRank": 3,
   "worstRank": 77,
   "firstPlaces": 0,
-  "top3": 0,
-  "top10": 12,
+  "top3": 1,
+  "top10": 13,
   "bestMs": 1087672,
   "weeksActive": [
     10,
@@ -68,7 +68,8 @@
     97,
     98,
     99,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -469,6 +470,13 @@
       "rank": 24,
       "ms": 2139389,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 3,
+      "ms": 2124170,
+      "dish": "Salad"
     }
   ]
 }

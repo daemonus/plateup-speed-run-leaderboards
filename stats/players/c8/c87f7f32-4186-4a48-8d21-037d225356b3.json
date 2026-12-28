@@ -4,16 +4,17 @@
   "names": [
     "ChislevCora"
   ],
-  "runs": 2,
-  "bestRank": 46,
+  "runs": 3,
+  "bestRank": 8,
   "worstRank": 79,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 2348251,
   "weeksActive": [
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 79,
       "ms": 2690093,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 8,
+      "ms": 3077411,
+      "dish": "Salad"
     }
   ]
 }

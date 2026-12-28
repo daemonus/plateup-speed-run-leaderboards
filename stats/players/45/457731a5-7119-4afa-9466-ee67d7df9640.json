@@ -4,7 +4,7 @@
   "names": [
     "Starsayr"
   ],
-  "runs": 31,
+  "runs": 32,
   "bestRank": 11,
   "worstRank": 385,
   "firstPlaces": 0,
@@ -42,7 +42,8 @@
     96,
     99,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -261,6 +262,13 @@
       "rank": 185,
       "ms": 3303568,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 12,
+      "ms": 3290906,
+      "dish": "Salad"
     }
   ]
 }

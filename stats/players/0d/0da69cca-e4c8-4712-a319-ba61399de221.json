@@ -4,12 +4,12 @@
   "names": [
     "OakHardwood"
   ],
-  "runs": 11,
-  "bestRank": 62,
+  "runs": 12,
+  "bestRank": 7,
   "worstRank": 165,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1438971,
   "weeksActive": [
     91,
@@ -22,7 +22,8 @@
     98,
     99,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 113,
       "ms": 2867167,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 7,
+      "ms": 2985526,
+      "dish": "Salad"
     }
   ]
 }

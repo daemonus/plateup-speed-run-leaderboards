@@ -4,12 +4,12 @@
   "names": [
     "BaddieBulldog"
   ],
-  "runs": 47,
-  "bestRank": 19,
+  "runs": 48,
+  "bestRank": 4,
   "worstRank": 1413,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 0,
+  "top10": 1,
   "bestMs": 1024241,
   "weeksActive": [
     -94,
@@ -58,7 +58,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -389,6 +390,13 @@
       "rank": 19,
       "ms": 2002966,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 4,
+      "ms": 2378269,
+      "dish": "Salad"
     }
   ]
 }
