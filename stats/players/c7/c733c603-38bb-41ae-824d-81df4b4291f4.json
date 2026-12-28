@@ -4,7 +4,7 @@
   "names": [
     "kousaka_rico"
   ],
-  "runs": 135,
+  "runs": 136,
   "bestRank": 14,
   "worstRank": 353,
   "firstPlaces": 0,
@@ -146,7 +146,8 @@
     93,
     94,
     97,
-    98
+    98,
+    103
   ],
   "history": [
     {
@@ -1093,6 +1094,13 @@
       "rank": 77,
       "ms": 2565657,
       "dish": "Burgers"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 23,
+      "ms": 3357360,
+      "dish": "Salad"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "\u65E9\u7761\u65E9\u8D77\u5C0F\u5929\u624D"
   ],
-  "runs": 5,
-  "bestRank": 277,
+  "runs": 6,
+  "bestRank": 41,
   "worstRank": 503,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     96,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 277,
       "ms": 4092739,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 41,
+      "ms": 4694167,
+      "dish": "Salad"
     }
   ]
 }

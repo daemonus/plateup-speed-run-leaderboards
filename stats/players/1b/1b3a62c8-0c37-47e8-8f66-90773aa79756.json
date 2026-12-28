@@ -4,8 +4,8 @@
   "names": [
     "Az_TsuYu"
   ],
-  "runs": 4,
-  "bestRank": 79,
+  "runs": 5,
+  "bestRank": 38,
   "worstRank": 187,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 178,
       "ms": 3273771,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 38,
+      "ms": 4404499,
+      "dish": "Salad"
     }
   ]
 }

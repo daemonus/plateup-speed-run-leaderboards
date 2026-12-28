@@ -4,8 +4,8 @@
   "names": [
     "Dunno"
   ],
-  "runs": 3,
-  "bestRank": 69,
+  "runs": 4,
+  "bestRank": 29,
   "worstRank": 140,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     96,
     97,
-    100
+    100,
+    103
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 132,
       "ms": 2985896,
       "dish": "Burgers"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 29,
+      "ms": 3790271,
+      "dish": "Salad"
     }
   ]
 }

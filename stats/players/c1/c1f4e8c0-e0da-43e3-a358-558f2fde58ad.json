@@ -4,8 +4,8 @@
   "names": [
     "alexius.j.sullivan"
   ],
-  "runs": 4,
-  "bestRank": 66,
+  "runs": 5,
+  "bestRank": 24,
   "worstRank": 164,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     98,
     99,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 164,
       "ms": 3255941,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 24,
+      "ms": 3367866,
+      "dish": "Salad"
     }
   ]
 }

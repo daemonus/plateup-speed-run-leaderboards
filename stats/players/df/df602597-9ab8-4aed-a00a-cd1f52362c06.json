@@ -4,8 +4,8 @@
   "names": [
     "shin"
   ],
-  "runs": 5,
-  "bestRank": 130,
+  "runs": 6,
+  "bestRank": 33,
   "worstRank": 291,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     42,
     44,
     50,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 257,
       "ms": 3874672,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 33,
+      "ms": 4000614,
+      "dish": "Salad"
     }
   ]
 }

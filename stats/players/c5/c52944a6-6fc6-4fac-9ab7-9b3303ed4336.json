@@ -4,8 +4,8 @@
   "names": [
     "beastofsouls"
   ],
-  "runs": 18,
-  "bestRank": 67,
+  "runs": 19,
+  "bestRank": 22,
   "worstRank": 315,
   "firstPlaces": 0,
   "top3": 0,
@@ -29,7 +29,8 @@
     87,
     96,
     97,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -157,6 +158,13 @@
       "rank": 151,
       "ms": 3112302,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 22,
+      "ms": 3340508,
+      "dish": "Salad"
     }
   ]
 }

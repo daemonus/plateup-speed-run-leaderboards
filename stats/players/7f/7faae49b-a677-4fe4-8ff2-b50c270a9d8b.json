@@ -4,8 +4,8 @@
   "names": [
     "\uD734\uC9C0"
   ],
-  "runs": 2,
-  "bestRank": 51,
+  "runs": 3,
+  "bestRank": 34,
   "worstRank": 114,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 1252518,
   "weeksActive": [
     84,
-    85
+    85,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 114,
       "ms": 2474361,
       "dish": "Fish"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 34,
+      "ms": 4019432,
+      "dish": "Salad"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "jenny.summersgill"
   ],
-  "runs": 12,
-  "bestRank": 27,
+  "runs": 13,
+  "bestRank": 13,
   "worstRank": 139,
   "firstPlaces": 0,
   "top3": 0,
@@ -23,7 +23,8 @@
     58,
     73,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -109,6 +110,13 @@
       "rank": 27,
       "ms": 2056170,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 13,
+      "ms": 2875476,
+      "dish": "Salad"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "Tintin"
   ],
-  "runs": 5,
-  "bestRank": 65,
+  "runs": 6,
+  "bestRank": 27,
   "worstRank": 535,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     -63,
     -62,
     -12,
-    65
+    65,
+    103
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 65,
       "ms": 2469686,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 27,
+      "ms": 3603705,
+      "dish": "Salad"
     }
   ]
 }

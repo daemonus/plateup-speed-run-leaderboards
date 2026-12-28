@@ -4,8 +4,8 @@
   "names": [
     "Jennyyyggg"
   ],
-  "runs": 2,
-  "bestRank": 292,
+  "runs": 3,
+  "bestRank": 47,
   "worstRank": 645,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 4267810,
   "weeksActive": [
     99,
-    100
+    100,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 292,
       "ms": 6131012,
       "dish": "Burgers"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 47,
+      "ms": 6338423,
+      "dish": "Salad"
     }
   ]
 }
