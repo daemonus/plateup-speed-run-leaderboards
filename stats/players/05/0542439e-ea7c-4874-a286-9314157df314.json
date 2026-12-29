@@ -4,12 +4,12 @@
   "names": [
     "omn9310"
   ],
-  "runs": 57,
+  "runs": 58,
   "bestRank": 2,
   "worstRank": 193,
   "firstPlaces": 0,
   "top3": 1,
-  "top10": 9,
+  "top10": 10,
   "bestMs": 1383313,
   "weeksActive": [
     -72,
@@ -68,7 +68,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -469,6 +470,13 @@
       "rank": 42,
       "ms": 2435869,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 5,
+      "ms": 2009633,
+      "dish": "Salad"
     }
   ]
 }

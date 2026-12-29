@@ -4,7 +4,7 @@
   "names": [
     "kurosatochi"
   ],
-  "runs": 22,
+  "runs": 23,
   "bestRank": 21,
   "worstRank": 103,
   "firstPlaces": 0,
@@ -33,7 +33,8 @@
     98,
     99,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -189,6 +190,13 @@
       "rank": 31,
       "ms": 2117534,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 22,
+      "ms": 2775297,
+      "dish": "Salad"
     }
   ]
 }

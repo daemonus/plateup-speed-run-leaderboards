@@ -4,7 +4,7 @@
   "names": [
     "\u0022saber\u0022 tooth duck"
   ],
-  "runs": 159,
+  "runs": 160,
   "bestRank": 3,
   "worstRank": 348,
   "firstPlaces": 0,
@@ -170,7 +170,8 @@
     84,
     85,
     87,
-    89
+    89,
+    103
   ],
   "history": [
     {
@@ -1285,6 +1286,13 @@
       "rank": 18,
       "ms": 1836944,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 11,
+      "ms": 2355909,
+      "dish": "Salad"
     }
   ]
 }

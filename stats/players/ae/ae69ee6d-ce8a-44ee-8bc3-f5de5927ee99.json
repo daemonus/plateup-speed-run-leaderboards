@@ -4,8 +4,8 @@
   "names": [
     "lauren20062001"
   ],
-  "runs": 10,
-  "bestRank": 86,
+  "runs": 11,
+  "bestRank": 46,
   "worstRank": 551,
   "firstPlaces": 0,
   "top3": 0,
@@ -21,7 +21,8 @@
     56,
     59,
     60,
-    61
+    61,
+    103
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 127,
       "ms": 2778191,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 46,
+      "ms": 3360852,
+      "dish": "Salad"
     }
   ]
 }

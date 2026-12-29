@@ -4,8 +4,8 @@
   "names": [
     "buzz92708"
   ],
-  "runs": 4,
-  "bestRank": 216,
+  "runs": 5,
+  "bestRank": 88,
   "worstRank": 276,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 238,
       "ms": 3713051,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 88,
+      "ms": 4813570,
+      "dish": "Salad"
     }
   ]
 }

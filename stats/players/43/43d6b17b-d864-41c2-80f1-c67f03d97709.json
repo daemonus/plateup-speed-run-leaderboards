@@ -4,7 +4,7 @@
   "names": [
     "Two All Beef Patties"
   ],
-  "runs": 43,
+  "runs": 44,
   "bestRank": 31,
   "worstRank": 258,
   "firstPlaces": 0,
@@ -54,7 +54,8 @@
     96,
     98,
     99,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -357,6 +358,13 @@
       "rank": 134,
       "ms": 3017862,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 70,
+      "ms": 4032556,
+      "dish": "Salad"
     }
   ]
 }

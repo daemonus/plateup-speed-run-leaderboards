@@ -4,8 +4,8 @@
   "names": [
     "itsjas"
   ],
-  "runs": 11,
-  "bestRank": 113,
+  "runs": 12,
+  "bestRank": 49,
   "worstRank": 497,
   "firstPlaces": 0,
   "top3": 0,
@@ -22,7 +22,8 @@
     -3,
     -2,
     18,
-    25
+    25,
+    103
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 153,
       "ms": 4518655,
       "dish": "Stir Fry"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 49,
+      "ms": 3442917,
+      "dish": "Salad"
     }
   ]
 }

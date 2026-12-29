@@ -4,8 +4,8 @@
   "names": [
     "beth_web04"
   ],
-  "runs": 93,
-  "bestRank": 38,
+  "runs": 94,
+  "bestRank": 25,
   "worstRank": 1170,
   "firstPlaces": 0,
   "top3": 0,
@@ -104,7 +104,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -757,6 +758,13 @@
       "rank": 90,
       "ms": 2759966,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 25,
+      "ms": 2964421,
+      "dish": "Salad"
     }
   ]
 }

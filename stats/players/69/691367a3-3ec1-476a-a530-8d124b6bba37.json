@@ -4,7 +4,7 @@
   "names": [
     "stebe"
   ],
-  "runs": 20,
+  "runs": 21,
   "bestRank": 33,
   "worstRank": 159,
   "firstPlaces": 0,
@@ -31,7 +31,8 @@
     98,
     99,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -173,6 +174,13 @@
       "rank": 98,
       "ms": 2765553,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 43,
+      "ms": 3316868,
+      "dish": "Salad"
     }
   ]
 }

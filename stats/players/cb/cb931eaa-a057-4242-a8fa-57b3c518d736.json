@@ -4,8 +4,8 @@
   "names": [
     "Likepotato"
   ],
-  "runs": 26,
-  "bestRank": 60,
+  "runs": 27,
+  "bestRank": 31,
   "worstRank": 364,
   "firstPlaces": 0,
   "top3": 0,
@@ -37,7 +37,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -221,6 +222,13 @@
       "rank": 230,
       "ms": 3628327,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 31,
+      "ms": 3087302,
+      "dish": "Salad"
     }
   ]
 }

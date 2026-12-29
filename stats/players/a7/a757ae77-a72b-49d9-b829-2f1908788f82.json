@@ -4,7 +4,7 @@
   "names": [
     "goloap"
   ],
-  "runs": 15,
+  "runs": 16,
   "bestRank": 41,
   "worstRank": 176,
   "firstPlaces": 0,
@@ -26,7 +26,8 @@
     67,
     68,
     69,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -133,6 +134,13 @@
       "rank": 114,
       "ms": 2907455,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 65,
+      "ms": 3974580,
+      "dish": "Salad"
     }
   ]
 }

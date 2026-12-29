@@ -4,12 +4,12 @@
   "names": [
     "ducttapegirl369"
   ],
-  "runs": 103,
+  "runs": 104,
   "bestRank": 1,
   "worstRank": 768,
   "firstPlaces": 1,
   "top3": 4,
-  "top10": 21,
+  "top10": 22,
   "bestMs": 871025,
   "weeksActive": [
     -94,
@@ -114,7 +114,8 @@
     98,
     99,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -837,6 +838,13 @@
       "rank": 25,
       "ms": 1953334,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 8,
+      "ms": 2217935,
+      "dish": "Salad"
     }
   ]
 }

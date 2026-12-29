@@ -4,8 +4,8 @@
   "names": [
     "Kittea"
   ],
-  "runs": 89,
-  "bestRank": 49,
+  "runs": 90,
+  "bestRank": 41,
   "worstRank": 366,
   "firstPlaces": 0,
   "top3": 0,
@@ -100,7 +100,8 @@
     96,
     99,
     100,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -725,6 +726,13 @@
       "rank": 134,
       "ms": 3011166,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 41,
+      "ms": 3284606,
+      "dish": "Salad"
     }
   ]
 }

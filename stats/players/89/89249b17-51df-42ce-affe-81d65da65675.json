@@ -4,7 +4,7 @@
   "names": [
     "creakalicious"
   ],
-  "runs": 9,
+  "runs": 10,
   "bestRank": 86,
   "worstRank": 456,
   "firstPlaces": 0,
@@ -20,7 +20,8 @@
     91,
     92,
     94,
-    95
+    95,
+    103
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 444,
       "ms": 6515196,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 104,
+      "ms": 17376396,
+      "dish": "Salad"
     }
   ]
 }

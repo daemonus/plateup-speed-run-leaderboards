@@ -4,8 +4,8 @@
   "names": [
     "MomoWiggles"
   ],
-  "runs": 7,
-  "bestRank": 226,
+  "runs": 8,
+  "bestRank": 76,
   "worstRank": 829,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     70,
     71,
     72,
-    75
+    75,
+    103
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 286,
       "ms": 4264728,
       "dish": "Pies"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 76,
+      "ms": 4289674,
+      "dish": "Salad"
     }
   ]
 }

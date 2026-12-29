@@ -4,12 +4,12 @@
   "names": [
     "Quail Checkers"
   ],
-  "runs": 94,
+  "runs": 95,
   "bestRank": 2,
   "worstRank": 374,
   "firstPlaces": 0,
   "top3": 17,
-  "top10": 50,
+  "top10": 51,
   "bestMs": 1000232,
   "weeksActive": [
     -94,
@@ -105,7 +105,8 @@
     32,
     83,
     84,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -765,6 +766,13 @@
       "rank": 22,
       "ms": 2121324,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 7,
+      "ms": 2177759,
+      "dish": "Salad"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "names": [
     "Selene_Russell"
   ],
-  "runs": 73,
+  "runs": 74,
   "bestRank": 2,
   "worstRank": 239,
   "firstPlaces": 0,
@@ -84,7 +84,8 @@
     95,
     97,
     98,
-    99
+    99,
+    103
   ],
   "history": [
     {
@@ -597,6 +598,13 @@
       "rank": 10,
       "ms": 810011,
       "dish": "Sundaes"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 33,
+      "ms": 3169597,
+      "dish": "Salad"
     }
   ]
 }

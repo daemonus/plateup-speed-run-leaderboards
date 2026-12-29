@@ -4,8 +4,8 @@
   "names": [
     "JaeStorme"
   ],
-  "runs": 2,
-  "bestRank": 223,
+  "runs": 3,
+  "bestRank": 79,
   "worstRank": 284,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3269125,
   "weeksActive": [
     96,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 284,
       "ms": 4213219,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 79,
+      "ms": 4486476,
+      "dish": "Salad"
     }
   ]
 }

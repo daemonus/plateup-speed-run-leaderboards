@@ -4,8 +4,8 @@
   "names": [
     "qeddar"
   ],
-  "runs": 9,
-  "bestRank": 309,
+  "runs": 10,
+  "bestRank": 94,
   "worstRank": 632,
   "firstPlaces": 0,
   "top3": 0,
@@ -20,7 +20,8 @@
     86,
     95,
     99,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -85,6 +86,13 @@
       "rank": 335,
       "ms": 5170700,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 94,
+      "ms": 5412330,
+      "dish": "Salad"
     }
   ]
 }

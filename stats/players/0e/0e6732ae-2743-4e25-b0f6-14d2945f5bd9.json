@@ -4,8 +4,8 @@
   "names": [
     "\u4E34\u610F"
   ],
-  "runs": 11,
-  "bestRank": 155,
+  "runs": 12,
+  "bestRank": 72,
   "worstRank": 382,
   "firstPlaces": 0,
   "top3": 0,
@@ -22,7 +22,8 @@
     12,
     16,
     57,
-    58
+    58,
+    103
   ],
   "history": [
     {
@@ -101,6 +102,13 @@
       "rank": 382,
       "ms": 3502652,
       "dish": "Turkey"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 72,
+      "ms": 4100131,
+      "dish": "Salad"
     }
   ]
 }
