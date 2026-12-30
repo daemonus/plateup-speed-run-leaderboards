@@ -4,8 +4,8 @@
   "names": [
     "frk_nico"
   ],
-  "runs": 5,
-  "bestRank": 405,
+  "runs": 6,
+  "bestRank": 109,
   "worstRank": 529,
   "firstPlaces": 0,
   "top3": 0,
@@ -16,7 +16,8 @@
     -5,
     -4,
     -3,
-    -2
+    -2,
+    103
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 419,
       "ms": 5127792,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 109,
+      "ms": 5185340,
+      "dish": "Salad"
     }
   ]
 }

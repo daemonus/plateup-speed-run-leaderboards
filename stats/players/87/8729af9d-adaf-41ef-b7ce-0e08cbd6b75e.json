@@ -4,12 +4,12 @@
   "names": [
     "adamdrinkslots"
   ],
-  "runs": 169,
+  "runs": 170,
   "bestRank": 5,
   "worstRank": 1068,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 7,
+  "top10": 8,
   "bestMs": 1205768,
   "weeksActive": [
     -94,
@@ -180,7 +180,8 @@
     97,
     98,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -1365,6 +1366,13 @@
       "rank": 21,
       "ms": 1901333,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 10,
+      "ms": 2246691,
+      "dish": "Salad"
     }
   ]
 }

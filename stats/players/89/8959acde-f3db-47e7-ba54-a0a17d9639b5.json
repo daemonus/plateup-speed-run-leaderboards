@@ -4,8 +4,8 @@
   "names": [
     "Beka"
   ],
-  "runs": 2,
-  "bestRank": 205,
+  "runs": 3,
+  "bestRank": 65,
   "worstRank": 361,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3437650,
   "weeksActive": [
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 205,
       "ms": 3437650,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 65,
+      "ms": 3676732,
+      "dish": "Salad"
     }
   ]
 }

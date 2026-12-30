@@ -4,8 +4,8 @@
   "names": [
     "Ajko"
   ],
-  "runs": 7,
-  "bestRank": 275,
+  "runs": 8,
+  "bestRank": 89,
   "worstRank": 1646,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     -89,
     -88,
     -87,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 275,
       "ms": 4003310,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 89,
+      "ms": 4274806,
+      "dish": "Salad"
     }
   ]
 }

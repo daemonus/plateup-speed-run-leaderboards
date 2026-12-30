@@ -4,8 +4,8 @@
   "names": [
     "syg14"
   ],
-  "runs": 27,
-  "bestRank": 69,
+  "runs": 28,
+  "bestRank": 36,
   "worstRank": 523,
   "firstPlaces": 0,
   "top3": 0,
@@ -38,7 +38,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -229,6 +230,13 @@
       "rank": 69,
       "ms": 2615389,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 36,
+      "ms": 3080563,
+      "dish": "Salad"
     }
   ]
 }

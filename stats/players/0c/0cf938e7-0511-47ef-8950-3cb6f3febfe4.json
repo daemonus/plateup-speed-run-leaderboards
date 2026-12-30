@@ -4,7 +4,7 @@
   "names": [
     "kumako_bear"
   ],
-  "runs": 7,
+  "runs": 8,
   "bestRank": 41,
   "worstRank": 441,
   "firstPlaces": 0,
@@ -18,7 +18,8 @@
     96,
     97,
     98,
-    100
+    100,
+    103
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 70,
       "ms": 2551224,
       "dish": "Burgers"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 51,
+      "ms": 3314632,
+      "dish": "Salad"
     }
   ]
 }
