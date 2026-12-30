@@ -4,7 +4,7 @@
   "names": [
     "pinsir22"
   ],
-  "runs": 34,
+  "runs": 35,
   "bestRank": 53,
   "worstRank": 870,
   "firstPlaces": 0,
@@ -45,7 +45,8 @@
     90,
     91,
     92,
-    94
+    94,
+    103
   ],
   "history": [
     {
@@ -285,6 +286,13 @@
       "rank": 53,
       "ms": 2301357,
       "dish": "Fajitas"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 67,
+      "ms": 3481447,
+      "dish": "Salad"
     }
   ]
 }

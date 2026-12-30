@@ -4,8 +4,8 @@
   "names": [
     "\u5149"
   ],
-  "runs": 68,
-  "bestRank": 120,
+  "runs": 69,
+  "bestRank": 72,
   "worstRank": 556,
   "firstPlaces": 0,
   "top3": 0,
@@ -79,7 +79,8 @@
     94,
     96,
     97,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -557,6 +558,13 @@
       "rank": 163,
       "ms": 3255254,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 72,
+      "ms": 3669738,
+      "dish": "Salad"
     }
   ]
 }

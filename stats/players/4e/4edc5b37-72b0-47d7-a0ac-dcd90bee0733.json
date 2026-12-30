@@ -4,8 +4,8 @@
   "names": [
     "NOT A GOOSE"
   ],
-  "runs": 10,
-  "bestRank": 50,
+  "runs": 11,
+  "bestRank": 31,
   "worstRank": 127,
   "firstPlaces": 0,
   "top3": 0,
@@ -21,7 +21,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 50,
       "ms": 2495486,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 31,
+      "ms": 2881547,
+      "dish": "Salad"
     }
   ]
 }

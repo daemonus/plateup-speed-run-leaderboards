@@ -4,7 +4,7 @@
   "names": [
     "Jimbos Monkey"
   ],
-  "runs": 192,
+  "runs": 193,
   "bestRank": 10,
   "worstRank": 1205,
   "firstPlaces": 0,
@@ -203,7 +203,8 @@
     98,
     99,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -1549,6 +1550,13 @@
       "rank": 36,
       "ms": 2348387,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 28,
+      "ms": 2807574,
+      "dish": "Salad"
     }
   ]
 }
