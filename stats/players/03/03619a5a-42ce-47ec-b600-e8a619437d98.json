@@ -4,7 +4,7 @@
   "names": [
     "yadushige"
   ],
-  "runs": 59,
+  "runs": 60,
   "bestRank": 88,
   "worstRank": 707,
   "firstPlaces": 0,
@@ -70,7 +70,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -485,6 +486,13 @@
       "rank": 227,
       "ms": 3601614,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 127,
+      "ms": 4785705,
+      "dish": "Salad"
     }
   ]
 }

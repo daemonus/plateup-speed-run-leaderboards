@@ -4,16 +4,17 @@
   "names": [
     "Birdo"
   ],
-  "runs": 2,
-  "bestRank": 255,
+  "runs": 3,
+  "bestRank": 78,
   "worstRank": 338,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3814442,
+  "bestMs": 3742120,
   "weeksActive": [
     95,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 255,
       "ms": 3814442,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 78,
+      "ms": 3742120,
+      "dish": "Salad"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "moontyink"
   ],
-  "runs": 2,
-  "bestRank": 169,
+  "runs": 3,
+  "bestRank": 116,
   "worstRank": 462,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3167551,
   "weeksActive": [
     97,
-    99
+    99,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 462,
       "ms": 3167551,
       "dish": "Sundaes"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 116,
+      "ms": 4447157,
+      "dish": "Salad"
     }
   ]
 }
