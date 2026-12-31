@@ -4,12 +4,12 @@
   "names": [
     "Majestic Sea Flap Flap"
   ],
-  "runs": 117,
+  "runs": 118,
   "bestRank": 5,
   "worstRank": 221,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 5,
+  "top10": 6,
   "bestMs": 1407750,
   "weeksActive": [
     -45,
@@ -128,7 +128,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -949,6 +950,13 @@
       "rank": 21,
       "ms": 2110734,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 7,
+      "ms": 1928072,
+      "dish": "Salad"
     }
   ]
 }

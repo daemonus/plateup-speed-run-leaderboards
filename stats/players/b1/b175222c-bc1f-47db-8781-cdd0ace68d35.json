@@ -4,7 +4,7 @@
   "names": [
     "DJCarysmatic"
   ],
-  "runs": 14,
+  "runs": 15,
   "bestRank": 9,
   "worstRank": 144,
   "firstPlaces": 0,
@@ -25,7 +25,8 @@
     95,
     96,
     97,
-    99
+    99,
+    103
   ],
   "history": [
     {
@@ -125,6 +126,13 @@
       "rank": 18,
       "ms": 936852,
       "dish": "Sundaes"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 19,
+      "ms": 2497232,
+      "dish": "Salad"
     }
   ]
 }

@@ -4,8 +4,8 @@
   "names": [
     "Elvirius"
   ],
-  "runs": 3,
-  "bestRank": 227,
+  "runs": 4,
+  "bestRank": 158,
   "worstRank": 606,
   "firstPlaces": 0,
   "top3": 0,
@@ -14,7 +14,8 @@
   "weeksActive": [
     79,
     93,
-    99
+    99,
+    103
   ],
   "history": [
     {
@@ -37,6 +38,13 @@
       "rank": 606,
       "ms": 3922661,
       "dish": "Sundaes"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 158,
+      "ms": 6243508,
+      "dish": "Salad"
     }
   ]
 }
