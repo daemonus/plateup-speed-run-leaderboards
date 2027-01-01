@@ -4,12 +4,12 @@
   "names": [
     "d5shen"
   ],
-  "runs": 51,
+  "runs": 52,
   "bestRank": 4,
   "worstRank": 405,
   "firstPlaces": 0,
   "top3": 0,
-  "top10": 10,
+  "top10": 11,
   "bestMs": 964240,
   "weeksActive": [
     -56,
@@ -62,7 +62,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -421,6 +422,13 @@
       "rank": 7,
       "ms": 1599456,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 8,
+      "ms": 2044154,
+      "dish": "Salad"
     }
   ]
 }

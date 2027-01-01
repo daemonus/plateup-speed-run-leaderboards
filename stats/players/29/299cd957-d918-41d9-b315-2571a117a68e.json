@@ -4,8 +4,8 @@
   "names": [
     "wtesteburger"
   ],
-  "runs": 10,
-  "bestRank": 176,
+  "runs": 11,
+  "bestRank": 95,
   "worstRank": 2407,
   "firstPlaces": 0,
   "top3": 0,
@@ -21,7 +21,8 @@
     -80,
     -79,
     51,
-    94
+    94,
+    103
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 472,
       "ms": 9122099,
       "dish": "Fajitas"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 95,
+      "ms": 3794871,
+      "dish": "Salad"
     }
   ]
 }

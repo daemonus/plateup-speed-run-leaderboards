@@ -4,8 +4,8 @@
   "names": [
     "ramee"
   ],
-  "runs": 7,
-  "bestRank": 226,
+  "runs": 8,
+  "bestRank": 129,
   "worstRank": 555,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     85,
     86,
     89,
-    96
+    96,
+    103
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 311,
       "ms": 3669685,
       "dish": "Pies"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 129,
+      "ms": 4339803,
+      "dish": "Salad"
     }
   ]
 }

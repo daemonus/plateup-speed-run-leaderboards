@@ -4,16 +4,17 @@
   "names": [
     "aszxqwaszxqw19"
   ],
-  "runs": 2,
-  "bestRank": 122,
+  "runs": 3,
+  "bestRank": 33,
   "worstRank": 255,
   "firstPlaces": 0,
   "top3": 0,
   "top10": 0,
-  "bestMs": 3665221,
+  "bestMs": 2845646,
   "weeksActive": [
     -7,
-    -6
+    -6,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 255,
       "ms": 3769828,
       "dish": "Breakfast"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 33,
+      "ms": 2845646,
+      "dish": "Salad"
     }
   ]
 }

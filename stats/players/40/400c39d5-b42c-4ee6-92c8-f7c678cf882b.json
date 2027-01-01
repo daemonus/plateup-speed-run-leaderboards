@@ -4,7 +4,7 @@
   "names": [
     "I.T Guy"
   ],
-  "runs": 125,
+  "runs": 126,
   "bestRank": 9,
   "worstRank": 771,
   "firstPlaces": 0,
@@ -136,7 +136,8 @@
     98,
     99,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -1013,6 +1014,13 @@
       "rank": 9,
       "ms": 1578075,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 24,
+      "ms": 2601569,
+      "dish": "Salad"
     }
   ]
 }
