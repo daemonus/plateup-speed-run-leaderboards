@@ -4,7 +4,7 @@
   "names": [
     "yevfurman"
   ],
-  "runs": 22,
+  "runs": 23,
   "bestRank": 52,
   "worstRank": 555,
   "firstPlaces": 0,
@@ -33,7 +33,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -189,6 +190,13 @@
       "rank": 52,
       "ms": 2512434,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 60,
+      "ms": 3236659,
+      "dish": "Salad"
     }
   ]
 }

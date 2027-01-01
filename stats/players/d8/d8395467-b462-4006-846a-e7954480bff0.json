@@ -4,8 +4,8 @@
   "names": [
     "Peanut"
   ],
-  "runs": 4,
-  "bestRank": 436,
+  "runs": 5,
+  "bestRank": 165,
   "worstRank": 813,
   "firstPlaces": 0,
   "top3": 0,
@@ -15,7 +15,8 @@
     -63,
     -62,
     -55,
-    -51
+    -51,
+    103
   ],
   "history": [
     {
@@ -45,6 +46,13 @@
       "rank": 533,
       "ms": 3871007,
       "dish": "Turkey"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 165,
+      "ms": 4700916,
+      "dish": "Salad"
     }
   ]
 }

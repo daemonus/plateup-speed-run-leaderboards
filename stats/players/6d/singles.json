@@ -578,8 +578,8 @@
       "weo"
     ],
     "runs": 1,
-    "bestRank": 57,
-    "worstRank": 57,
+    "bestRank": 62,
+    "worstRank": 62,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -591,7 +591,7 @@
       {
         "week": 103,
         "start": "2026-12-28",
-        "rank": 57,
+        "rank": 62,
         "ms": 3242951,
         "dish": "Salad"
       }
@@ -698,6 +698,32 @@
         "rank": 535,
         "ms": 3279951,
         "dish": "Turkey"
+      }
+    ]
+  },
+  {
+    "id": "6d29c047-4be7-463f-a9e8-5256c72d0bfd",
+    "persona": "kbsh",
+    "names": [
+      "kbsh"
+    ],
+    "runs": 1,
+    "bestRank": 159,
+    "worstRank": 159,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4630818,
+    "weeksActive": [
+      103
+    ],
+    "history": [
+      {
+        "week": 103,
+        "start": "2026-12-28",
+        "rank": 159,
+        "ms": 4630818,
+        "dish": "Salad"
       }
     ]
   },
@@ -1202,8 +1228,8 @@
       "Fay"
     ],
     "runs": 1,
-    "bestRank": 152,
-    "worstRank": 152,
+    "bestRank": 175,
+    "worstRank": 175,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1215,7 +1241,7 @@
       {
         "week": 103,
         "start": "2026-12-28",
-        "rank": 152,
+        "rank": 175,
         "ms": 4946666,
         "dish": "Salad"
       }

@@ -4,7 +4,7 @@
   "names": [
     "itumi"
   ],
-  "runs": 8,
+  "runs": 9,
   "bestRank": 104,
   "worstRank": 297,
   "firstPlaces": 0,
@@ -19,7 +19,8 @@
     36,
     46,
     47,
-    52
+    52,
+    103
   ],
   "history": [
     {
@@ -77,6 +78,13 @@
       "rank": 169,
       "ms": 2526963,
       "dish": "Fish"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 134,
+      "ms": 4071938,
+      "dish": "Salad"
     }
   ]
 }

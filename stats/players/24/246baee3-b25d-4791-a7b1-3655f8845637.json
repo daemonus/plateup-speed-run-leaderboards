@@ -4,7 +4,7 @@
   "names": [
     "Faptain_Curby"
   ],
-  "runs": 10,
+  "runs": 11,
   "bestRank": 14,
   "worstRank": 321,
   "firstPlaces": 0,
@@ -21,7 +21,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -93,6 +94,13 @@
       "rank": 25,
       "ms": 2162090,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 18,
+      "ms": 2448060,
+      "dish": "Salad"
     }
   ]
 }

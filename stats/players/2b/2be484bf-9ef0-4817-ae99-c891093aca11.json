@@ -4,7 +4,7 @@
   "names": [
     "BryanL64"
   ],
-  "runs": 89,
+  "runs": 90,
   "bestRank": 81,
   "worstRank": 1142,
   "firstPlaces": 0,
@@ -100,7 +100,8 @@
     99,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -725,6 +726,13 @@
       "rank": 120,
       "ms": 2929358,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 112,
+      "ms": 3834623,
+      "dish": "Salad"
     }
   ]
 }

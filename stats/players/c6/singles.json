@@ -338,6 +338,32 @@
     ]
   },
   {
+    "id": "c612ceda-c084-4ce7-b281-bfe6df40d74f",
+    "persona": "joycer1997",
+    "names": [
+      "joycer1997"
+    ],
+    "runs": 1,
+    "bestRank": 160,
+    "worstRank": 160,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 4642337,
+    "weeksActive": [
+      103
+    ],
+    "history": [
+      {
+        "week": 103,
+        "start": "2026-12-28",
+        "rank": 160,
+        "ms": 4642337,
+        "dish": "Salad"
+      }
+    ]
+  },
+  {
     "id": "c612f45b-fde6-4ac6-8c63-ff24b3fb9976",
     "persona": "OreoTigerKa",
     "names": [
@@ -2242,8 +2268,8 @@
       "Woocash"
     ],
     "runs": 1,
-    "bestRank": 165,
-    "worstRank": 165,
+    "bestRank": 191,
+    "worstRank": 191,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -2255,7 +2281,7 @@
       {
         "week": 103,
         "start": "2026-12-28",
-        "rank": 165,
+        "rank": 191,
         "ms": 5540059,
         "dish": "Salad"
       }

@@ -4,7 +4,7 @@
   "names": [
     "ash_hole"
   ],
-  "runs": 28,
+  "runs": 29,
   "bestRank": 76,
   "worstRank": 752,
   "firstPlaces": 0,
@@ -39,7 +39,8 @@
     77,
     84,
     85,
-    86
+    86,
+    103
   ],
   "history": [
     {
@@ -237,6 +238,13 @@
       "rank": 158,
       "ms": 1956351,
       "dish": "Sundaes"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 81,
+      "ms": 3394450,
+      "dish": "Salad"
     }
   ]
 }
