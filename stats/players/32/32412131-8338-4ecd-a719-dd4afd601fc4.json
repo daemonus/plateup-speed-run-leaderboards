@@ -4,7 +4,7 @@
   "names": [
     "Cocobear"
   ],
-  "runs": 13,
+  "runs": 14,
   "bestRank": 15,
   "worstRank": 315,
   "firstPlaces": 0,
@@ -24,7 +24,8 @@
     97,
     98,
     100,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -117,6 +118,13 @@
       "rank": 18,
       "ms": 1951672,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 38,
+      "ms": 2880157,
+      "dish": "Salad"
     }
   ]
 }

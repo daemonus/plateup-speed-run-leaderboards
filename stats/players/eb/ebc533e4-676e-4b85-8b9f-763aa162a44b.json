@@ -4,7 +4,7 @@
   "names": [
     "The Silence 7"
   ],
-  "runs": 5,
+  "runs": 6,
   "bestRank": 43,
   "worstRank": 249,
   "firstPlaces": 0,
@@ -16,7 +16,8 @@
     0,
     1,
     7,
-    41
+    41,
+    103
   ],
   "history": [
     {
@@ -53,6 +54,13 @@
       "rank": 93,
       "ms": 1564312,
       "dish": "Turkey"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 54,
+      "ms": 3077789,
+      "dish": "Salad"
     }
   ]
 }

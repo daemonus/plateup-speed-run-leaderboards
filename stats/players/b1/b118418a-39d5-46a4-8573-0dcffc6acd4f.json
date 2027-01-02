@@ -4,8 +4,8 @@
   "names": [
     "MissNintendique"
   ],
-  "runs": 2,
-  "bestRank": 550,
+  "runs": 3,
+  "bestRank": 191,
   "worstRank": 690,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 4922208,
   "weeksActive": [
     -63,
-    -62
+    -62,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 690,
       "ms": 5100179,
       "dish": "Breakfast"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 191,
+      "ms": 4938377,
+      "dish": "Salad"
     }
   ]
 }

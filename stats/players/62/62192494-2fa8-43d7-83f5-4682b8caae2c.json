@@ -4,7 +4,7 @@
   "names": [
     "wonderwhiskey"
   ],
-  "runs": 84,
+  "runs": 85,
   "bestRank": 27,
   "worstRank": 285,
   "firstPlaces": 0,
@@ -95,7 +95,8 @@
     97,
     99,
     100,
-    101
+    101,
+    103
   ],
   "history": [
     {
@@ -685,6 +686,13 @@
       "rank": 55,
       "ms": 2407151,
       "dish": "Hot Dogs"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 98,
+      "ms": 3546171,
+      "dish": "Salad"
     }
   ]
 }

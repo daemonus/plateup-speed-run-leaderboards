@@ -4,7 +4,7 @@
   "names": [
     "nuria.kasdan"
   ],
-  "runs": 17,
+  "runs": 18,
   "bestRank": 49,
   "worstRank": 327,
   "firstPlaces": 0,
@@ -28,7 +28,8 @@
     97,
     100,
     101,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -149,6 +150,13 @@
       "rank": 61,
       "ms": 2582788,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 86,
+      "ms": 3380266,
+      "dish": "Salad"
     }
   ]
 }

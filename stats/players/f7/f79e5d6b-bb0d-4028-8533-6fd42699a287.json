@@ -4,8 +4,8 @@
   "names": [
     "Faragars"
   ],
-  "runs": 2,
-  "bestRank": 374,
+  "runs": 3,
+  "bestRank": 198,
   "worstRank": 613,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 3191677,
   "weeksActive": [
     84,
-    86
+    86,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 374,
       "ms": 3191677,
       "dish": "Sundaes"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 198,
+      "ms": 5115766,
+      "dish": "Salad"
     }
   ]
 }

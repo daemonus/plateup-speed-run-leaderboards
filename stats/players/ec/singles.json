@@ -702,6 +702,32 @@
     ]
   },
   {
+    "id": "ec3745d9-282b-4d17-a878-71aa3963aa40",
+    "persona": "althealcs",
+    "names": [
+      "althealcs"
+    ],
+    "runs": 1,
+    "bestRank": 219,
+    "worstRank": 219,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 5853230,
+    "weeksActive": [
+      103
+    ],
+    "history": [
+      {
+        "week": 103,
+        "start": "2026-12-28",
+        "rank": 219,
+        "ms": 5853230,
+        "dish": "Salad"
+      }
+    ]
+  },
+  {
     "id": "ec3d53b4-81d1-444e-aa9e-5aa7e11bb9ab",
     "persona": "\u963F\u5FB7\u5229\u4F01\u9D5D",
     "names": [
@@ -1046,8 +1072,8 @@
       "Vitrox"
     ],
     "runs": 1,
-    "bestRank": 162,
-    "worstRank": 162,
+    "bestRank": 178,
+    "worstRank": 178,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1059,7 +1085,7 @@
       {
         "week": 103,
         "start": "2026-12-28",
-        "rank": 162,
+        "rank": 178,
         "ms": 4677640,
         "dish": "Salad"
       }

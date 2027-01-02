@@ -4,8 +4,8 @@
   "names": [
     "AyashaZ"
   ],
-  "runs": 7,
-  "bestRank": 239,
+  "runs": 8,
+  "bestRank": 218,
   "worstRank": 2225,
   "firstPlaces": 0,
   "top3": 0,
@@ -18,7 +18,8 @@
     -79,
     -74,
     -69,
-    80
+    80,
+    103
   ],
   "history": [
     {
@@ -69,6 +70,13 @@
       "rank": 324,
       "ms": 4159168,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 218,
+      "ms": 5819562,
+      "dish": "Salad"
     }
   ]
 }

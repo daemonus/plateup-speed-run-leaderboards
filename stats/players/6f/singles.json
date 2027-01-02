@@ -1612,6 +1612,32 @@
     ]
   },
   {
+    "id": "6f77b848-576e-44f2-b02f-729da003bbe5",
+    "persona": "...",
+    "names": [
+      "..."
+    ],
+    "runs": 1,
+    "bestRank": 238,
+    "worstRank": 238,
+    "firstPlaces": 0,
+    "top3": 0,
+    "top10": 0,
+    "bestMs": 7994983,
+    "weeksActive": [
+      103
+    ],
+    "history": [
+      {
+        "week": 103,
+        "start": "2026-12-28",
+        "rank": 238,
+        "ms": 7994983,
+        "dish": "Salad"
+      }
+    ]
+  },
+  {
     "id": "6f7cd8ed-6e27-495c-a6a1-3dc67d6730c1",
     "persona": "PandaManiac",
     "names": [
@@ -1800,8 +1826,8 @@
       "Sihsu"
     ],
     "runs": 1,
-    "bestRank": 122,
-    "worstRank": 122,
+    "bestRank": 132,
+    "worstRank": 132,
     "firstPlaces": 0,
     "top3": 0,
     "top10": 0,
@@ -1813,7 +1839,7 @@
       {
         "week": 103,
         "start": "2026-12-28",
-        "rank": 122,
+        "rank": 132,
         "ms": 3972781,
         "dish": "Salad"
       }

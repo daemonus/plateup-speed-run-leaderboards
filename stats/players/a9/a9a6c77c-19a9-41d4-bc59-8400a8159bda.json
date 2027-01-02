@@ -4,8 +4,8 @@
   "names": [
     "Boshi"
   ],
-  "runs": 2,
-  "bestRank": 338,
+  "runs": 3,
+  "bestRank": 228,
   "worstRank": 423,
   "firstPlaces": 0,
   "top3": 0,
@@ -13,7 +13,8 @@
   "bestMs": 4266010,
   "weeksActive": [
     -74,
-    102
+    102,
+    103
   ],
   "history": [
     {
@@ -29,6 +30,13 @@
       "rank": 338,
       "ms": 5241072,
       "dish": "Pizza"
+    },
+    {
+      "week": 103,
+      "start": "2026-12-28",
+      "rank": 228,
+      "ms": 6595258,
+      "dish": "Salad"
     }
   ]
 }
